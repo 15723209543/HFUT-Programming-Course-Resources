@@ -1,0 +1,482 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>附录 4 · 主流编程语言开发环境与下载指南 · HFUT智能软件工程专业程序设计类课程资料</title><link rel="stylesheet" href="site.css"></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li class="cur"><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>分类</dt><dd>附录</dd><dt>内容</dt><dd>附录 4 · 主流编程语言开发环境与下载指南</dd></dl><div class="src-links"><a href="../note_data/appendix4.md">Markdown：appendix4.md</a></div><h1 id="附录-4主流编程语言开发环境与下载指南">附录 4：主流编程语言开发环境与下载指南</h1>
+<blockquote>
+<p>这份附录面向刚开始学习计算机和软件工程的同学。目标不是让你把所有软件都装一遍，而是先分清楚 <strong>语言、编译器/解释器、编辑器/IDE、包管理器</strong> 分别是什么，再按课程需要选择合适的工具。</p>
+</blockquote>
+<h2 id="1-先分清到底需要下载什么">1. 先分清：到底需要下载什么</h2>
+<p>写代码通常会遇到四类东西：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>它负责什么</th>
+<th>常见例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>编译器 / 解释器 / 运行时</td>
+<td>真正把源代码变成机器能执行的内容，或负责运行代码</td>
+<td>MSVC、GCC、Clang、CPython、JDK、Node.js、.NET SDK</td>
+</tr>
+<tr>
+<td>编辑器</td>
+<td>负责写代码，本身通常不等于编译器</td>
+<td>Visual Studio Code、Sublime Text</td>
+</tr>
+<tr>
+<td>IDE（集成开发环境）</td>
+<td>把编辑、编译、调试、项目管理等集成在一起</td>
+<td>Visual Studio、IntelliJ IDEA、PyCharm、CLion</td>
+</tr>
+<tr>
+<td>包管理 / 构建工具</td>
+<td>下载第三方库、管理依赖、构建项目</td>
+<td>pip、conda、Maven、Gradle、npm、Cargo、CMake</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>最常见的误区：安装了 VS Code，并不等于安装了 C++ 编译器。</strong> VS Code 更像一个可扩展编辑器，写 C/C++ 还需要 MSVC、GCC 或 Clang 这样的工具链。</p>
+<h3 id="11-下载前先看自己的系统">1.1 下载前先看自己的系统</h3>
+<p>Windows 新电脑绝大多数是 <strong>x64（x86_64 / AMD64）</strong>。少量 Windows on ARM 设备是 <strong>ARM64</strong>。下载页面同时出现 x86、x64、ARM64 时，不确定就先在“设置 → 系统 → 系统信息”查看“系统类型”。</p>
+<h3 id="12-新手下载软件的原则">1.2 新手下载软件的原则</h3>
+<ol>
+<li><strong>优先官网</strong>，不要从来路不明的软件下载站下载开发工具。</li>
+<li>课程指定版本时，以老师要求为准。例如某门课要求 JDK 8，就不要因为官网有更新版本而擅自换版本。</li>
+<li>没有版本要求时，优先稳定版或 LTS（长期支持版）。</li>
+<li>能用普通用户安装就不要为了省事一直“以管理员身份运行”。</li>
+<li>安装完后最好在终端里用 <code>--version</code> 或 <code>-version</code> 检查是否真正安装成功。</li>
+</ol>
+<hr/>
+<h2 id="2-C--C">2. C / C++</h2>
+<p>C/C++ 是软件工程和计算机专业最常见的入门语言之一。你至少需要一个 <strong>编译器工具链</strong>；IDE 可以按习惯选择。</p>
+<h3 id="21-Windows-首选Visual-Studio-2026-Community">2.1 Windows 首选：Visual Studio 2026 Community</h3>
+<ul>
+<li><strong>包含内容</strong>：Visual Studio IDE + MSVC 编译器 + 调试器 + Windows SDK。</li>
+<li><strong>适合</strong>：课程作业、较完整的 C/C++ 项目、Windows 开发。</li>
+<li><strong>安装时建议勾选</strong>：<strong>“使用 C++ 的桌面开发”</strong> 工作负载。</li>
+<li>官网：<a href="https://visualstudio.microsoft.com/downloads/">https://visualstudio.microsoft.com/downloads/</a></li>
+</ul>
+<p>如果你只安装了 Visual Studio，却没有勾选 C++ 工作负载，创建 C++ 项目时仍可能缺编译工具。</p>
+<h3 id="22-VS-Code--CC-工具链">2.2 VS Code + C/C++ 工具链</h3>
+<p>VS Code 适合想自己理解编译环境、以后还要写 Python / Java / Web 的同学。</p>
+<ul>
+<li>VS Code：<a href="https://code.visualstudio.com/Download">https://code.visualstudio.com/Download</a></li>
+<li>Microsoft C/C++ 扩展：<a href="https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools">https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools</a></li>
+</ul>
+<p>但还必须二选一或多选一安装编译器：</p>
+<h4>方案 A：MSYS2 + GCC / MinGW-w64</h4>
+<ul>
+<li>MSYS2：<a href="https://www.msys2.org/">https://www.msys2.org/</a></li>
+<li>MinGW-w64 官方说明：<a href="https://www.mingw-w64.org/getting-started/msys2/">https://www.mingw-w64.org/getting-started/msys2/</a></li>
+</ul>
+<p>现在的 Windows 新手如果想学 GCC，推荐 MSYS2 的 UCRT64 环境，而不是随便下载一个多年未更新的 MinGW 压缩包。</p>
+<h4>方案 B：LLVM / Clang</h4>
+<ul>
+<li>LLVM：<a href="https://llvm.org/">https://llvm.org/</a></li>
+<li>LLVM Releases：<a href="https://github.com/llvm/llvm-project/releases">https://github.com/llvm/llvm-project/releases</a></li>
+</ul>
+<p>Clang 在 Linux、macOS、跨平台工程和编译器相关学习中很常见。</p>
+<h3 id="23-Dev-C">2.3 Dev-C++</h3>
+<p>Dev-C++ 界面简单，适合刚接触 C/C++、课程机房或老师明确要求使用 Dev-C++ 的场景。</p>
+<ul>
+<li>Embarcadero Dev-C++：<a href="https://www.embarcadero.com/free-tools/dev-cpp/free-download">https://www.embarcadero.com/free-tools/dev-cpp/free-download</a></li>
+</ul>
+<p>注意：<strong>Dev-C++ 是 IDE；里面通常配套 GCC 工具链。</strong> 如果你以后做大型工程，建议逐渐过渡到 Visual Studio、VS Code、CLion 等更现代的环境。</p>
+<h3 id="24-其他常见-CC-IDE">2.4 其他常见 C/C++ IDE</h3>
+<ul>
+<li>CLion：<a href="https://www.jetbrains.com/clion/download/">https://www.jetbrains.com/clion/download/</a></li>
+<li>Code::Blocks：<a href="https://www.codeblocks.org/downloads/">https://www.codeblocks.org/downloads/</a></li>
+</ul>
+<h3 id="25-CMake以后做项目很常见">2.5 CMake：以后做项目很常见</h3>
+<p>CMake 不是编译器，而是跨平台构建系统生成工具。大型 C/C++ 项目经常通过它组织源文件、库和编译参数。</p>
+<ul>
+<li>CMake：<a href="https://cmake.org/download/">https://cmake.org/download/</a></li>
+</ul>
+<p>常见检查命令：</p>
+<pre><code class="language-bash">g++ --version
+clang++ --version
+cmake --version
+</code></pre>
+<hr/>
+<h2 id="3-Python">3. Python</h2>
+<p>Python 一般使用 <strong>CPython 解释器</strong>。安装 Python 后，通常还会同时使用 <code>pip</code> 管理第三方包。</p>
+<h3 id="31-Python-解释器">3.1 Python 解释器</h3>
+<ul>
+<li>Python 官方下载：<a href="https://www.python.org/downloads/">https://www.python.org/downloads/</a></li>
+</ul>
+<p>Windows 安装时建议注意：</p>
+<ul>
+<li>可以勾选 <strong>Add Python to PATH</strong>；</li>
+<li>如果没勾，也可以使用 Python Launcher（<code>py</code>）或之后手动配置 PATH；</li>
+<li>不要同时在多个地方安装一堆 Python，却不知道终端实际调用的是哪一个。</li>
+</ul>
+<p>检查：</p>
+<pre><code class="language-bash">python --version
+python -m pip --version
+</code></pre>
+<p>Windows 上若 <code>python</code> 不可用，可以试：</p>
+<pre><code class="language-bash">py --version
+</code></pre>
+<h3 id="32-Python-IDE--编辑器">3.2 Python IDE / 编辑器</h3>
+<ul>
+<li>PyCharm：<a href="https://www.jetbrains.com/pycharm/download/">https://www.jetbrains.com/pycharm/download/</a></li>
+<li>VS Code：<a href="https://code.visualstudio.com/Download">https://code.visualstudio.com/Download</a></li>
+<li>VS Code Python 扩展：<a href="https://marketplace.visualstudio.com/items?itemName=ms-python.python">https://marketplace.visualstudio.com/items?itemName=ms-python.python</a></li>
+</ul>
+<h3 id="33-Anaconda--Miniconda">3.3 Anaconda / Miniconda</h3>
+<p>如果以后学习数据分析、机器学习、深度学习，会频繁管理不同 Python 环境。</p>
+<ul>
+<li>Anaconda：<a href="https://www.anaconda.com/download">https://www.anaconda.com/download</a></li>
+<li>Miniconda：<a href="https://www.anaconda.com/docs/getting-started/miniconda/install">https://www.anaconda.com/docs/getting-started/miniconda/install</a></li>
+</ul>
+<p><strong>简单理解：</strong> Anaconda 预装很多科学计算包；Miniconda 更轻量，按需安装。对于想自己管理环境的同学，Miniconda 往往更干净。</p>
+<h3 id="34-建议掌握虚拟环境">3.4 建议掌握虚拟环境</h3>
+<p>不要把所有项目的包都塞进同一个全局 Python。</p>
+<p>Python 自带 <code>venv</code>：</p>
+<pre><code class="language-bash">python -m venv .venv
+</code></pre>
+<p>Windows 激活：</p>
+<pre><code class="language-bat">.venv\Scripts\activate
+</code></pre>
+<p>conda 用户则常用：</p>
+<pre><code class="language-bash">conda create -n myenv python
+conda activate myenv
+</code></pre>
+<h3 id="35-新生常用-Python-包">3.5 新生常用 Python 包</h3>
+<p>基础学习和课程实验可以先按需要安装，不必一次装完：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>包</th>
+<th>主要用途</th>
+<th>官网 / 文档</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>numpy</code></td>
+<td>数组、数值计算</td>
+<td><a href="https://numpy.org/install/">https://numpy.org/install/</a></td>
+</tr>
+<tr>
+<td><code>pandas</code></td>
+<td>表格和数据分析</td>
+<td><a href="https://pandas.pydata.org/">https://pandas.pydata.org/</a></td>
+</tr>
+<tr>
+<td><code>matplotlib</code></td>
+<td>基础绘图</td>
+<td><a href="https://matplotlib.org/stable/install/index.html">https://matplotlib.org/stable/install/index.html</a></td>
+</tr>
+<tr>
+<td><code>scipy</code></td>
+<td>科学计算</td>
+<td><a href="https://scipy.org/install/">https://scipy.org/install/</a></td>
+</tr>
+<tr>
+<td><code>jupyterlab</code></td>
+<td>Notebook / 交互式实验</td>
+<td><a href="https://jupyter.org/install">https://jupyter.org/install</a></td>
+</tr>
+<tr>
+<td><code>openpyxl</code></td>
+<td>读写 <code>.xlsx</code></td>
+<td><a href="https://openpyxl.readthedocs.io/">https://openpyxl.readthedocs.io/</a></td>
+</tr>
+<tr>
+<td><code>requests</code></td>
+<td>HTTP 请求</td>
+<td><a href="https://requests.readthedocs.io/">https://requests.readthedocs.io/</a></td>
+</tr>
+<tr>
+<td><code>pytest</code></td>
+<td>自动化测试</td>
+<td><a href="https://docs.pytest.org/">https://docs.pytest.org/</a></td>
+</tr>
+<tr>
+<td><code>scikit-learn</code></td>
+<td>传统机器学习</td>
+<td><a href="https://scikit-learn.org/stable/install.html">https://scikit-learn.org/stable/install.html</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>一组常见基础包示例：</p>
+<pre><code class="language-bash">python -m pip install numpy pandas matplotlib scipy jupyterlab openpyxl requests pytest
+</code></pre>
+<h3 id="36-深度学习不要盲装">3.6 深度学习不要盲装</h3>
+<p>PyTorch、TensorFlow 可能涉及显卡驱动、CUDA、不同平台轮子，建议直接使用官网安装指令生成器：</p>
+<ul>
+<li>PyTorch：<a href="https://pytorch.org/get-started/locally/">https://pytorch.org/get-started/locally/</a></li>
+<li>TensorFlow：<a href="https://www.tensorflow.org/install/pip">https://www.tensorflow.org/install/pip</a></li>
+</ul>
+<p>不要看到别人一句 <code>pip install ...</code> 就照抄，尤其是带 CUDA 的环境。</p>
+<hr/>
+<h2 id="4-Java">4. Java</h2>
+<p>Java 开发通常需要 <strong>JDK</strong>，而不是只装一个“Java 运行环境”。JDK 中包含编译器 <code>javac</code>、运行时和开发工具。</p>
+<h3 id="41-JDK">4.1 JDK</h3>
+<ul>
+<li>OpenJDK：<a href="https://jdk.java.net/">https://jdk.java.net/</a></li>
+<li>Oracle JDK：<a href="https://www.oracle.com/java/technologies/downloads/">https://www.oracle.com/java/technologies/downloads/</a></li>
+</ul>
+<p>如果课程指定 JDK 8、JDK 17、JDK 21 等，请严格按照课程版本配置。</p>
+<p>检查：</p>
+<pre><code class="language-bash">java -version
+javac -version
+</code></pre>
+<h3 id="42-Java-IDE">4.2 Java IDE</h3>
+<ul>
+<li>IntelliJ IDEA：<a href="https://www.jetbrains.com/idea/download/">https://www.jetbrains.com/idea/download/</a></li>
+<li>Eclipse：<a href="https://www.eclipse.org/downloads/">https://www.eclipse.org/downloads/</a></li>
+<li>VS Code Java：<a href="https://code.visualstudio.com/docs/languages/java">https://code.visualstudio.com/docs/languages/java</a></li>
+</ul>
+<h3 id="43-Maven--Gradle">4.3 Maven / Gradle</h3>
+<p>Java 项目稍微大一点后，会出现依赖管理和构建问题。</p>
+<ul>
+<li>Maven：<a href="https://maven.apache.org/download.cgi">https://maven.apache.org/download.cgi</a></li>
+<li>Gradle：<a href="https://gradle.org/install/">https://gradle.org/install/</a></li>
+</ul>
+<p>新生阶段不一定马上用，但要知道它们不是“Java 编译器”，而是项目构建和依赖管理工具。</p>
+<hr/>
+<h2 id="5-JavaScript--TypeScript">5. JavaScript / TypeScript</h2>
+<p>浏览器能直接运行 JavaScript；如果要在本机终端、服务器端或做现代前端工程，通常安装 <strong>Node.js</strong>。</p>
+<h3 id="51-Nodejs">5.1 Node.js</h3>
+<ul>
+<li>Node.js：<a href="https://nodejs.org/en/download">https://nodejs.org/en/download</a></li>
+</ul>
+<p>Node.js 通常会一起安装 <code>npm</code>。</p>
+<p>检查：</p>
+<pre><code class="language-bash">node --version
+npm --version
+</code></pre>
+<h3 id="52-TypeScript">5.2 TypeScript</h3>
+<p>TypeScript 需要编译成 JavaScript 后运行。</p>
+<ul>
+<li>TypeScript：<a href="https://www.typescriptlang.org/download/">https://www.typescriptlang.org/download/</a></li>
+</ul>
+<p>常见安装：</p>
+<pre><code class="language-bash">npm install -g typescript
+</code></pre>
+<p>检查：</p>
+<pre><code class="language-bash">tsc --version
+</code></pre>
+<h3 id="53-IDE--编辑器">5.3 IDE / 编辑器</h3>
+<ul>
+<li>VS Code：<a href="https://code.visualstudio.com/Download">https://code.visualstudio.com/Download</a></li>
+<li>WebStorm：<a href="https://www.jetbrains.com/webstorm/download/">https://www.jetbrains.com/webstorm/download/</a></li>
+</ul>
+<h3 id="54-常见包管理器">5.4 常见包管理器</h3>
+<ul>
+<li>npm：随 Node.js 安装，<a href="https://www.npmjs.com/">https://www.npmjs.com/</a></li>
+<li>pnpm：<a href="https://pnpm.io/installation">https://pnpm.io/installation</a></li>
+<li>Yarn：<a href="https://yarnpkg.com/">https://yarnpkg.com/</a></li>
+</ul>
+<p>对于新生，先把 npm 学明白即可，不需要一上来同时使用三个包管理器。</p>
+<hr/>
+<h2 id="6-C--NET">6. C# / .NET</h2>
+<p>C# 现在通常使用 <strong>.NET SDK</strong> 开发。</p>
+<ul>
+<li>.NET SDK：<a href="https://dotnet.microsoft.com/download">https://dotnet.microsoft.com/download</a></li>
+<li>Visual Studio 2026：<a href="https://visualstudio.microsoft.com/downloads/">https://visualstudio.microsoft.com/downloads/</a></li>
+<li>Visual Studio Code：<a href="https://code.visualstudio.com/Download">https://code.visualstudio.com/Download</a></li>
+<li>JetBrains Rider：<a href="https://www.jetbrains.com/rider/download/">https://www.jetbrains.com/rider/download/</a></li>
+</ul>
+<p>检查：</p>
+<pre><code class="language-bash">dotnet --info
+</code></pre>
+<p>新建一个控制台项目：</p>
+<pre><code class="language-bash">dotnet new console -n HelloCSharp
+cd HelloCSharp
+dotnet run
+</code></pre>
+<hr/>
+<h2 id="7-Go">7. Go</h2>
+<p>Go 官方工具链本身就包含编译器、格式化、测试、包管理等大量工具，环境相对统一。</p>
+<ul>
+<li>Go：<a href="https://go.dev/dl/">https://go.dev/dl/</a></li>
+<li>VS Code Go：<a href="https://marketplace.visualstudio.com/items?itemName=golang.go">https://marketplace.visualstudio.com/items?itemName=golang.go</a></li>
+<li>GoLand：<a href="https://www.jetbrains.com/go/download/">https://www.jetbrains.com/go/download/</a></li>
+</ul>
+<p>检查：</p>
+<pre><code class="language-bash">go version
+</code></pre>
+<p>常见命令：</p>
+<pre><code class="language-bash">go mod init example
+go run .
+go test ./...
+go fmt ./...
+</code></pre>
+<hr/>
+<h2 id="8-Rust">8. Rust</h2>
+<p>Rust 官方推荐通过 <strong>rustup</strong> 安装和管理工具链。安装后会得到 <code>rustc</code>（编译器）和 <code>cargo</code>（构建 + 包管理工具）。</p>
+<ul>
+<li>Rust 安装：<a href="https://www.rust-lang.org/tools/install">https://www.rust-lang.org/tools/install</a></li>
+<li>RustRover：<a href="https://www.jetbrains.com/rust/download/">https://www.jetbrains.com/rust/download/</a></li>
+<li>rust-analyzer：<a href="https://rust-analyzer.github.io/">https://rust-analyzer.github.io/</a></li>
+</ul>
+<p>检查：</p>
+<pre><code class="language-bash">rustc --version
+cargo --version
+</code></pre>
+<p>新建项目：</p>
+<pre><code class="language-bash">cargo new hello_rust
+cd hello_rust
+cargo run
+</code></pre>
+<hr/>
+<h2 id="9-Kotlin">9. Kotlin</h2>
+<p>Kotlin 常运行在 JVM 上，因此很多场景还需要 JDK。</p>
+<ul>
+<li>Kotlin 命令行编译器：<a href="https://kotlinlang.org/docs/command-line.html">https://kotlinlang.org/docs/command-line.html</a></li>
+<li>IntelliJ IDEA：<a href="https://www.jetbrains.com/idea/download/">https://www.jetbrains.com/idea/download/</a></li>
+<li>Android Studio：<a href="https://developer.android.com/studio">https://developer.android.com/studio</a></li>
+</ul>
+<p>做 Android 开发时，通常直接安装 Android Studio，不需要自己从零拼工具链。</p>
+<hr/>
+<h2 id="10-Swift">10. Swift</h2>
+<p>Swift 是 Apple 生态的重要语言，也可在 Windows / Linux 使用官方工具链。</p>
+<ul>
+<li>Swift 安装：<a href="https://www.swift.org/install/">https://www.swift.org/install/</a></li>
+<li>Xcode：<a href="https://developer.apple.com/xcode/">https://developer.apple.com/xcode/</a></li>
+</ul>
+<p>macOS / iOS 开发通常使用 Xcode；在 Windows / Linux 写 Swift 命令行程序可参考 Swift 官网的安装说明。</p>
+<hr/>
+<h2 id="11-Dart--Flutter">11. Dart / Flutter</h2>
+<p>Dart 是 Flutter 的主要开发语言。学习 Flutter 时一般直接按 Flutter 官方文档安装，Flutter SDK 会带来所需的 Dart 环境。</p>
+<ul>
+<li>Dart：<a href="https://dart.dev/get-dart">https://dart.dev/get-dart</a></li>
+<li>Flutter：<a href="https://docs.flutter.dev/get-started/install">https://docs.flutter.dev/get-started/install</a></li>
+<li>Android Studio：<a href="https://developer.android.com/studio">https://developer.android.com/studio</a></li>
+<li>VS Code：<a href="https://code.visualstudio.com/Download">https://code.visualstudio.com/Download</a></li>
+</ul>
+<p>做 Android 模拟器时还要注意虚拟化支持、SDK 和设备镜像占用的磁盘空间。</p>
+<hr/>
+<h2 id="12-PHP">12. PHP</h2>
+<p>PHP 是常见的 Web 服务端脚本语言。</p>
+<ul>
+<li>PHP：<a href="https://www.php.net/downloads.php">https://www.php.net/downloads.php</a></li>
+<li>Composer（PHP 依赖管理）：<a href="https://getcomposer.org/download/">https://getcomposer.org/download/</a></li>
+<li>PhpStorm：<a href="https://www.jetbrains.com/phpstorm/download/">https://www.jetbrains.com/phpstorm/download/</a></li>
+<li>VS Code：<a href="https://code.visualstudio.com/Download">https://code.visualstudio.com/Download</a></li>
+<li>XAMPP（Apache + MariaDB + PHP 等的集成环境）：<a href="https://www.apachefriends.org/">https://www.apachefriends.org/</a></li>
+</ul>
+<p>新手做 Web 实验时 XAMPP 上手快，但要知道它是“一套集成环境”，不是 PHP 语言本身。</p>
+<hr/>
+<h2 id="13-Ruby">13. Ruby</h2>
+<ul>
+<li>Ruby 官方下载：<a href="https://www.ruby-lang.org/zh_cn/downloads/">https://www.ruby-lang.org/zh_cn/downloads/</a></li>
+<li>Windows RubyInstaller：<a href="https://rubyinstaller.org/downloads/">https://rubyinstaller.org/downloads/</a></li>
+<li>Bundler：<a href="https://bundler.io/">https://bundler.io/</a></li>
+<li>RubyMine：<a href="https://www.jetbrains.com/ruby/download/">https://www.jetbrains.com/ruby/download/</a></li>
+<li>VS Code：<a href="https://code.visualstudio.com/Download">https://code.visualstudio.com/Download</a></li>
+</ul>
+<p>检查：</p>
+<pre><code class="language-bash">ruby --version
+gem --version
+</code></pre>
+<hr/>
+<h2 id="14-R">14. R</h2>
+<p>R 主要用于统计分析、数据科学和科研计算。</p>
+<ul>
+<li>R / CRAN：<a href="https://cran.r-project.org/">https://cran.r-project.org/</a></li>
+<li>RStudio Desktop：<a href="https://posit.co/download/rstudio-desktop/">https://posit.co/download/rstudio-desktop/</a></li>
+</ul>
+<p>安装顺序通常是：<strong>先安装 R，再安装 RStudio</strong>。RStudio 是 IDE，不替代 R 本身。</p>
+<p>常用包可按课程需要安装，例如：</p>
+<pre><code class="language-r">install.packages("tidyverse")
+</code></pre>
+<hr/>
+<h2 id="15-MATLAB">15. MATLAB</h2>
+<p>MATLAB 是数值计算、工程建模、信号处理、控制等课程常见的商业软件。</p>
+<ul>
+<li>MathWorks 下载：<a href="https://www.mathworks.com/downloads/">https://www.mathworks.com/downloads/</a></li>
+<li>MATLAB Online：<a href="https://matlab.mathworks.com/">https://matlab.mathworks.com/</a></li>
+</ul>
+<p>MATLAB 通常需要学校或个人许可证。不要从不明来源下载“破解版”。</p>
+<hr/>
+<h2 id="16-SQL需要的是数据库系统而不是SQL-编译器">16. SQL：需要的是数据库系统，而不是“SQL 编译器”</h2>
+<p>SQL 是操作关系数据库的语言。学习 SQL 时通常安装数据库管理系统（DBMS）和数据库客户端。</p>
+<h3 id="161-常见数据库">16.1 常见数据库</h3>
+<ul>
+<li>MySQL：<a href="https://dev.mysql.com/downloads/mysql/">https://dev.mysql.com/downloads/mysql/</a></li>
+<li>PostgreSQL：<a href="https://www.postgresql.org/download/">https://www.postgresql.org/download/</a></li>
+<li>SQLite：<a href="https://www.sqlite.org/download.html">https://www.sqlite.org/download.html</a></li>
+</ul>
+<h3 id="162-数据库客户端">16.2 数据库客户端</h3>
+<ul>
+<li>DBeaver：<a href="https://dbeaver.io/download/">https://dbeaver.io/download/</a></li>
+<li>DataGrip：<a href="https://www.jetbrains.com/datagrip/download/">https://www.jetbrains.com/datagrip/download/</a></li>
+</ul>
+<p>很多课程只需要 SQLite 或老师提供的数据库环境，不要还没上课就把 MySQL、PostgreSQL、SQL Server 全装一遍。</p>
+<hr/>
+<h2 id="17-Julia">17. Julia</h2>
+<p>Julia 在科学计算、数值计算领域较常见。</p>
+<ul>
+<li>Julia：<a href="https://julialang.org/downloads/">https://julialang.org/downloads/</a></li>
+<li>VS Code Julia 扩展：<a href="https://www.julia-vscode.org/">https://www.julia-vscode.org/</a></li>
+</ul>
+<p>Julia 自带包管理器，可在 REPL 中通过 <code>]</code> 进入包模式。</p>
+<hr/>
+<h2 id="18-ShellPowerShellBash-与-WSL">18. Shell：PowerShell、Bash 与 WSL</h2>
+<p>Shell 本身不是“编程课专属工具”，但计算机专业越往后越离不开命令行。</p>
+<h3 id="181-PowerShell">18.1 PowerShell</h3>
+<p>Windows 自带 Windows PowerShell，新版 PowerShell 可单独安装：</p>
+<ul>
+<li>PowerShell：<a href="https://github.com/PowerShell/PowerShell">https://github.com/PowerShell/PowerShell</a></li>
+</ul>
+<h3 id="182-Git-Bash">18.2 Git Bash</h3>
+<p>安装 Git for Windows 后会得到 Git Bash：</p>
+<ul>
+<li>Git：<a href="https://git-scm.com/download/win">https://git-scm.com/download/win</a></li>
+</ul>
+<h3 id="183-WSL">18.3 WSL</h3>
+<p>WSL 可以在 Windows 中使用 Linux 环境：</p>
+<ul>
+<li>WSL 文档：<a href="https://learn.microsoft.com/windows/wsl/install">https://learn.microsoft.com/windows/wsl/install</a></li>
+</ul>
+<p>如果当前课程只需要 Dev-C++ 或 Visual Studio，不必为了“看起来专业”强行使用 WSL；但以后学习 Linux、后端、编译工具链时很有用。</p>
+<hr/>
+<h2 id="19-一个新生够用的安装组合">19. 一个新生够用的安装组合</h2>
+<h3 id="191-只上程序设计基础--C">19.1 只上程序设计基础 / C++</h3>
+<p>推荐任选一种：</p>
+<ul>
+<li><strong>省心路线</strong>：Visual Studio 2026 Community；</li>
+<li><strong>轻量路线</strong>：Dev-C++（如果课程明确使用）；</li>
+<li><strong>通用路线</strong>：VS Code + MSYS2/GCC。</li>
+</ul>
+<h3 id="192-同时学-CPythonJava">19.2 同时学 C++、Python、Java</h3>
+<p>可以考虑：</p>
+<ol>
+<li>VS Code（通用编辑器）；</li>
+<li>Visual Studio 2026 Community（C/C++）；</li>
+<li>Python + PyCharm（或 VS Code）；</li>
+<li>JDK + IntelliJ IDEA；</li>
+<li>Git for Windows。</li>
+</ol>
+<h3 id="193-准备学-AI--数据分析">19.3 准备学 AI / 数据分析</h3>
+<p>建议在上面的基础上再增加：</p>
+<ol>
+<li>Miniconda 或 Anaconda；</li>
+<li>JupyterLab；</li>
+<li>NumPy、pandas、Matplotlib、SciPy、scikit-learn；</li>
+<li>真正需要深度学习时，再根据显卡和课程要求安装 PyTorch / TensorFlow。</li>
+</ol>
+<hr/>
+<h2 id="20-最后检查软件到底装成功没有">20. 最后检查：软件到底装成功没有</h2>
+<p>不要只看桌面有没有图标。最可靠的办法之一是打开终端检查：</p>
+<pre><code class="language-bash">g++ --version
+python --version
+java -version
+javac -version
+node --version
+git --version
+</code></pre>
+<p>如果出现“不是内部或外部命令”“command not found”，常见原因有：</p>
+<ol>
+<li>根本没安装；</li>
+<li>安装了，但没有加入 PATH；</li>
+<li>终端没有重开；</li>
+<li>电脑里有多个版本，PATH 指向了另一个；</li>
+<li>VS Code 选择的解释器/编译器和终端里的不是同一个。</li>
+</ol>
+<p>遇到环境问题时，先查 <strong>实际路径、版本、PATH</strong>，往往比反复卸载重装更有效。</p>
+<div class="pn"><a href="appendix3.html">← 附录 3</a><a href="appendix5.html">附录 5 →</a></div></article></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li><a href="#附录-4主流编程语言开发环境与下载指南">附录 4：主流编程语言开发环境与下载指南</a></li><li><a href="#1-先分清到底需要下载什么">1. 先分清：到底需要下载什么</a></li><li class="lv3"><a href="#11-下载前先看自己的系统">1.1 下载前先看自己的系统</a></li><li class="lv3"><a href="#12-新手下载软件的原则">1.2 新手下载软件的原则</a></li><li><a href="#2-C--C">2. C / C++</a></li><li class="lv3"><a href="#21-Windows-首选Visual-Studio-2026-Community">2.1 Windows 首选：Visual Studio 2026 Community</a></li><li class="lv3"><a href="#22-VS-Code--CC-工具链">2.2 VS Code + C/C++ 工具链</a></li><li class="lv3"><a href="#23-Dev-C">2.3 Dev-C++</a></li><li class="lv3"><a href="#24-其他常见-CC-IDE">2.4 其他常见 C/C++ IDE</a></li><li class="lv3"><a href="#25-CMake以后做项目很常见">2.5 CMake：以后做项目很常见</a></li><li><a href="#3-Python">3. Python</a></li><li class="lv3"><a href="#31-Python-解释器">3.1 Python 解释器</a></li><li class="lv3"><a href="#32-Python-IDE--编辑器">3.2 Python IDE / 编辑器</a></li><li class="lv3"><a href="#33-Anaconda--Miniconda">3.3 Anaconda / Miniconda</a></li><li class="lv3"><a href="#34-建议掌握虚拟环境">3.4 建议掌握虚拟环境</a></li><li class="lv3"><a href="#35-新生常用-Python-包">3.5 新生常用 Python 包</a></li><li class="lv3"><a href="#36-深度学习不要盲装">3.6 深度学习不要盲装</a></li><li><a href="#4-Java">4. Java</a></li><li class="lv3"><a href="#41-JDK">4.1 JDK</a></li><li class="lv3"><a href="#42-Java-IDE">4.2 Java IDE</a></li><li class="lv3"><a href="#43-Maven--Gradle">4.3 Maven / Gradle</a></li><li><a href="#5-JavaScript--TypeScript">5. JavaScript / TypeScript</a></li><li class="lv3"><a href="#51-Nodejs">5.1 Node.js</a></li><li class="lv3"><a href="#52-TypeScript">5.2 TypeScript</a></li><li class="lv3"><a href="#53-IDE--编辑器">5.3 IDE / 编辑器</a></li><li class="lv3"><a href="#54-常见包管理器">5.4 常见包管理器</a></li><li><a href="#6-C--NET">6. C# / .NET</a></li><li><a href="#7-Go">7. Go</a></li><li><a href="#8-Rust">8. Rust</a></li><li><a href="#9-Kotlin">9. Kotlin</a></li><li><a href="#10-Swift">10. Swift</a></li><li><a href="#11-Dart--Flutter">11. Dart / Flutter</a></li><li><a href="#12-PHP">12. PHP</a></li><li><a href="#13-Ruby">13. Ruby</a></li><li><a href="#14-R">14. R</a></li><li><a href="#15-MATLAB">15. MATLAB</a></li><li><a href="#16-SQL需要的是数据库系统而不是SQL-编译器">16. SQL：需要的是数据库系统，而不是“SQL 编译器”</a></li><li class="lv3"><a href="#161-常见数据库">16.1 常见数据库</a></li><li class="lv3"><a href="#162-数据库客户端">16.2 数据库客户端</a></li><li><a href="#17-Julia">17. Julia</a></li><li><a href="#18-ShellPowerShellBash-与-WSL">18. Shell：PowerShell、Bash 与 WSL</a></li><li class="lv3"><a href="#181-PowerShell">18.1 PowerShell</a></li><li class="lv3"><a href="#182-Git-Bash">18.2 Git Bash</a></li><li class="lv3"><a href="#183-WSL">18.3 WSL</a></li><li><a href="#19-一个新生够用的安装组合">19. 一个新生够用的安装组合</a></li><li class="lv3"><a href="#191-只上程序设计基础--C">19.1 只上程序设计基础 / C++</a></li><li class="lv3"><a href="#192-同时学-CPythonJava">19.2 同时学 C++、Python、Java</a></li><li class="lv3"><a href="#193-准备学-AI--数据分析">19.3 准备学 AI / 数据分析</a></li><li><a href="#20-最后检查软件到底装成功没有">20. 最后检查：软件到底装成功没有</a></li></ul></div></aside></div><script src="site.js"></script></body></html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>DS Unit 9 · 图 · HFUT智能软件工程专业程序设计类课程资料</title><link href="site.css" rel="stylesheet"/></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li class="cur"><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>课程</dt><dd>数据结构</dd><dt>章节</dt><dd>DS Unit 9 · 图</dd><dt>文件前缀</dt><dd><code>DS_</code></dd><dt>课件版本</dt><dd>1 份</dd></dl><div class="src-links"><a href="../ppt_data/第九章图2020-r2(3).pptx">原始课件：第九章图2020-r2(3).pptx</a><a href="../note_data/DS_unit_9.md">Markdown：DS_unit_9.md</a></div><h1>DS Unit 9 · 图</h1>
+<blockquote>
+<p><strong>课程</strong>：数据结构<br/>
+<strong>课件来源</strong>：第九章图2020-r2(3).pptx<br/>
+<strong>使用方式</strong>：先读“知识点总结”，需要回看老师原图、推导或完整例题时，再按文末“PPT 对照”定位页码/幻灯片。</p>
+</blockquote>
+<h2 id="本章要解决什么问题">本章要解决什么问题</h2>
+<p>图是比树更一般的非线性结构，用来描述“多对多”关系。城市道路、社交网络、课程依赖、通信网络都可以建模成图。本章知识量较大，可以分成四层：<strong>概念 → 存储 → 遍历 → 经典图算法</strong>。</p>
+<h2 id="9-1-图的基本定义">9.1 图的基本定义</h2>
+<p>图 <code>G=(V,E)</code>：</p>
+<ul>
+<li><code>V</code> 是顶点集合；</li>
+<li><code>E</code> 是边集合。</li>
+</ul>
+<h3 id="无向图与有向图">无向图与有向图</h3>
+<p>无向边 <code>{u,v}</code> 没有方向；有向边 <code>&lt;u,v&gt;</code> 表示从 <code>u</code> 指向 <code>v</code>。</p>
+<h3 id="网">网</h3>
+<p>边带权值的图常称网络。权值可以表示距离、费用、时间、容量等。</p>
+<p>图通常记为 <code>G=(V,E)</code>：<code>V</code> 是顶点集合，<code>E</code> 是边/弧集合。无向图的边没有方向；有向图的边有起点和终点；边上带权时常称网络。</p>
+<p>图和树相比最大的变化是：结点之间可以形成多对多关系和回路，因此很多算法都必须专门记录“是否访问过”，防止无限绕环。</p>
+<h2 id="9-2-常用术语">9.2 常用术语</h2>
+<ul>
+<li>邻接；</li>
+<li>顶点的度；</li>
+<li>有向图的入度、出度；</li>
+<li>路径；</li>
+<li>简单路径；</li>
+<li>回路；</li>
+<li>连通图；</li>
+<li>强连通图；</li>
+<li>连通分量；</li>
+<li>子图；</li>
+<li>完全图。</li>
+</ul>
+<p>做题时最好把概念落到具体图上数一遍，不要只背定义。</p>
+<p>要会区分：</p>
+<ul>
+<li>无向图的<strong>度</strong>；有向图的<strong>入度/出度</strong>；</li>
+<li>路径、路径长度、简单路径；</li>
+<li>回路/环、简单回路；</li>
+<li>无向图的连通、连通分量；</li>
+<li>有向图的强连通；</li>
+<li>完全图、子图、生成子图等。</li>
+</ul>
+<p>若无向图有 <code>m</code> 条边，所有顶点度数之和为 <code>2m</code>；有向图所有入度之和 = 所有出度之和 = 弧数。</p>
+<h2 id="9-3-图的存储">9.3 图的存储</h2>
+<h3 id="邻接矩阵">邻接矩阵</h3>
+<p>用 <code>n×n</code> 矩阵表示顶点之间是否有边或边权。</p>
+<p>优点：</p>
+<ul>
+<li>判断两点是否直接相连 <code>O(1)</code>；</li>
+<li>实现直观。</li>
+</ul>
+<p>缺点：稀疏图会浪费大量空间，空间 <code>O(n²)</code>。</p>
+<h3 id="邻接表">邻接表</h3>
+<p>每个顶点维护一个邻接顶点列表。</p>
+<p>优点：适合稀疏图，空间约 <code>O(V+E)</code>；遍历某个顶点邻边很方便。</p>
+<p>缺点：判断两个特定顶点是否相邻可能需要扫描邻接表。</p>
+<h3 id="邻接矩阵-2">邻接矩阵</h3>
+<p>用二维矩阵记录顶点间是否有边/边权。查询某两点是否相邻是 <code>O(1)</code>，但稀疏图会浪费大量空间。</p>
+<h3 id="邻接表-2">邻接表</h3>
+<p>每个顶点保存与它相邻的边表，更适合稀疏图。遍历全部边的代价与 <code>V+E</code> 同量级。</p>
+<p>有向图还可能使用逆邻接表等结构，分别突出入边或出边关系。做算法题前先看存储结构，因为“找某个顶点的所有邻点”的成本与表示方式直接相关。</p>
+<h2 id="9-4-dfs-深度优先遍历">9.4 DFS 深度优先遍历</h2>
+<h3 id="定义">定义</h3>
+<p>从起点出发，沿一条尚未访问的边不断深入；没有新邻接点时再回退。</p>
+<p>递归模板：</p>
+<pre><code class="language-cpp">void dfs(int u) {
+    visited[u] = true;
+    for (int v : adj[u])
+        if (!visited[v]) dfs(v);
+}
+</code></pre>
+<h3 id="有什么用">有什么用</h3>
+<ul>
+<li>连通性判断；</li>
+<li>路径搜索；</li>
+<li>拓扑相关分析；</li>
+<li>环检测；</li>
+<li>连通分量；</li>
+<li>回溯问题。</li>
+</ul>
+<h3 id="为什么要-visited">为什么要 visited</h3>
+<p>图可能有环。如果不记录已访问顶点，例如 <code>A-B-C-A</code> 会无限绕圈。</p>
+<p>DFS 的核心是“沿一条路尽可能深入，走不下去再回退”。递归写法本质上利用系统栈：</p>
+<pre><code class="language-text">DFS(v):
+  mark v
+  for each neighbor w of v:
+      if w unvisited: DFS(w)
+</code></pre>
+<p>如果图不连通，只从一个起点 DFS 不能覆盖所有顶点，需要在外层遍历所有顶点，对尚未访问者再次启动 DFS，从而形成 DFS 森林。</p>
+<h2 id="9-5-bfs-广度优先遍历">9.5 BFS 广度优先遍历</h2>
+<p>按“层”扩展，用队列实现。</p>
+<pre><code class="language-cpp">queue&lt;int&gt; q;
+visited[s] = true;
+q.push(s);
+while (!q.empty()) {
+    int u = q.front(); q.pop();
+    for (int v : adj[u]) {
+        if (!visited[v]) {
+            visited[v] = true;
+            q.push(v);
+        }
+    }
+}
+</code></pre>
+<h3 id="最短路性质">最短路性质</h3>
+<p>在<strong>无权图或每条边代价相同</strong>时，BFS 第一次到达某顶点对应最少边数路径。</p>
+<p>BFS 使用队列，按“距离起点的层数”向外扩展。在<strong>无权图/每条边代价相同</strong>时，BFS 第一次到达顶点得到的边数距离就是最短距离。</p>
+<p>访问标记通常在“准备入队时”设置，而不是等出队后再设。否则同一顶点可能被多个前驱重复入队，造成无谓工作甚至错误记录前驱。</p>
+<h2 id="9-6-最小生成树-mst">9.6 最小生成树 MST</h2>
+<h3 id="问题定义">问题定义</h3>
+<p>对于连通无向带权图，选择部分边，使所有顶点连通、没有环，并且总权值最小。</p>
+<p>生成树一定有 <code>V-1</code> 条边。</p>
+<h3 id="prim">Prim</h3>
+<p>从一个顶点集合开始，每次选一条“连接已选集合与未选顶点”的最小边，把新顶点加入。</p>
+<p>可理解成：<strong>不断扩张一棵树</strong>。</p>
+<h3 id="kruskal">Kruskal</h3>
+<p>把所有边按权从小到大排序，依次尝试加入；只要不会形成环就保留。</p>
+<p>可理解成：<strong>从小边开始合并若干森林</strong>。通常配合并查集判断是否会成环。</p>
+<h3 id="二者区别">二者区别</h3>
+<p>Prim 更围绕顶点扩张；Kruskal 更围绕边选择。稠密图/稀疏图及实现方式不同，性能侧重点也不同。</p>
+<p>最小生成树针对<strong>连通无向加权图</strong>：选出 <code>|V|-1</code> 条边，让所有顶点连通且总权值最小。</p>
+<ul>
+<li><strong>Prim</strong>：从一个已选顶点集合出发，每次选连接“树内—树外”的最轻安全边，逐步扩大一棵树；</li>
+<li><strong>Kruskal</strong>：先把所有边按权排序，从小到大考虑，只要加入该边不会形成环就选入，常配合并查集判环。</li>
+</ul>
+<p>图中若边权有相同值，MST 可能不唯一，但最小总权值仍相同。</p>
+<h2 id="9-7-dag-与拓扑排序">9.7 DAG 与拓扑排序</h2>
+<h3 id="dag">DAG</h3>
+<p>有向无环图（Directed Acyclic Graph）。</p>
+<h3 id="aov-网">AOV 网</h3>
+<p>顶点表示活动，边表示先后依赖。拓扑排序要给出一个线性顺序，使所有依赖边 <code>u→v</code> 中 <code>u</code> 都排在 <code>v</code> 前。</p>
+<h3 id="kahn-思路">Kahn 思路</h3>
+<ol>
+<li>找入度为 0 的顶点；</li>
+<li>输出它；</li>
+<li>删除它发出的边，降低相关顶点入度；</li>
+<li>重复。</li>
+</ol>
+<p>如果最后不能输出所有顶点，说明存在有向环。</p>
+<p>DAG 是有向无环图。AOV 网把活动/任务看成顶点，弧表示先后约束。拓扑排序要找一个顶点序列，使每条有向边的起点都出现在终点之前。</p>
+<p>经典算法不断选择入度为 0 的顶点输出，并删除其出边。如果最终输出顶点数少于总顶点数，说明图中存在有向环，无法完成拓扑排序。</p>
+<h2 id="9-8-aoe-网与关键路径">9.8 AOE 网与关键路径</h2>
+<p>AOE 网用边表示活动，顶点表示事件。关键路径是决定整个工程最短完成时间的路径。</p>
+<p>分析时会计算：</p>
+<ul>
+<li>事件最早发生时间；</li>
+<li>事件最晚发生时间；</li>
+<li>活动的最早/最晚开始时间；</li>
+<li>时间余量。</li>
+</ul>
+<p>余量为 0 的关键活动构成关键路径。关键活动延误会直接影响整个工程工期。</p>
+<p>AOE 网通常用边表示活动、顶点表示事件。关键路径关注决定整个工程最短完成时间的活动链。</p>
+<p>核心量包括事件最早发生时间、最晚发生时间，以及由它们推得的活动最早/最晚开始时间。<strong>时间余量为 0 的关键活动</strong>组成关键路径。关键活动延迟往往会直接延长总工期。</p>
+<p>计算时通常先按拓扑序做“最早时间”正向递推，再按逆拓扑序做“最晚时间”反向递推。</p>
+<h2 id="9-9-单源最短路径-dijkstra">9.9 单源最短路径：Dijkstra</h2>
+<h3 id="适用条件">适用条件</h3>
+<p>经典 Dijkstra 要求边权<strong>非负</strong>。</p>
+<h3 id="思想">思想</h3>
+<p>维护从源点到各点的当前最短估计 <code>dist</code>：</p>
+<ol>
+<li>每次确定当前 <code>dist</code> 最小的未确定顶点 <code>u</code>；</li>
+<li>用 <code>u</code> 去“松弛”它的邻边；</li>
+<li>更新更短路径。</li>
+</ol>
+<p>松弛公式：</p>
+<p><code>dist[v] = min(dist[v], dist[u] + w(u,v))</code></p>
+<h3 id="为什么负权边有问题">为什么负权边有问题</h3>
+<p>一个已经被确定最短的顶点，后面可能通过负边得到更短路径，破坏 Dijkstra 的贪心前提。</p>
+<p>Dijkstra 维护从源点到各顶点的当前最短估计，每次确定一个尚未确定且距离最小的顶点，再用它松弛邻边。</p>
+<p><strong>课程中的 Dijkstra 前提是边权非负。</strong> 一旦存在负权边，“当前最小距离已经最终确定”的贪心依据就可能失效。</p>
+<h2 id="9-10-bellman-ford-floyd-与-a">9.10 Bellman-Ford、Floyd 与 A*</h2>
+<h3 id="floyd-多源最短路径">Floyd：多源最短路径</h3>
+<p>本章课件重点给出 Floyd 算法用于求<strong>任意两点之间的最短路径</strong>。它采用动态规划思想：逐步允许更多中间顶点参与路径。</p>
+<p>设 <code>D[i][j]</code> 为当前已知 <code>i</code> 到 <code>j</code> 的最短距离，每引入一个中间顶点 <code>k</code>，检查：</p>
+<pre><code class="language-text">D[i][j] = min(D[i][j], D[i][k] + D[k][j])
+</code></pre>
+<p>三层循环完成后得到所有顶点对最短距离，时间复杂度为 <code>O(V³)</code>。</p>
+<blockquote>
+<p><strong>易错点</strong>：Floyd 的更新顺序中 <code>k</code> 应作为“当前允许加入的中间点”放在最外层。若随意交换三层循环含义，不能再直接套同一动态规划证明。</p>
+</blockquote>
+<h2 id="9-11-经典算法怎么选">9.11 经典算法怎么选</h2>
+<ul>
+<li>无权最短路：BFS；</li>
+<li>非负权单源最短路：Dijkstra；</li>
+<li>含负权边：考虑 Bellman-Ford；</li>
+<li>多源最短路：Floyd；</li>
+<li>连通无向网最小连线成本：MST；</li>
+<li>任务依赖排序：拓扑排序；</li>
+<li>工程工期：关键路径。</li>
+</ul>
+<p>这张“问题类型 → 算法”对应关系比单独背代码更重要。</p>
+<ul>
+<li>遍历整个图：DFS / BFS；</li>
+<li>无权最短路：BFS；</li>
+<li>连通无向带权图的最小生成树：Prim / Kruskal；</li>
+<li>DAG 先后关系：拓扑排序；</li>
+<li>AOE 工期：关键路径；</li>
+<li>非负权单源最短路：Dijkstra；</li>
+<li>任意顶点对最短路：Floyd。</li>
+</ul>
+<p>先识别问题目标和图的性质，再选算法，比只背算法名字更重要。</p>
+<h2 id="ppt-笔记知识点对照">PPT / 笔记知识点对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记知识点</th>
+<th>对应课件</th>
+<th style="text-align:right">页/幻灯片</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9.1–9.2 图的概念、术语与运算</td>
+<td><code>第九章图2020-r2(3).pptx</code></td>
+<td style="text-align:right">4–16</td>
+</tr>
+<tr>
+<td>9.3 图的存储：邻接矩阵、邻接表等</td>
+<td><code>第九章图2020-r2(3).pptx</code></td>
+<td style="text-align:right">17–23</td>
+</tr>
+<tr>
+<td>9.4 深度优先遍历 DFS</td>
+<td><code>第九章图2020-r2(3).pptx</code></td>
+<td style="text-align:right">24–39</td>
+</tr>
+<tr>
+<td>9.4 广度优先遍历 BFS</td>
+<td><code>第九章图2020-r2(3).pptx</code></td>
+<td style="text-align:right">40–55</td>
+</tr>
+<tr>
+<td>9.5 最小生成树：Prim 与 Kruskal</td>
+<td><code>第九章图2020-r2(3).pptx</code></td>
+<td style="text-align:right">56–69</td>
+</tr>
+<tr>
+<td>9.6 DAG：拓扑排序</td>
+<td><code>第九章图2020-r2(3).pptx</code></td>
+<td style="text-align:right">70–78</td>
+</tr>
+<tr>
+<td>9.6 AOE 网与关键路径</td>
+<td><code>第九章图2020-r2(3).pptx</code></td>
+<td style="text-align:right">79–87</td>
+</tr>
+<tr>
+<td>9.7 最短路径：Dijkstra、Bellman-Ford、A*、Floyd</td>
+<td><code>第九章图2020-r2(3).pptx</code></td>
+<td style="text-align:right">88–101</td>
+</tr>
+<tr>
+<td>9.8 小结与练习</td>
+<td><code>第九章图2020-r2(3).pptx</code></td>
+<td style="text-align:right">102–106</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>页码按课件自身页序计数，封面记为第 1 页/第 1 张。若同一知识点跨多页，表中给出连续范围。</p>
+</blockquote>
+</article><nav class="pn"><a href="DS_unit_8.html">← DS Unit 8</a><a href="DS_unit_10.html">DS Unit 10 →</a></nav></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li class="lv2"><a href="#本章要解决什么问题">本章要解决什么问题</a></li><li class="lv2"><a href="#9-1-图的基本定义">9.1 图的基本定义</a></li><li class="lv3"><a href="#无向图与有向图">无向图与有向图</a></li><li class="lv3"><a href="#网">网</a></li><li class="lv2"><a href="#9-2-常用术语">9.2 常用术语</a></li><li class="lv2"><a href="#9-3-图的存储">9.3 图的存储</a></li><li class="lv3"><a href="#邻接矩阵">邻接矩阵</a></li><li class="lv3"><a href="#邻接表">邻接表</a></li><li class="lv3"><a href="#邻接矩阵-2">邻接矩阵</a></li><li class="lv3"><a href="#邻接表-2">邻接表</a></li><li class="lv2"><a href="#9-4-dfs-深度优先遍历">9.4 DFS 深度优先遍历</a></li><li class="lv3"><a href="#定义">定义</a></li><li class="lv3"><a href="#有什么用">有什么用</a></li><li class="lv3"><a href="#为什么要-visited">为什么要 visited</a></li><li class="lv2"><a href="#9-5-bfs-广度优先遍历">9.5 BFS 广度优先遍历</a></li><li class="lv3"><a href="#最短路性质">最短路性质</a></li><li class="lv2"><a href="#9-6-最小生成树-mst">9.6 最小生成树 MST</a></li><li class="lv3"><a href="#问题定义">问题定义</a></li><li class="lv3"><a href="#prim">Prim</a></li><li class="lv3"><a href="#kruskal">Kruskal</a></li><li class="lv3"><a href="#二者区别">二者区别</a></li><li class="lv2"><a href="#9-7-dag-与拓扑排序">9.7 DAG 与拓扑排序</a></li><li class="lv3"><a href="#dag">DAG</a></li><li class="lv3"><a href="#aov-网">AOV 网</a></li><li class="lv3"><a href="#kahn-思路">Kahn 思路</a></li><li class="lv2"><a href="#9-8-aoe-网与关键路径">9.8 AOE 网与关键路径</a></li><li class="lv2"><a href="#9-9-单源最短路径-dijkstra">9.9 单源最短路径：Dijkstra</a></li><li class="lv3"><a href="#适用条件">适用条件</a></li><li class="lv3"><a href="#思想">思想</a></li><li class="lv3"><a href="#为什么负权边有问题">为什么负权边有问题</a></li><li class="lv2"><a href="#9-10-bellman-ford-floyd-与-a">9.10 Bellman-Ford、Floyd 与 A*</a></li><li class="lv3"><a href="#floyd-多源最短路径">Floyd：多源最短路径</a></li><li class="lv2"><a href="#9-11-经典算法怎么选">9.11 经典算法怎么选</a></li><li class="lv2"><a href="#ppt-笔记知识点对照">PPT / 笔记知识点对照</a></li></ul></div></aside></div><script src="site.js"></script></body></html>

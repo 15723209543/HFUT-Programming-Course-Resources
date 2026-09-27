@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>BP Unit 5 · 循环语句 · HFUT智能软件工程专业程序设计类课程资料</title><link href="site.css" rel="stylesheet"/></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li class="cur"><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>课程</dt><dd>程序设计基础</dd><dt>章节</dt><dd>BP Unit 5 · 循环语句</dd><dt>文件前缀</dt><dd><code>BP_</code></dd><dt>课件版本</dt><dd>1 份</dd></dl><div class="src-links"><a href="../ppt_data/第05章 循环语句.pdf">原始课件：第05章 循环语句.pdf</a><a href="../note_data/BP_unit_5.md">Markdown：BP_unit_5.md</a></div><h1>BP Unit 5 · 循环语句</h1>
+<blockquote>
+<p><strong>课程</strong>：程序设计基础<br/>
+<strong>课件来源</strong>：第05章 循环语句.pdf<br/>
+<strong>使用方式</strong>：先读“知识点总结”，需要回看老师原图、推导或完整例题时，再按文末“PPT 对照”定位页码/幻灯片。</p>
+</blockquote>
+<h2 id="本章要解决什么问题">本章要解决什么问题</h2>
+<p>如果一段操作要重复 10 次、100 次甚至直到某个条件成立，手工复制代码是不现实的。循环结构解决的就是“重复执行”问题。本章要掌握 <code>while</code>、<code>do-while</code>、<code>for</code> 三种循环，以及循环控制、嵌套循环和 <code>break/continue</code>。</p>
+<h2 id="5-1-循环的三个核心要素">5.1 循环的三个核心要素</h2>
+<p>无论是哪一种循环，都要想清楚：</p>
+<ol>
+<li><strong>初始状态</strong>：从哪里开始；</li>
+<li><strong>循环条件</strong>：什么时候继续；</li>
+<li><strong>状态更新</strong>：每轮怎样向结束条件靠近。</li>
+</ol>
+<p>例如计算 <code>1+2+...+100</code>：</p>
+<pre><code class="language-cpp">int sum = 0;
+int i = 1;
+while (i &lt;= 100) {
+    sum += i;
+    i++;
+}
+</code></pre>
+<p>这里 <code>i=1</code> 是初始状态，<code>i&lt;=100</code> 是条件，<code>i++</code> 是更新。</p>
+<h3 id="初始化-条件-更新缺一不可">初始化、条件、更新缺一不可</h3>
+<p>任何循环都应先回答三个问题：</p>
+<ol>
+<li>循环控制变量的初值是什么；</li>
+<li>在什么条件下继续；</li>
+<li>每轮怎样向终止条件靠近。</li>
+</ol>
+<p>如果第三步缺失，很容易形成死循环；如果条件写成 <code>&lt;</code> 还是 <code>&lt;=</code> 没想清楚，就会产生典型的 off-by-one（差 1）错误。</p>
+<p>循环按控制方式常见三类：</p>
+<ul>
+<li><strong>计数控制</strong>：明确执行多少次；</li>
+<li><strong>哨兵控制</strong>：遇到特殊输入值结束，例如输入 0 表示停止；</li>
+<li><strong>文件/输入结束控制</strong>：例如 <code>while (in &gt;&gt; x)</code> 一直读到文件结束或输入失败。</li>
+</ul>
+<h2 id="5-2-while-循环">5.2 <code>while</code> 循环</h2>
+<p>语法：</p>
+<pre><code class="language-cpp">while (condition) {
+    // loop body
+}
+</code></pre>
+<p>特点：<strong>先判断，再执行。</strong> 如果一开始条件就是假，循环体一次也不会执行。</p>
+<h3 id="适合场景">适合场景</h3>
+<p>当你不知道具体要循环多少次，只知道“满足某条件就继续”时，<code>while</code> 很自然。</p>
+<p>例如不断读入数字，直到输入 0：</p>
+<pre><code class="language-cpp">int x;
+cin &gt;&gt; x;
+while (x != 0) {
+    cout &lt;&lt; x * x &lt;&lt; endl;
+    cin &gt;&gt; x;
+}
+</code></pre>
+<p><code>while</code> 是“先判断再执行”，因此循环体<strong>可能一次也不执行</strong>。</p>
+<pre><code class="language-cpp">int i = 1, sum = 0;
+while (i &lt;= 100) {
+    sum += i;
+    ++i;
+}
+</code></pre>
+<p>读代码时不要只盯循环体，要沿着“条件 → 循环体 → 更新 → 回到条件”完整走一遍。</p>
+<blockquote>
+<p><strong>边界例子</strong>：若把 <code>i &lt;= 100</code> 改成 <code>i &lt; 100</code>，累加只到 99；若删除 <code>++i</code>，条件会一直为真，形成死循环。</p>
+</blockquote>
+<h2 id="5-3-do-while-循环">5.3 <code>do-while</code> 循环</h2>
+<p>语法：</p>
+<pre><code class="language-cpp">do {
+    // loop body
+} while (condition);
+</code></pre>
+<p>特点：<strong>先执行一次，再判断。</strong> 因此循环体至少执行一次。</p>
+<h3 id="适合场景-2">适合场景</h3>
+<p>菜单程序经常需要先显示一次菜单，再根据用户选择决定是否继续：</p>
+<pre><code class="language-cpp">do {
+    cout &lt;&lt; "1. continue  0. exit\n";
+    cin &gt;&gt; choice;
+} while (choice != 0);
+</code></pre>
+<p>注意 <code>while(condition)</code> 后面有分号。</p>
+<p><code>do-while</code> 是“先执行一次，再判断是否继续”，所以至少执行一次：</p>
+<pre><code class="language-cpp">do {
+    cin &gt;&gt; choice;
+} while (choice &lt; 1 || choice &gt; 4);
+</code></pre>
+<p>适合菜单输入、至少要询问一次的场景。</p>
+<p>语法最后的 <code>while(condition);</code> <strong>有分号</strong>。这和 <code>while (...) { ... }</code> 后通常不加分号的写法很容易混。</p>
+<h2 id="5-4-for-循环">5.4 <code>for</code> 循环</h2>
+<p>语法：</p>
+<pre><code class="language-cpp">for (初始化; 条件; 更新) {
+    循环体;
+}
+</code></pre>
+<p>例如：</p>
+<pre><code class="language-cpp">for (int i = 1; i &lt;= 100; i++) {
+    sum += i;
+}
+</code></pre>
+<p><code>for</code> 特别适合“计数型循环”，因为初始化、条件、更新集中在一行里。</p>
+<h3 id="for-和-while-的关系"><code>for</code> 和 <code>while</code> 的关系</h3>
+<p>上面的 <code>for</code> 可以改写为：</p>
+<pre><code class="language-cpp">int i = 1;
+while (i &lt;= 100) {
+    sum += i;
+    i++;
+}
+</code></pre>
+<p>所以三种循环并不是互相完全独立，而是不同表达形式。选择时优先考虑可读性。</p>
+<h3 id="三个表达式分别做什么">三个表达式分别做什么</h3>
+<pre><code class="language-cpp">for (初始化; 条件; 更新) {
+    循环体;
+}
+</code></pre>
+<ul>
+<li>初始化只在进入循环时执行一次；</li>
+<li>每轮先检查条件；</li>
+<li>循环体结束后执行更新，再回到条件。</li>
+</ul>
+<p>三个位置都可以在语法上省略表达式，但两个分号不能省：<code>for(;;)</code> 表示一个无限循环。初始化和更新位置还可以用逗号写多个表达式，但可读性优先，不要把一堆无关逻辑都塞进去。</p>
+<p>若在 <code>for</code> 里定义 <code>int i</code>，它的作用域通常限于这个循环：</p>
+<pre><code class="language-cpp">for (int i=0; i&lt;n; ++i) { ... }
+// 这里不能再直接使用上面的 i
+</code></pre>
+<h2 id="5-5-累加-计数-最大值-三个常见循环模型">5.5 累加、计数、最大值：三个常见循环模型</h2>
+<h3 id="累加">累加</h3>
+<pre><code class="language-cpp">int sum = 0;
+for (int i = 1; i &lt;= n; i++) {
+    sum += i;
+}
+</code></pre>
+<h3 id="计数">计数</h3>
+<p>例如统计输入中正数的个数：</p>
+<pre><code class="language-cpp">int count = 0;
+if (x &gt; 0) {
+    count++;
+}
+</code></pre>
+<p>放进循环中即可逐个统计。</p>
+<h3 id="求最大值">求最大值</h3>
+<p>通常先用第一个有效数据初始化最大值，再逐个比较：</p>
+<pre><code class="language-cpp">int max_value;
+cin &gt;&gt; max_value;
+for (int i = 1; i &lt; n; i++) {
+    int x;
+    cin &gt;&gt; x;
+    if (x &gt; max_value) {
+        max_value = x;
+    }
+}
+</code></pre>
+<p>不要随便把最大值初始成 0，因为如果所有输入都是负数就会出错。</p>
+<h2 id="5-6-嵌套循环">5.6 嵌套循环</h2>
+<p>循环内部还可以有循环。</p>
+<pre><code class="language-cpp">for (int i = 1; i &lt;= 3; i++) {
+    for (int j = 1; j &lt;= 4; j++) {
+        cout &lt;&lt; "*";
+    }
+    cout &lt;&lt; endl;
+}
+</code></pre>
+<p>外层控制行，内层控制每行输出多少个字符。</p>
+<h3 id="执行次数">执行次数</h3>
+<p>如果外层执行 <code>n</code> 次，内层每次执行 <code>m</code> 次，总体大约执行 <code>n×m</code> 次。这个思想以后分析算法复杂度非常重要。</p>
+<h3 id="复杂度和输出形状都要会分析">复杂度和输出形状都要会分析</h3>
+<p>如果外层执行 <code>n</code> 次、内层每次也执行 <code>n</code> 次，内层语句总执行约 <code>n²</code> 次。若内层次数随外层变化，例如：</p>
+<pre><code class="language-cpp">for (int i=1; i&lt;=n; ++i)
+    for (int j=1; j&lt;=i; ++j)
+        ...;
+</code></pre>
+<p>总次数是 <code>1+2+...+n = n(n+1)/2</code>。</p>
+<p>打印乘法表、三角形图案、枚举二维组合时经常使用嵌套循环。做题前先明确每一层变量分别代表“行、列、候选数”等什么含义。</p>
+<h2 id="5-7-break-与-continue">5.7 <code>break</code> 与 <code>continue</code></h2>
+<h3 id="break"><code>break</code></h3>
+<p>立即结束当前所在的最近一层循环：</p>
+<pre><code class="language-cpp">for (int i = 1; i &lt;= 100; i++) {
+    if (i == 20) break;
+    cout &lt;&lt; i &lt;&lt; ' ';
+}
+</code></pre>
+<h3 id="continue"><code>continue</code></h3>
+<p>跳过本轮剩余语句，直接进入下一轮：</p>
+<pre><code class="language-cpp">for (int i = 1; i &lt;= 10; i++) {
+    if (i % 2 == 0) continue;
+    cout &lt;&lt; i &lt;&lt; ' ';
+}
+</code></pre>
+<p>输出奇数。</p>
+<h3 id="注意嵌套循环">注意嵌套循环</h3>
+<p><code>break</code> 只结束最近的一层循环，不会自动结束所有外层循环。</p>
+<ul>
+<li><code>break</code>：立即结束<strong>当前这一层</strong>循环；</li>
+<li><code>continue</code>：跳过本轮剩余语句，进入下一轮。</li>
+</ul>
+<p>在嵌套循环中，<code>break</code> 不会自动把所有外层循环都结束。若题目要求整体退出，要额外设计标志变量、函数返回等机制。</p>
+<p>在 <code>while</code> 中使用 <code>continue</code> 时尤其要小心：如果更新语句写在 <code>continue</code> 后面，本轮更新被跳过，可能造成死循环。</p>
+<h2 id="5-8-常见算法例子">5.8 常见算法例子</h2>
+<h3 id="求阶乘">求阶乘</h3>
+<pre><code class="language-cpp">long long ans = 1;
+for (int i = 1; i &lt;= n; i++) {
+    ans *= i;
+}
+</code></pre>
+<h3 id="判断素数">判断素数</h3>
+<p>核心思想：检查是否存在能整除 <code>n</code> 的因子。</p>
+<pre><code class="language-cpp">bool prime = n &gt;= 2;
+for (int i = 2; i * i &lt;= n &amp;&amp; prime; i++) {
+    if (n % i == 0) {
+        prime = false;
+    }
+}
+</code></pre>
+<p>只检查到平方根附近即可，因为如果 <code>n=a×b</code>，不可能 <code>a</code>、<code>b</code> 都大于 <code>sqrt(n)</code>。</p>
+<h3 id="最大公约数-辗转相除">最大公约数：辗转相除</h3>
+<pre><code class="language-cpp">while (b != 0) {
+    int r = a % b;
+    a = b;
+    b = r;
+}
+</code></pre>
+<p>结束时 <code>a</code> 就是最大公约数。</p>
+<h3 id="最大公约数-素数和回文都要能手写思路">最大公约数、素数和回文都要能手写思路</h3>
+<p><strong>欧几里得算法</strong>：反复令 <code>(a,b)=(b,a%b)</code>，直到 <code>b==0</code>，此时 <code>a</code> 为最大公约数。</p>
+<p><strong>素数判断</strong>：对 <code>n&gt;1</code>，只需要试除到 <code>sqrt(n)</code>。发现一个因子即可提前结束，不需要继续除到 <code>n-1</code>。</p>
+<p><strong>十进制转十六进制</strong>：反复除以 16 取余，余数逆序组成结果；余数 10～15 对应 <code>A</code>～<code>F</code>。这类题本质上是“循环 + 余数 + 逆序处理”。</p>
+<h2 id="常见错误整理">常见错误整理</h2>
+<ul>
+<li>忘记更新循环变量，导致死循环；</li>
+<li>边界写错一位，例如 <code>&lt; n</code> 和 <code>&lt;= n</code>；</li>
+<li>循环体后误加分号；</li>
+<li>在嵌套循环里混淆 <code>i</code>、<code>j</code>；</li>
+<li><code>break</code> 以为能一次跳出所有循环；</li>
+<li>最大值、最小值初始化不合理；</li>
+<li>在循环条件中做会产生副作用的复杂表达式，导致逻辑难以跟踪。</li>
+</ul>
+<h2 id="本章小结">本章小结</h2>
+<p>循环题最重要的不是背语法，而是找到“<strong>循环不变量和变化量</strong>”：哪些数据在累积，哪个变量控制次数，什么时候结束。写完循环后最好手动模拟前两三轮和最后一轮，这样最容易发现边界错误。</p>
+<h2 id="ppt-笔记知识点对照">PPT / 笔记知识点对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记知识点</th>
+<th>对应课件</th>
+<th style="text-align:right">页/幻灯片</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5.1 while 循环与多种循环控制方式</td>
+<td><code>第05章 循环语句.pdf</code></td>
+<td style="text-align:right">3–23</td>
+</tr>
+<tr>
+<td>5.2 do-while</td>
+<td><code>第05章 循环语句.pdf</code></td>
+<td style="text-align:right">25–26</td>
+</tr>
+<tr>
+<td>5.3 for 循环及等价变化</td>
+<td><code>第05章 循环语句.pdf</code></td>
+<td style="text-align:right">28–44</td>
+</tr>
+<tr>
+<td>5.4 嵌套循环</td>
+<td><code>第05章 循环语句.pdf</code></td>
+<td style="text-align:right">46–47</td>
+</tr>
+<tr>
+<td>5.5 实例研究一</td>
+<td><code>第05章 循环语句.pdf</code></td>
+<td style="text-align:right">49–53</td>
+</tr>
+<tr>
+<td>5.6 break / continue</td>
+<td><code>第05章 循环语句.pdf</code></td>
+<td style="text-align:right">55–59</td>
+</tr>
+<tr>
+<td>5.7 实例研究二</td>
+<td><code>第05章 循环语句.pdf</code></td>
+<td style="text-align:right">61–65</td>
+</tr>
+<tr>
+<td>5.8 作业与实践</td>
+<td><code>第05章 循环语句.pdf</code></td>
+<td style="text-align:right">66–69</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>页码按课件自身页序计数，封面记为第 1 页/第 1 张。若同一知识点跨多页，表中给出连续范围。</p>
+</blockquote>
+</article><nav class="pn"><a href="BP_unit_4.html">← BP Unit 4</a><a href="BP_unit_6.html">BP Unit 6 →</a></nav></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li class="lv2"><a href="#本章要解决什么问题">本章要解决什么问题</a></li><li class="lv2"><a href="#5-1-循环的三个核心要素">5.1 循环的三个核心要素</a></li><li class="lv3"><a href="#初始化-条件-更新缺一不可">初始化、条件、更新缺一不可</a></li><li class="lv2"><a href="#5-2-while-循环">5.2 while 循环</a></li><li class="lv3"><a href="#适合场景">适合场景</a></li><li class="lv2"><a href="#5-3-do-while-循环">5.3 do-while 循环</a></li><li class="lv3"><a href="#适合场景-2">适合场景</a></li><li class="lv2"><a href="#5-4-for-循环">5.4 for 循环</a></li><li class="lv3"><a href="#for-和-while-的关系">for 和 while 的关系</a></li><li class="lv3"><a href="#三个表达式分别做什么">三个表达式分别做什么</a></li><li class="lv2"><a href="#5-5-累加-计数-最大值-三个常见循环模型">5.5 累加、计数、最大值：三个常见循环模型</a></li><li class="lv3"><a href="#累加">累加</a></li><li class="lv3"><a href="#计数">计数</a></li><li class="lv3"><a href="#求最大值">求最大值</a></li><li class="lv2"><a href="#5-6-嵌套循环">5.6 嵌套循环</a></li><li class="lv3"><a href="#执行次数">执行次数</a></li><li class="lv3"><a href="#复杂度和输出形状都要会分析">复杂度和输出形状都要会分析</a></li><li class="lv2"><a href="#5-7-break-与-continue">5.7 break 与 continue</a></li><li class="lv3"><a href="#break">break</a></li><li class="lv3"><a href="#continue">continue</a></li><li class="lv3"><a href="#注意嵌套循环">注意嵌套循环</a></li><li class="lv2"><a href="#5-8-常见算法例子">5.8 常见算法例子</a></li><li class="lv3"><a href="#求阶乘">求阶乘</a></li><li class="lv3"><a href="#判断素数">判断素数</a></li><li class="lv3"><a href="#最大公约数-辗转相除">最大公约数：辗转相除</a></li><li class="lv3"><a href="#最大公约数-素数和回文都要能手写思路">最大公约数、素数和回文都要能手写思路</a></li><li class="lv2"><a href="#常见错误整理">常见错误整理</a></li><li class="lv2"><a href="#本章小结">本章小结</a></li><li class="lv2"><a href="#ppt-笔记知识点对照">PPT / 笔记知识点对照</a></li></ul></div></aside></div><script src="site.js"></script></body></html>

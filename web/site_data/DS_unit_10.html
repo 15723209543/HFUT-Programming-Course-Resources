@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>DS Unit 10 · 查找 · HFUT智能软件工程专业程序设计类课程资料</title><link href="site.css" rel="stylesheet"/></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li class="cur"><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>课程</dt><dd>数据结构</dd><dt>章节</dt><dd>DS Unit 10 · 查找</dd><dt>文件前缀</dt><dd><code>DS_</code></dd><dt>课件版本</dt><dd>1 份</dd></dl><div class="src-links"><a href="../ppt_data/第十章查找2020(3).pptx">原始课件：第十章查找2020(3).pptx</a><a href="../note_data/DS_unit_10.md">Markdown：DS_unit_10.md</a></div><h1>DS Unit 10 · 查找</h1>
+<blockquote>
+<p><strong>课程</strong>：数据结构<br/>
+<strong>课件来源</strong>：第十章查找2020(3).pptx<br/>
+<strong>使用方式</strong>：先读“知识点总结”，需要回看老师原图、推导或完整例题时，再按文末“PPT 对照”定位页码/幻灯片。</p>
+</blockquote>
+<h2 id="本章要解决什么问题">本章要解决什么问题</h2>
+<p>查找的目标是：给定一个关键字 <code>key</code>，在数据集合中找到对应元素或确定它不存在。不同查找结构本质是在做“<strong>预处理/存储成本与查询速度之间的权衡</strong>”。</p>
+<h2 id="10-1-查找基本概念">10.1 查找基本概念</h2>
+<p>常见术语：</p>
+<ul>
+<li>查找表；</li>
+<li>关键字；</li>
+<li>查找成功/失败；</li>
+<li>静态查找表：主要查询，不频繁修改；</li>
+<li>动态查找表：查找过程中还要插入、删除。</li>
+</ul>
+<p>评价查找算法时，常看<strong>平均查找长度 ASL</strong>，即平均需要比较多少次。</p>
+<p>查找表是由同一类型记录组成的集合，关键字用来标识记录。查找可能只判断“在不在”，也可能需要返回记录、插入新记录或删除记录。</p>
+<p>衡量查找算法常用<strong>平均查找长度 ASL</strong>，即在给定查找概率下，为确定记录需要比较关键字次数的期望。不能只看某一次查了几步。</p>
+<h2 id="10-2-顺序查找">10.2 顺序查找</h2>
+<p>从第一个元素开始逐个比较：</p>
+<pre><code class="language-cpp">for (int i = 0; i &lt; n; i++)
+    if (a[i] == key) return i;
+return -1;
+</code></pre>
+<h3 id="优点">优点</h3>
+<p>数据不需要有序，结构简单。</p>
+<h3 id="缺点">缺点</h3>
+<p>最坏要比较 <code>n</code> 次，时间 <code>O(n)</code>。</p>
+<p>适合规模较小或查询次数少的场景。</p>
+<p>顺序查找从一端开始逐个比较，优点是对数据是否有序几乎没有要求，也适合链式存储；缺点是平均和最坏都要比较线性数量元素。</p>
+<p>课件中的“哨兵”技巧可以把边界判断合并进循环，减少循环体内每次都判断下标是否越界的开销。理解哨兵时要明确它只是算法技巧，不是查找表中真正新增的有效记录。</p>
+<h2 id="10-3-二分查找">10.3 二分查找</h2>
+<h3 id="前提">前提</h3>
+<p>数据必须按关键字有序，并且最好能随机访问，因此通常用于有序顺序表。</p>
+<h3 id="思想">思想</h3>
+<p>每次比较中间元素：</p>
+<ul>
+<li>等于：成功；</li>
+<li><code>key</code> 更小：只在左半区；</li>
+<li><code>key</code> 更大：只在右半区。</li>
+</ul>
+<p>每次把范围缩小约一半，因此 <code>O(log n)</code>。</p>
+<pre><code class="language-cpp">int l = 0, r = n - 1;
+while (l &lt;= r) {
+    int mid = l + (r - l) / 2;
+    if (a[mid] == key) return mid;
+    if (a[mid] &lt; key) l = mid + 1;
+    else r = mid - 1;
+}
+</code></pre>
+<h3 id="常见错误">常见错误</h3>
+<ul>
+<li><code>l &lt; r</code> / <code>l &lt;= r</code> 与更新规则不配套；</li>
+<li><code>mid</code> 更新后区间不缩小导致死循环；</li>
+<li>在无序数组上直接使用。</li>
+</ul>
+<p>二分查找要求<strong>有序的顺序存储表</strong>。每次把候选区间约缩小一半，因此时间复杂度为 <code>O(log n)</code>。</p>
+<p>链表即使“有序”，也不适合直接套普通二分查找，因为找到中间位置本身不能 <code>O(1)</code> 随机访问。</p>
+<h2 id="10-4-插值查找与斐波那契查找">10.4 插值查找与斐波那契查找</h2>
+<p>这类方法都在二分查找基础上改变“分割点”。</p>
+<ul>
+<li>插值查找尝试根据数值分布预测 key 更可能在哪；</li>
+<li>斐波那契查找按斐波那契比例划分区间。</li>
+</ul>
+<p>它们并不是任何情况下都优于二分查找，效果取决于数据分布和实现条件。</p>
+<p>插值查找根据关键字在数值区间中的比例估计位置，更适合数值分布较均匀的数据；极端不均匀时不一定比二分好。</p>
+<p>斐波那契查找利用斐波那契数对区间进行分割，本质仍是在有序表中不断缩小候选范围。考试应掌握思想和比较方式，而不是把所有变体都简单归成“二分查找完全一样”。</p>
+<h2 id="10-5-索引表查找">10.5 索引表查找</h2>
+<p>把数据分块，并额外建立较小的索引。查找时先在索引中定位块，再在块内查找。</p>
+<p>可以理解成“书的目录”：先根据目录找到大致页段，再到具体页寻找内容。</p>
+<h2 id="10-6-二叉排序树-bst">10.6 二叉排序树 BST</h2>
+<h3 id="定义">定义</h3>
+<p>对任意结点：</p>
+<ul>
+<li>左子树关键字都小于该结点；</li>
+<li>右子树关键字都大于该结点；</li>
+<li>左右子树本身也是 BST。</li>
+</ul>
+<h3 id="查找">查找</h3>
+<p>比较 key：小就去左，大就去右。路径长度取决于树高。</p>
+<h3 id="插入">插入</h3>
+<p>查找失败的位置就是新结点应该插入的位置。</p>
+<h3 id="删除">删除</h3>
+<p>分三种：</p>
+<ol>
+<li>叶子：直接删；</li>
+<li>只有一个孩子：让孩子接替；</li>
+<li>两个孩子：常用中序前驱或后继替换，再删除对应结点。</li>
+</ol>
+<h3 id="最坏情况">最坏情况</h3>
+<p>如果输入本身有序，BST 可能退化成链表，高度 <code>n</code>，查找降为 <code>O(n)</code>。</p>
+<p>BST 满足：任一结点左子树关键字小于该结点，右子树关键字大于该结点（重复关键字如何处理由具体定义约定）。因此中序遍历可得到有序序列。</p>
+<p>查找、插入都沿一条从根向下的路径进行。删除分三类：</p>
+<ol>
+<li>叶子：直接删；</li>
+<li>只有一个孩子：让父结点绕过它接到唯一孩子；</li>
+<li>两个孩子：用中序前驱/后继替代，再删除那个较容易处理的结点。</li>
+</ol>
+<p>BST 性能取决于树高。若数据按有序顺序插入，树可能退化成链，最坏查找变成 <code>O(n)</code>。</p>
+<h2 id="10-7-avl-平衡二叉树">10.7 AVL 平衡二叉树</h2>
+<p>AVL 要求每个结点左右子树高度差受限（通常不超过 1），通过旋转维持平衡。</p>
+<h3 id="为什么要旋转">为什么要旋转</h3>
+<p>插入/删除可能打破平衡。旋转不会破坏 BST 的中序有序性质，却能降低树高。</p>
+<p>常见失衡类型：LL、RR、LR、RL。复习时重点会根据插入路径判断应做单旋还是双旋。</p>
+<p>AVL 要求任一结点左右子树高度差绝对值不超过 1。插入/删除破坏平衡后，通过旋转恢复：</p>
+<ul>
+<li>LL：右旋；</li>
+<li>RR：左旋；</li>
+<li>LR：先左旋子树，再右旋；</li>
+<li>RL：先右旋子树，再左旋。</li>
+</ul>
+<p>判断旋转类型要找<strong>最靠近插入点的失衡祖先</strong>，再看从它到新结点经过“左左、右右、左右、右左”哪条路径。</p>
+<h2 id="10-8-红黑树概念">10.8 红黑树概念</h2>
+<p>红黑树也是自平衡搜索树，通过结点颜色规则控制最长路径不会比最短路径大太多，因此保证对数级基本操作。</p>
+<p>课程若只讲概念，重点理解它和 AVL 的共同目的：<strong>避免 BST 退化</strong>。</p>
+<p>红黑树通过给结点增加颜色并约束染色规则，使树高保持在对数级。它不要求像 AVL 那样高度差严格不超过 1，因此更新时往往旋转更少，但平衡程度略宽松。</p>
+<p>课程复习重点是理解“用较弱的平衡条件换取高效动态查找/插入/删除”，以及它仍能保证基本操作为 <code>O(log n)</code> 量级，不需要把它当普通 BST 随意染色。</p>
+<h2 id="10-9-b-树与-b-树">10.9 B-树与 B+树</h2>
+<p>它们是多路平衡搜索树，特别适合磁盘/数据库索引。</p>
+<h3 id="为什么不用普通-bst">为什么不用普通 BST</h3>
+<p>磁盘访问一次的代价远高于内存比较。多路树一个结点可以存多个关键字，让树高度显著降低，从而减少磁盘 I/O 次数。</p>
+<h3 id="b-树特点">B+树特点</h3>
+<p>实际数据库中常见：内部结点主要做索引，数据集中在叶子层，叶子之间还常顺序连接，便于范围查询。</p>
+<p>B-树是多路平衡查找树，适合磁盘/数据库等外存场景：一个结点保存多个关键字和多个孩子，从而降低树高，减少磁盘访问次数。</p>
+<p>B+树进一步把记录/数据主要组织在叶子层，内部结点更多承担索引作用，叶子通常按关键字顺序相连，因此范围查询和顺序访问更方便。</p>
+<blockquote>
+<p><strong>区别记忆</strong>：BST/AVL/红黑树主要是二叉结构；B-树/B+树一个结点可以有很多分支，设计目标之一是减少外存 I/O 层数。</p>
+</blockquote>
+<h2 id="10-10-散列表-hash-table">10.10 散列表 Hash Table</h2>
+<h3 id="核心思想">核心思想</h3>
+<p>通过散列函数 <code>h(key)</code> 直接计算存储位置，理想情况下查找接近 <code>O(1)</code>。</p>
+<h3 id="冲突">冲突</h3>
+<p>不同 key 可能得到相同散列地址，这叫冲突。冲突不是异常，而是必须设计处理策略的问题。</p>
+<p>常见解决：</p>
+<ul>
+<li>开放定址；</li>
+<li>链地址法。</li>
+</ul>
+<h3 id="负载因子">负载因子</h3>
+<p>表越满，冲突通常越频繁，因此散列表性能与容量设计和负载因子密切相关。</p>
+<p>散列表用散列函数把关键字映射到表位置，例如常见除留余数法 <code>H(key)=key % p</code>。不同关键字可能得到同一位置，这叫<strong>冲突</strong>。</p>
+<p>常见解决方法：</p>
+<ul>
+<li>开放定址：发生冲突后按某种探测序列寻找下一个空位置，例如线性探测；</li>
+<li>链地址：同一散列地址的记录放到一条链中。</li>
+</ul>
+<p>装填因子 <code>α = 实际元素数 / 表容量</code> 会影响冲突频率和平均查找长度。散列表平均性能可以接近 <code>O(1)</code>，但不是“永远一次就找到”。</p>
+<h2 id="10-11-查找方法怎么选">10.11 查找方法怎么选</h2>
+<ul>
+<li>小规模、无序：顺序查找；</li>
+<li>静态有序数组：二分查找；</li>
+<li>动态有序集合：平衡搜索树；</li>
+<li>大规模磁盘索引：B/B+树；</li>
+<li>追求快速精确键查询：散列表。</li>
+</ul>
+<p>真正的选择标准是数据是否有序、是否频繁增删、是否需要范围查询、数据存储介质以及空间限制。</p>
+<h2 id="ppt-笔记知识点对照">PPT / 笔记知识点对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记知识点</th>
+<th>对应课件</th>
+<th style="text-align:right">页/幻灯片</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10.1 查找概述</td>
+<td><code>第十章查找2020(3).pptx</code></td>
+<td style="text-align:right">5–10</td>
+</tr>
+<tr>
+<td>10.2.1 顺序查找</td>
+<td><code>第十章查找2020(3).pptx</code></td>
+<td style="text-align:right">11–15</td>
+</tr>
+<tr>
+<td>10.2.2 二分查找及改进</td>
+<td><code>第十章查找2020(3).pptx</code></td>
+<td style="text-align:right">16–24</td>
+</tr>
+<tr>
+<td>10.2.3 索引表查找</td>
+<td><code>第十章查找2020(3).pptx</code></td>
+<td style="text-align:right">25–28</td>
+</tr>
+<tr>
+<td>10.3.1 二叉排序树</td>
+<td><code>第十章查找2020(3).pptx</code></td>
+<td style="text-align:right">29–45</td>
+</tr>
+<tr>
+<td>10.3.2 AVL 平衡二叉树与红黑树概念</td>
+<td><code>第十章查找2020(3).pptx</code></td>
+<td style="text-align:right">46–57</td>
+</tr>
+<tr>
+<td>10.3.3 B-树与 B+树</td>
+<td><code>第十章查找2020(3).pptx</code></td>
+<td style="text-align:right">58–67</td>
+</tr>
+<tr>
+<td>10.4 散列表：散列函数、冲突与查找</td>
+<td><code>第十章查找2020(3).pptx</code></td>
+<td style="text-align:right">68–74</td>
+</tr>
+<tr>
+<td>10.5 小结与练习</td>
+<td><code>第十章查找2020(3).pptx</code></td>
+<td style="text-align:right">75–77</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>页码按课件自身页序计数，封面记为第 1 页/第 1 张。若同一知识点跨多页，表中给出连续范围。</p>
+</blockquote>
+</article><nav class="pn"><a href="DS_unit_9.html">← DS Unit 9</a><a href="DS_unit_11.html">DS Unit 11 →</a></nav></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li class="lv2"><a href="#本章要解决什么问题">本章要解决什么问题</a></li><li class="lv2"><a href="#10-1-查找基本概念">10.1 查找基本概念</a></li><li class="lv2"><a href="#10-2-顺序查找">10.2 顺序查找</a></li><li class="lv3"><a href="#优点">优点</a></li><li class="lv3"><a href="#缺点">缺点</a></li><li class="lv2"><a href="#10-3-二分查找">10.3 二分查找</a></li><li class="lv3"><a href="#前提">前提</a></li><li class="lv3"><a href="#思想">思想</a></li><li class="lv3"><a href="#常见错误">常见错误</a></li><li class="lv2"><a href="#10-4-插值查找与斐波那契查找">10.4 插值查找与斐波那契查找</a></li><li class="lv2"><a href="#10-5-索引表查找">10.5 索引表查找</a></li><li class="lv2"><a href="#10-6-二叉排序树-bst">10.6 二叉排序树 BST</a></li><li class="lv3"><a href="#定义">定义</a></li><li class="lv3"><a href="#查找">查找</a></li><li class="lv3"><a href="#插入">插入</a></li><li class="lv3"><a href="#删除">删除</a></li><li class="lv3"><a href="#最坏情况">最坏情况</a></li><li class="lv2"><a href="#10-7-avl-平衡二叉树">10.7 AVL 平衡二叉树</a></li><li class="lv3"><a href="#为什么要旋转">为什么要旋转</a></li><li class="lv2"><a href="#10-8-红黑树概念">10.8 红黑树概念</a></li><li class="lv2"><a href="#10-9-b-树与-b-树">10.9 B-树与 B+树</a></li><li class="lv3"><a href="#为什么不用普通-bst">为什么不用普通 BST</a></li><li class="lv3"><a href="#b-树特点">B+树特点</a></li><li class="lv2"><a href="#10-10-散列表-hash-table">10.10 散列表 Hash Table</a></li><li class="lv3"><a href="#核心思想">核心思想</a></li><li class="lv3"><a href="#冲突">冲突</a></li><li class="lv3"><a href="#负载因子">负载因子</a></li><li class="lv2"><a href="#10-11-查找方法怎么选">10.11 查找方法怎么选</a></li><li class="lv2"><a href="#ppt-笔记知识点对照">PPT / 笔记知识点对照</a></li></ul></div></aside></div><script src="site.js"></script></body></html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>TAOCP Unit 2 · 搜索专题 · HFUT智能软件工程专业程序设计类课程资料</title><link href="site.css" rel="stylesheet"/></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li class="cur"><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>课程</dt><dd>程序设计艺术与方法学</dd><dt>章节</dt><dd>TAOCP Unit 2 · 搜索专题</dd><dt>文件前缀</dt><dd><code>TAOCP_</code></dd><dt>课件版本</dt><dd>1 份</dd></dl><div class="src-links"><a href="../ppt_data/第二讲搜索专题.pdf">原始课件：第二讲搜索专题.pdf</a><a href="../note_data/TAOCP_unit_2.md">Markdown：TAOCP_unit_2.md</a></div><h1>TAOCP Unit 2 · 搜索专题</h1>
+<blockquote>
+<p><strong>课程</strong>：程序设计艺术与方法学<br/>
+<strong>课件来源</strong>：第二讲搜索专题.pdf<br/>
+<strong>使用方式</strong>：先读“知识点总结”，需要回看老师原图、推导或完整例题时，再按文末“PPT 对照”定位页码/幻灯片。</p>
+</blockquote>
+<h2 id="本讲要解决什么问题">本讲要解决什么问题</h2>
+<p>搜索可以理解为：<strong>状态很多，但不知道答案在哪，于是系统地枚举可能状态，并利用结构和剪枝减少无效尝试。</strong> 本讲从最简单枚举出发，重点理解 BFS、DFS，以及搜索思想如何与图算法结合。</p>
+<h2 id="2-1-搜索问题的基本模型">2.1 搜索问题的基本模型</h2>
+<p>设计搜索前先明确五件事：</p>
+<ol>
+<li><strong>状态</strong>：当前局面用什么数据表示？</li>
+<li><strong>初始状态</strong>：从哪里开始？</li>
+<li><strong>转移</strong>：当前状态可以走到哪些下一状态？</li>
+<li><strong>目标条件</strong>：什么算成功？</li>
+<li><strong>去重/剪枝</strong>：哪些状态不必再次处理？</li>
+</ol>
+<p>例如迷宫中，状态可以是 <code>(x,y)</code>，转移是上下左右四个方向，目标是到达终点。</p>
+<h2 id="2-2-枚举是最朴素的搜索">2.2 枚举是最朴素的搜索</h2>
+<p>课件用掷骰子等问题说明：搜索并不一定复杂。若状态空间很小，把全部可能情况列出并检查就是最直接的方法。</p>
+<p>关键是判断规模。例如两个骰子只有 36 种组合，完全枚举非常合理；如果状态数达到 <code>2^100</code>，无脑枚举就不可行。</p>
+<p>枚举法就是把所有候选逐个检查。它不是“低级算法”，而是搜索思想最直接的起点。课件用掷骰子、年龄推理、街道竞赛等问题说明：先明确状态空间，再判断能否全部枚举；如果规模太大，再考虑剪枝、BFS、DFS 等更系统的方法。</p>
+<h2 id="2-3-bfs-宽度优先搜索">2.3 BFS 宽度优先搜索</h2>
+<h3 id="定义">定义</h3>
+<p>BFS 按距离起点的“层”逐层扩展：先处理一步能到的状态，再处理两步能到的状态。</p>
+<h3 id="为什么用队列">为什么用队列</h3>
+<p>先被发现的状态先扩展，正好符合 FIFO。</p>
+<pre><code class="language-cpp">queue&lt;State&gt; q;
+q.push(start);
+vis[start] = true;
+while (!q.empty()) {
+    auto u = q.front(); q.pop();
+    for (auto v : next(u)) {
+        if (!vis[v]) {
+            vis[v] = true;
+            q.push(v);
+        }
+    }
+}
+</code></pre>
+<h3 id="最短步数">最短步数</h3>
+<p>当每一步代价相同，BFS 第一次到达一个状态时，路径步数最少。因为所有更短层次已经先被处理完。</p>
+<h3 id="例子-最少几步走出迷宫">例子：最少几步走出迷宫</h3>
+<p>把起点距离设为 0。每扩展到未访问邻格：</p>
+<p><code>dist[v] = dist[u] + 1</code></p>
+<p>第一次到终点的 <code>dist</code> 就是最少步数。</p>
+<h3 id="限制">限制</h3>
+<p>BFS 会保存较多同层状态，状态空间宽时内存压力大。</p>
+<h3 id="图论版-bfs-要会记录三类信息">图论版 BFS 要会记录三类信息</h3>
+<p>除队列外，经典 BFS 常记录：</p>
+<ul>
+<li>颜色/访问状态：白色未发现、灰色已发现但邻边未处理完、黑色处理完成；</li>
+<li><code>d[v]</code>：从源点到 <code>v</code> 的层数/距离；</li>
+<li><code>π[v]</code>：<code>v</code> 在 BFS 树中的前驱。</li>
+</ul>
+<p>当从 <code>u</code> 发现白色邻点 <code>v</code> 时，设置 <code>v</code> 为已发现、<code>d[v]=d[u]+1</code>、<code>π[v]=u</code> 并入队。BFS 结束后，沿前驱链可以恢复源点到目标点的一条最短边数路径。</p>
+<p>BFS 的“最短”仅适用于每条边代价相同的情形；有权图要根据边权性质选择其他算法。</p>
+<h2 id="2-4-dfs-深度优先搜索">2.4 DFS 深度优先搜索</h2>
+<h3 id="定义-2">定义</h3>
+<p>DFS 先沿一个分支尽可能深入，走不通再回退。</p>
+<pre><code class="language-cpp">void dfs(State u) {
+    vis[u] = true;
+    for (auto v : next(u))
+        if (!vis[v]) dfs(v);
+}
+</code></pre>
+<h3 id="适合场景">适合场景</h3>
+<ul>
+<li>找任意一个可行解；</li>
+<li>枚举组合/排列；</li>
+<li>回溯；</li>
+<li>连通性和图结构分析。</li>
+</ul>
+<h3 id="例子-从-n-个数中选择若干个">例子：从 n 个数中选择若干个</h3>
+<p>每个数都有“选/不选”两个分支，DFS 可以沿决策树递归，遍历所有组合。</p>
+<p>DFS 可以递归实现，也可以显式使用栈。它会形成一棵或多棵 DFS 树/森林。相比 BFS 更强调“沿一个分支深入到底”，因此常用于连通性、拓扑结构、回溯搜索等。</p>
+<p>如果图可能不连通，应对所有尚未访问的顶点启动新的 DFS，而不是只从一个源点调用一次。</p>
+<h2 id="2-5-dfs-的发现时间与完成时间">2.5 DFS 的发现时间与完成时间</h2>
+<p>图论分析中可记录：</p>
+<ul>
+<li>发现一个顶点的时间；</li>
+<li>完成该顶点所有邻接分支后的时间。</li>
+</ul>
+<p>一个顶点的时间区间会与其 DFS 子孙的区间形成嵌套关系，这就是课件中“括号性质”的直观来源。</p>
+<p>这些时间戳可用于判断祖先关系、分析边类型等。</p>
+<p>经典 DFS 给每个顶点记录两个时间戳：</p>
+<ul>
+<li><code>d[u]</code>：第一次发现顶点 <code>u</code> 的时间；</li>
+<li><code>f[u]</code>：<code>u</code> 的所有邻接搜索都完成、准备返回时的时间。</li>
+</ul>
+<p>对某个 DFS 子孙关系，时间区间 <code>[d[u], f[u]]</code> 会形成包含关系。课件中的<strong>括号定理</strong>正是用时间区间是否嵌套来刻画 DFS 森林中的祖先/后代关系。</p>
+<h2 id="2-6-边分类的理解">2.6 边分类的理解</h2>
+<p>在 DFS 过程中，边可能对应：</p>
+<ul>
+<li>生成 DFS 树的新边；</li>
+<li>指向祖先的回边；</li>
+<li>其他跨越关系。</li>
+</ul>
+<p>不同图类型下分类细节不同。学习重点是理解：<strong>DFS 不只是遍历顺序，它还能暴露图的结构。</strong></p>
+<p>在 DFS 中，有向图的边可根据搜索过程分成树边、后向边、前向边、交叉边等。判断时既要看端点颜色/访问状态，也可以结合发现和完成时间。</p>
+<p>后向边从后代指回祖先，它与有向环关系密切：对有向图做 DFS，如果存在后向边，就说明存在有向环。这是拓扑排序等算法判断环的重要理论基础。</p>
+<h2 id="2-7-搜索中的-visited">2.7 搜索中的 visited</h2>
+<p>如果状态可以通过不同路径重复到达，不去重会造成指数级重复甚至死循环。</p>
+<h3 id="什么时候标记">什么时候标记</h3>
+<p>BFS 中通常在<strong>入队时立即标记</strong>，防止同一状态被多个父状态重复入队。</p>
+<p>DFS 中通常在进入状态时标记，并根据题目判断回溯时是否需要取消标记：</p>
+<ul>
+<li>图遍历：一般不取消；</li>
+<li>排列组合：路径级选择标记常需要恢复。</li>
+</ul>
+<h2 id="2-8-剪枝">2.8 剪枝</h2>
+<p>剪枝就是在确定某分支不可能产生更好/合法结果时，提前停止继续搜索。</p>
+<p>常见剪枝：</p>
+<ul>
+<li>约束剪枝：已经违反题目条件；</li>
+<li>最优性剪枝：当前代价已经不可能优于已有答案；</li>
+<li>对称性剪枝：多个状态本质等价，只留一个。</li>
+</ul>
+<p>剪枝不会改变正确答案，但可以显著减少搜索量。</p>
+<h2 id="2-9-最小生成树在搜索专题中的位置">2.9 最小生成树在搜索专题中的位置</h2>
+<p>课件把 MST 放在搜索专题中，是因为它也体现“从大量候选边中按规则寻找最优结构”。</p>
+<p>目标：让所有顶点连通、不成环、总边权最小。</p>
+<p>可以联想到：</p>
+<ul>
+<li>Prim：从已选择顶点向外扩展最小连接边；</li>
+<li>Kruskal：按边权从小到大尝试加入。</li>
+</ul>
+<p>它们都不是“枚举所有生成树再比较”，而是利用问题性质大幅减少搜索。</p>
+<p>课件在 BFS 与 DFS 之间专门讲了最小生成树，重点是“如何从许多候选边中一步步选出安全边”。</p>
+<p><strong>割</strong>把顶点集合分成两部分；跨越该割的边中，权值最小的边称轻边。在满足相应条件时，轻边可以作为某棵 MST 的安全边。</p>
+<ul>
+<li>Kruskal：按边权从小到大选，不成环就加入；</li>
+<li>Prim：维护一棵正在增长的树，每次选连接树内与树外的最轻边。</li>
+</ul>
+<p>两者都依赖贪心选择，但维护的中间结构不同。</p>
+<h2 id="2-10-bfs-与-dfs-怎么选">2.10 BFS 与 DFS 怎么选</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>需求</th>
+<th>常见选择</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无权最短步数</td>
+<td>BFS</td>
+</tr>
+<tr>
+<td>找一个解、回溯枚举</td>
+<td>DFS</td>
+</tr>
+<tr>
+<td>状态树很深、每层分支不大</td>
+<td>DFS 更省内存</td>
+</tr>
+<tr>
+<td>需要按层次扩展</td>
+<td>BFS</td>
+</tr>
+</tbody>
+</table></div>
+<p>若每条转移代价不相同，就不能简单认为 BFS 给最短代价，需要考虑 Dijkstra 等算法。</p>
+<h2 id="2-11-搜索题的通用写题模板">2.11 搜索题的通用写题模板</h2>
+<p>拿到题目时不要先写递归，先在纸上回答：</p>
+<ul>
+<li>状态变量是什么；</li>
+<li>下一步有哪些；</li>
+<li>怎么判重；</li>
+<li>终止条件是什么；</li>
+<li>是否要求最短/最优；</li>
+<li>状态总数大约多大。</li>
+</ul>
+<p>这些问题回答清楚，代码通常只是把模型翻译出来。</p>
+<p>除了写 BFS/DFS 骨架，还要明确四件事：</p>
+<ol>
+<li>状态如何表示；</li>
+<li>从一个状态能产生哪些后继；</li>
+<li>如何判重/标记访问；</li>
+<li>什么时候算成功，是否需要恢复路径。</li>
+</ol>
+<p>如果用 DFS 回溯，还要多检查“进入下一层前做了什么修改，返回后是否需要撤销”；如果用 BFS 求最短步数，则通常在入队时就记录距离和前驱。</p>
+<h2 id="ppt-笔记知识点对照">PPT / 笔记知识点对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记知识点</th>
+<th>对应课件</th>
+<th style="text-align:right">页/幻灯片</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>搜索思想引例：枚举等</td>
+<td><code>第二讲搜索专题.pdf</code></td>
+<td style="text-align:right">2–6</td>
+</tr>
+<tr>
+<td>2.1 宽度优先搜索 BFS</td>
+<td><code>第二讲搜索专题.pdf</code></td>
+<td style="text-align:right">8–17</td>
+</tr>
+<tr>
+<td>2.2 最小生成树的形成和求解</td>
+<td><code>第二讲搜索专题.pdf</code></td>
+<td style="text-align:right">19–31</td>
+</tr>
+<tr>
+<td>2.3 深度优先搜索 DFS</td>
+<td><code>第二讲搜索专题.pdf</code></td>
+<td style="text-align:right">34–48</td>
+</tr>
+<tr>
+<td>2.4 搜索扩充与综合问题</td>
+<td><code>第二讲搜索专题.pdf</code></td>
+<td style="text-align:right">50–57</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>页码按课件自身页序计数，封面记为第 1 页/第 1 张。若同一知识点跨多页，表中给出连续范围。</p>
+</blockquote>
+</article><nav class="pn"><a href="TAOCP_unit_1.html">← TAOCP Unit 1</a><a href="TAOCP_unit_3.html">TAOCP Unit 3 →</a></nav></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li class="lv2"><a href="#本讲要解决什么问题">本讲要解决什么问题</a></li><li class="lv2"><a href="#2-1-搜索问题的基本模型">2.1 搜索问题的基本模型</a></li><li class="lv2"><a href="#2-2-枚举是最朴素的搜索">2.2 枚举是最朴素的搜索</a></li><li class="lv2"><a href="#2-3-bfs-宽度优先搜索">2.3 BFS 宽度优先搜索</a></li><li class="lv3"><a href="#定义">定义</a></li><li class="lv3"><a href="#为什么用队列">为什么用队列</a></li><li class="lv3"><a href="#最短步数">最短步数</a></li><li class="lv3"><a href="#例子-最少几步走出迷宫">例子：最少几步走出迷宫</a></li><li class="lv3"><a href="#限制">限制</a></li><li class="lv3"><a href="#图论版-bfs-要会记录三类信息">图论版 BFS 要会记录三类信息</a></li><li class="lv2"><a href="#2-4-dfs-深度优先搜索">2.4 DFS 深度优先搜索</a></li><li class="lv3"><a href="#定义-2">定义</a></li><li class="lv3"><a href="#适合场景">适合场景</a></li><li class="lv3"><a href="#例子-从-n-个数中选择若干个">例子：从 n 个数中选择若干个</a></li><li class="lv2"><a href="#2-5-dfs-的发现时间与完成时间">2.5 DFS 的发现时间与完成时间</a></li><li class="lv2"><a href="#2-6-边分类的理解">2.6 边分类的理解</a></li><li class="lv2"><a href="#2-7-搜索中的-visited">2.7 搜索中的 visited</a></li><li class="lv3"><a href="#什么时候标记">什么时候标记</a></li><li class="lv2"><a href="#2-8-剪枝">2.8 剪枝</a></li><li class="lv2"><a href="#2-9-最小生成树在搜索专题中的位置">2.9 最小生成树在搜索专题中的位置</a></li><li class="lv2"><a href="#2-10-bfs-与-dfs-怎么选">2.10 BFS 与 DFS 怎么选</a></li><li class="lv2"><a href="#2-11-搜索题的通用写题模板">2.11 搜索题的通用写题模板</a></li><li class="lv2"><a href="#ppt-笔记知识点对照">PPT / 笔记知识点对照</a></li></ul></div></aside></div><script src="site.js"></script></body></html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>BP Unit 4 · 数学函数、字符和字符串 · HFUT智能软件工程专业程序设计类课程资料</title><link href="site.css" rel="stylesheet"/></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li class="cur"><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>课程</dt><dd>程序设计基础</dd><dt>章节</dt><dd>BP Unit 4 · 数学函数、字符和字符串</dd><dt>文件前缀</dt><dd><code>BP_</code></dd><dt>课件版本</dt><dd>1 份</dd></dl><div class="src-links"><a href="../ppt_data/第04章 数学函数、字符和字符串.pdf">原始课件：第04章 数学函数、字符和字符串.pdf</a><a href="../note_data/BP_unit_4.md">Markdown：BP_unit_4.md</a></div><h1>BP Unit 4 · 数学函数、字符和字符串</h1>
+<blockquote>
+<p><strong>课程</strong>：程序设计基础<br/>
+<strong>课件来源</strong>：第04章 数学函数、字符和字符串.pdf<br/>
+<strong>使用方式</strong>：先读“知识点总结”，需要回看老师原图、推导或完整例题时，再按文末“PPT 对照”定位页码/幻灯片。</p>
+</blockquote>
+<h2 id="本章要解决什么问题">本章要解决什么问题</h2>
+<p>本章是在“基本类型和表达式”基础上的扩展：学习常用数学函数、字符处理、<code>string</code> 字符串、格式化输出，以及最基础的文件读写。它们的共同点是：<strong>很多常用功能不需要自己从零实现，可以直接使用标准库。</strong></p>
+<h2 id="4-1-数学函数">4.1 数学函数</h2>
+<p>C++ 的 <code>&lt;cmath&gt;</code> 提供大量数学函数。</p>
+<h3 id="常见函数">常见函数</h3>
+<ul>
+<li><code>sqrt(x)</code>：平方根；</li>
+<li><code>pow(a,b)</code>：<code>a</code> 的 <code>b</code> 次幂；</li>
+<li><code>sin(x)</code>、<code>cos(x)</code>、<code>tan(x)</code>：三角函数，参数通常使用弧度；</li>
+<li><code>log(x)</code>：自然对数；</li>
+<li><code>log10(x)</code>：以 10 为底的对数；</li>
+<li><code>exp(x)</code>：<code>e^x</code>；</li>
+<li><code>ceil(x)</code>：向上取整；</li>
+<li><code>floor(x)</code>：向下取整；</li>
+<li><code>abs(x)</code>：绝对值；</li>
+<li><code>min(a,b)</code>、<code>max(a,b)</code>：较小值、较大值。</li>
+</ul>
+<h3 id="例子-计算两点距离">例子：计算两点距离</h3>
+<pre><code class="language-cpp">#include &lt;cmath&gt;
+
+double dx = x1 - x2;
+double dy = y1 - y2;
+double d = sqrt(dx * dx + dy * dy);
+</code></pre>
+<h3 id="注意-角度与弧度">注意：角度与弧度</h3>
+<p><code>sin</code> 等函数通常接收弧度。角度转弧度：</p>
+<pre><code class="language-cpp">radian = degree * PI / 180.0;
+</code></pre>
+<h3 id="cmath-中要会认的函数"><code>&lt;cmath&gt;</code> 中要会认的函数</h3>
+<p>常用函数包括：</p>
+<ul>
+<li><code>sin</code>、<code>cos</code>、<code>tan</code>：参数是<strong>弧度</strong>而不是角度；</li>
+<li><code>asin</code>、<code>acos</code>、<code>atan</code>：返回相应的弧度角；</li>
+<li><code>exp(x)</code>：(e^x)；<code>log(x)</code>：自然对数；<code>log10(x)</code>：常用对数；</li>
+<li><code>pow(a,b)</code>：(a^b)；<code>sqrt(x)</code>：平方根；</li>
+<li><code>ceil(x)</code>：向上取整；<code>floor(x)</code>：向下取整。</li>
+</ul>
+<p><code>ceil/floor</code> 不是“四舍五入”。例如 <code>ceil(-5.8)=-5.0</code>，<code>floor(-5.1)=-6.0</code>。</p>
+<p>角度转弧度常写：</p>
+<pre><code class="language-cpp">double rad = degree * PI / 180.0;
+</code></pre>
+<p>如果 <code>sqrt</code> 的参数为负数、<code>log</code> 的参数不在定义域内，就不能指望得到正常的实数结果。</p>
+<p>课件还介绍 <code>min</code>、<code>max</code>、<code>abs</code>，分别用于最小值、最大值和绝对值。调用时要注意参数类型与所包含的头文件。</p>
+<h2 id="4-2-char-字符类型">4.2 <code>char</code> 字符类型</h2>
+<p>字符变量只保存一个字符：</p>
+<pre><code class="language-cpp">char ch = 'A';
+</code></pre>
+<p>注意：</p>
+<ul>
+<li>单个字符用单引号 <code>'A'</code>；</li>
+<li>字符串用双引号 <code>"ABC"</code>；</li>
+<li><code>'A'</code> 与 <code>"A"</code> 类型不同。</li>
+</ul>
+<h3 id="字符编码">字符编码</h3>
+<p>字符在内存中也用数字编码表示。ASCII 中例如：</p>
+<ul>
+<li><code>'0'</code> 到 <code>'9'</code> 连续；</li>
+<li><code>'A'</code> 到 <code>'Z'</code> 连续；</li>
+<li><code>'a'</code> 到 <code>'z'</code> 连续。</li>
+</ul>
+<p>因此可以利用字符差值做简单转换：</p>
+<pre><code class="language-cpp">int digit = ch - '0';
+</code></pre>
+<p>前提是 <code>ch</code> 确实是数字字符。</p>
+<h3 id="字符常量和字符串常量不要混">字符常量和字符串常量不要混</h3>
+<ul>
+<li><code>'A'</code> 是一个字符常量；</li>
+<li><code>"A"</code> 是字符串字面量，内部还包含结尾标记；</li>
+<li><code>'7'</code> 是字符 7，不等于整数 7。</li>
+</ul>
+<p>字符可以与整数编码互相转换。例如：</p>
+<pre><code class="language-cpp">char c = 'A';
+cout &lt;&lt; static_cast&lt;int&gt;(c);   // 可看到字符编码
+</code></pre>
+<p>字符之间做加减时，本质上是在对编码进行运算。正因为英文字母和数字字符在 ASCII 中连续，才可以用诸如 <code>c-'0'</code> 把数字字符转换成对应数值。</p>
+<blockquote>
+<p><strong>易错点</strong>：把一个较大的整数转换为 <code>char</code> 时，只能保留目标字符类型能表示的编码部分，结果依赖字符集/实现，不应把任意整数都当“可读字符”。</p>
+</blockquote>
+<h2 id="4-3-转义字符">4.3 转义字符</h2>
+<p>有些字符不方便直接写，可以使用反斜杠：</p>
+<ul>
+<li><code>\n</code> 换行；</li>
+<li><code>\t</code> 制表；</li>
+<li><code>\\</code> 反斜杠；</li>
+<li><code>\"</code> 双引号；</li>
+<li><code>\'</code> 单引号。</li>
+</ul>
+<p>例如：</p>
+<pre><code class="language-cpp">cout &lt;&lt; "name\tscore\n";
+</code></pre>
+<h2 id="4-4-字符判断与转换函数">4.4 字符判断与转换函数</h2>
+<p><code>&lt;cctype&gt;</code> 中有很多字符函数，例如：</p>
+<ul>
+<li><code>isdigit(ch)</code>：是否为数字字符；</li>
+<li><code>isalpha(ch)</code>：是否为字母；</li>
+<li><code>isalnum(ch)</code>：是否为字母或数字；</li>
+<li><code>islower(ch)</code> / <code>isupper(ch)</code>：是否为大小写字母；</li>
+<li><code>tolower(ch)</code> / <code>toupper(ch)</code>：大小写转换。</li>
+</ul>
+<p>例子：</p>
+<pre><code class="language-cpp">if (isdigit(ch)) {
+    cout &lt;&lt; "digit";
+}
+</code></pre>
+<p>这些函数通常比自己手写大量范围判断更清晰。</p>
+<h3 id="cctype-比手写范围判断更清楚"><code>&lt;cctype&gt;</code> 比手写范围判断更清楚</h3>
+<p>常见函数有 <code>isdigit</code>、<code>isalpha</code>、<code>isalnum</code>、<code>islower</code>、<code>isupper</code>、<code>tolower</code>、<code>toupper</code> 等。</p>
+<pre><code class="language-cpp">if (isdigit(c)) {
+    int x = c - '0';
+}
+</code></pre>
+<p><code>tolower/toupper</code> 返回转换后的字符编码，不会神奇地自动改掉原变量；若要保存结果，应赋回变量。</p>
+<h2 id="4-5-string-字符串">4.5 <code>string</code> 字符串</h2>
+<p>C++ 的 <code>string</code> 可以直接表示一串字符：</p>
+<pre><code class="language-cpp">#include &lt;string&gt;
+string name = "Alice";
+</code></pre>
+<h3 id="常用操作">常用操作</h3>
+<pre><code class="language-cpp">name.length();      // 长度
+name.size();        // 长度，与 length 类似
+name[0];            // 第一个字符
+name + "!";         // 拼接
+name == "Alice";    // 比较
+</code></pre>
+<h3 id="输入字符串">输入字符串</h3>
+<pre><code class="language-cpp">cin &gt;&gt; name;
+</code></pre>
+<p>只读取到空白处；如果要读取一整行：</p>
+<pre><code class="language-cpp">getline(cin, line);
+</code></pre>
+<p>如果前面刚使用过 <code>cin &gt;&gt;</code>，输入缓冲区里可能还留着换行符，需要特别注意 <code>getline</code> 读到空行的问题。</p>
+<h3 id="示例-统计字母个数">示例：统计字母个数</h3>
+<pre><code class="language-cpp">int count = 0;
+for (char ch : text) {
+    if (isalpha(ch)) {
+        count++;
+    }
+}
+</code></pre>
+<p>即使暂时还没正式学循环，也可以先理解思路：逐个检查字符串里的字符。</p>
+<h3 id="输入-下标和常见成员函数">输入、下标和常见成员函数</h3>
+<p><code>string</code> 是 C++ 标准库字符串类型，默认构造得到空串。常见操作包括：</p>
+<pre><code class="language-cpp">string s = "hello";
+cout &lt;&lt; s.length();
+cout &lt;&lt; s[0];
+s += " world";
+</code></pre>
+<p>有效下标是 <code>0</code> 到 <code>length()-1</code>。<code>s[i]</code> 越界通常不会替你做可靠检查，<code>s.at(i)</code> 则会进行范围检查并在越界时报告异常。</p>
+<p><code>cin &gt;&gt; s</code> 读取到空白字符就停止，所以姓名、句子等可能包含空格时应使用：</p>
+<pre><code class="language-cpp">getline(cin, s);
+</code></pre>
+<p>如果前面刚用过 <code>cin &gt;&gt;</code>，缓冲区里可能还留有换行符，要理解为什么第一次 <code>getline</code> 可能读到空行。</p>
+<p>字符串的 <code>+</code> 用于拼接，但直接把两个纯字符串字面量相加并不等价于 <code>string</code> 拼接。保险写法是让至少一侧先成为 <code>string</code>：</p>
+<pre><code class="language-cpp">string s = string("hello ") + "world";
+</code></pre>
+<h2 id="4-6-格式化控制台输出">4.6 格式化控制台输出</h2>
+<p><code>&lt;iomanip&gt;</code> 可以控制显示格式。</p>
+<h3 id="常见工具">常见工具</h3>
+<pre><code class="language-cpp">fixed
+setprecision(n)
+setw(n)
+left
+right
+</code></pre>
+<p>例如保留两位小数：</p>
+<pre><code class="language-cpp">cout &lt;&lt; fixed &lt;&lt; setprecision(2) &lt;&lt; 3.14159;
+</code></pre>
+<p>输出 <code>3.14</code>。</p>
+<p><code>setprecision</code> 的含义会受到 <code>fixed</code> 等格式标志影响，所以建议两者结合使用。</p>
+<h3 id="setprecision-是否配合-fixed-含义不同"><code>setprecision</code> 是否配合 <code>fixed</code>，含义不同</h3>
+<pre><code class="language-cpp">cout &lt;&lt; setprecision(4) &lt;&lt; x;
+</code></pre>
+<p>通常表示总有效数字控制；而：</p>
+<pre><code class="language-cpp">cout &lt;&lt; fixed &lt;&lt; setprecision(4) &lt;&lt; x;
+</code></pre>
+<p>表示小数点后保留 4 位。</p>
+<p><code>setw(n)</code> 设置的是<strong>最小字段宽度</strong>，而且通常只对紧接着的下一项输出有效。<code>left</code>、<code>right</code> 控制对齐，<code>showpoint</code> 可要求显示小数点和尾随 0。</p>
+<blockquote>
+<p><strong>易错点</strong>：格式控制状态有的只影响下一次输出（如 <code>setw</code>），有的会持续影响后续输出（如 <code>fixed</code>、<code>left/right</code>）。不要把它们都当“一次性设置”。</p>
+</blockquote>
+<h2 id="4-7-简单文件输入输出">4.7 简单文件输入输出</h2>
+<p>文件流与 <code>cin/cout</code> 的思想非常相似。</p>
+<h3 id="写文件">写文件</h3>
+<pre><code class="language-cpp">#include &lt;fstream&gt;
+ofstream fout("data.txt");
+if (fout) {
+    fout &lt;&lt; "hello" &lt;&lt; endl;
+}
+fout.close();
+</code></pre>
+<h3 id="读文件">读文件</h3>
+<pre><code class="language-cpp">ifstream fin("data.txt");
+string word;
+while (fin &gt;&gt; word) {
+    cout &lt;&lt; word &lt;&lt; endl;
+}
+fin.close();
+</code></pre>
+<h3 id="为什么要判断文件是否打开成功">为什么要判断文件是否打开成功</h3>
+<p>文件路径写错、权限不足等都可能导致打开失败。更稳妥的写法是先检查流状态：</p>
+<pre><code class="language-cpp">if (!fin) {
+    cout &lt;&lt; "open failed";
+    return 1;
+}
+</code></pre>
+<h3 id="文件流的基本步骤">文件流的基本步骤</h3>
+<p>写文件：</p>
+<pre><code class="language-cpp">ofstream out("data.txt");
+if (!out) {
+    cout &lt;&lt; "open failed";
+    return 1;
+}
+out &lt;&lt; 123 &lt;&lt; ' ' &lt;&lt; 4.5 &lt;&lt; endl;
+out.close();
+</code></pre>
+<p>读文件类似使用 <code>ifstream</code>。一定要先判断文件是否成功打开，再读取。</p>
+<p>Windows 路径中的反斜杠在字符串里有转义含义，例如 <code>"D:\\data\\a.txt"</code>。如果少写反斜杠，可能把 <code>\n</code>、<code>\t</code> 等误解释成转义序列。</p>
+<h2 id="常见错误整理">常见错误整理</h2>
+<ul>
+<li>混淆字符 <code>'A'</code> 与字符串 <code>"A"</code>；</li>
+<li>三角函数把角度直接当弧度；</li>
+<li><code>cin &gt;&gt;</code> 与 <code>getline</code> 混用时忽略残留换行；</li>
+<li>误以为 <code>ceil</code>/<code>floor</code> 是四舍五入；</li>
+<li>文件未成功打开就直接读写；</li>
+<li>以为 <code>setprecision(2)</code> 永远代表“两位小数”。</li>
+</ul>
+<h2 id="本章小结">本章小结</h2>
+<p>这一章的重点不是死背所有库函数，而是建立“先查标准库”的意识。遇到数学运算、字符判断、字符串操作、格式化、文件读写时，先想想标准库是否已经提供成熟工具。</p>
+<h2 id="ppt-笔记知识点对照">PPT / 笔记知识点对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记知识点</th>
+<th>对应课件</th>
+<th style="text-align:right">页/幻灯片</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4.1 cmath 数学函数</td>
+<td><code>第04章 数学函数、字符和字符串.pdf</code></td>
+<td style="text-align:right">3–5</td>
+</tr>
+<tr>
+<td>4.2 字符类型、ASCII、转义与字符运算</td>
+<td><code>第04章 数学函数、字符和字符串.pdf</code></td>
+<td style="text-align:right">7–16</td>
+</tr>
+<tr>
+<td>4.3 cctype 字符函数</td>
+<td><code>第04章 数学函数、字符和字符串.pdf</code></td>
+<td style="text-align:right">18–20</td>
+</tr>
+<tr>
+<td>4.4 string 字符串类型与操作</td>
+<td><code>第04章 数学函数、字符和字符串.pdf</code></td>
+<td style="text-align:right">22–29</td>
+</tr>
+<tr>
+<td>4.5 iomanip 格式化控制台输出</td>
+<td><code>第04章 数学函数、字符和字符串.pdf</code></td>
+<td style="text-align:right">31–39</td>
+</tr>
+<tr>
+<td>4.6 简单文件输入输出</td>
+<td><code>第04章 数学函数、字符和字符串.pdf</code></td>
+<td style="text-align:right">41–44</td>
+</tr>
+<tr>
+<td>4.7 作业与实践</td>
+<td><code>第04章 数学函数、字符和字符串.pdf</code></td>
+<td style="text-align:right">46–47</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>页码按课件自身页序计数，封面记为第 1 页/第 1 张。若同一知识点跨多页，表中给出连续范围。</p>
+</blockquote>
+</article><nav class="pn"><a href="BP_unit_3.html">← BP Unit 3</a><a href="BP_unit_5.html">BP Unit 5 →</a></nav></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li class="lv2"><a href="#本章要解决什么问题">本章要解决什么问题</a></li><li class="lv2"><a href="#4-1-数学函数">4.1 数学函数</a></li><li class="lv3"><a href="#常见函数">常见函数</a></li><li class="lv3"><a href="#例子-计算两点距离">例子：计算两点距离</a></li><li class="lv3"><a href="#注意-角度与弧度">注意：角度与弧度</a></li><li class="lv3"><a href="#cmath-中要会认的函数">&lt;cmath&gt; 中要会认的函数</a></li><li class="lv2"><a href="#4-2-char-字符类型">4.2 char 字符类型</a></li><li class="lv3"><a href="#字符编码">字符编码</a></li><li class="lv3"><a href="#字符常量和字符串常量不要混">字符常量和字符串常量不要混</a></li><li class="lv2"><a href="#4-3-转义字符">4.3 转义字符</a></li><li class="lv2"><a href="#4-4-字符判断与转换函数">4.4 字符判断与转换函数</a></li><li class="lv3"><a href="#cctype-比手写范围判断更清楚">&lt;cctype&gt; 比手写范围判断更清楚</a></li><li class="lv2"><a href="#4-5-string-字符串">4.5 string 字符串</a></li><li class="lv3"><a href="#常用操作">常用操作</a></li><li class="lv3"><a href="#输入字符串">输入字符串</a></li><li class="lv3"><a href="#示例-统计字母个数">示例：统计字母个数</a></li><li class="lv3"><a href="#输入-下标和常见成员函数">输入、下标和常见成员函数</a></li><li class="lv2"><a href="#4-6-格式化控制台输出">4.6 格式化控制台输出</a></li><li class="lv3"><a href="#常见工具">常见工具</a></li><li class="lv3"><a href="#setprecision-是否配合-fixed-含义不同">setprecision 是否配合 fixed，含义不同</a></li><li class="lv2"><a href="#4-7-简单文件输入输出">4.7 简单文件输入输出</a></li><li class="lv3"><a href="#写文件">写文件</a></li><li class="lv3"><a href="#读文件">读文件</a></li><li class="lv3"><a href="#为什么要判断文件是否打开成功">为什么要判断文件是否打开成功</a></li><li class="lv3"><a href="#文件流的基本步骤">文件流的基本步骤</a></li><li class="lv2"><a href="#常见错误整理">常见错误整理</a></li><li class="lv2"><a href="#本章小结">本章小结</a></li><li class="lv2"><a href="#ppt-笔记知识点对照">PPT / 笔记知识点对照</a></li></ul></div></aside></div><script src="site.js"></script></body></html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>BP Unit 9 · 指针及动态内存管理 · HFUT智能软件工程专业程序设计类课程资料</title><link href="site.css" rel="stylesheet"/></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li class="cur"><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>课程</dt><dd>程序设计基础</dd><dt>章节</dt><dd>BP Unit 9 · 指针及动态内存管理</dd><dt>文件前缀</dt><dd><code>BP_</code></dd><dt>课件版本</dt><dd>1 份</dd></dl><div class="src-links"><a href="../ppt_data/第09章 指针及动态内存管理.pdf">原始课件：第09章 指针及动态内存管理.pdf</a><a href="../note_data/BP_unit_9.md">Markdown：BP_unit_9.md</a></div><h1>BP Unit 9 · 指针及动态内存管理</h1>
+<blockquote>
+<p><strong>课程</strong>：程序设计基础<br/>
+<strong>课件来源</strong>：第09章 指针及动态内存管理.pdf<br/>
+<strong>使用方式</strong>：先读“知识点总结”，需要回看老师原图、推导或完整例题时，再按文末“PPT 对照”定位页码/幻灯片。</p>
+</blockquote>
+<h2 id="本章要解决什么问题">本章要解决什么问题</h2>
+<p>指针是 C/C++ 最重要也最容易出错的概念之一。理解指针，本质上要区分两个问题：<strong>一个变量的值是什么，它在内存中的地址又是什么。</strong> 本章还会利用指针处理数组、函数参数和动态内存。</p>
+<h2 id="9-1-地址与指针变量">9.1 地址与指针变量</h2>
+<p>假设：</p>
+<pre><code class="language-cpp">int x = 30;
+</code></pre>
+<p>变量 <code>x</code> 占用一块内存，这块内存有地址。使用取地址运算符：</p>
+<pre><code class="language-cpp">cout &lt;&lt; &amp;x;
+</code></pre>
+<p>可以得到 <code>x</code> 的地址。</p>
+<h3 id="指针变量">指针变量</h3>
+<pre><code class="language-cpp">int *p = &amp;x;
+</code></pre>
+<p><code>p</code> 保存的是 <code>x</code> 的地址，所以称为“指向 <code>int</code> 的指针”。</p>
+<h3 id="解引用">解引用 <code>*</code></h3>
+<pre><code class="language-cpp">cout &lt;&lt; *p; // 30
+*p = 50;
+</code></pre>
+<p><code>*p</code> 的意思是“访问 p 所指向的那个对象”。第二行会把 <code>x</code> 修改为 50。</p>
+<h3 id="两个-不要混淆">两个 <code>*</code> 不要混淆</h3>
+<pre><code class="language-cpp">int *p;   // 定义指针类型
+*p = 5;   // 解引用
+</code></pre>
+<p>符号相同，但语境不同。</p>
+<p>变量占据内存单元，<code>&amp;x</code> 取得 <code>x</code> 的地址；指针变量专门保存地址：</p>
+<pre><code class="language-cpp">int x = 30;
+int *p = &amp;x;
+cout &lt;&lt; *p;      // 解引用，得到 x 的值
+</code></pre>
+<p><code>int*</code> 表示“指向 int 的指针”。指针类型很重要，因为它决定解引用时按多少字节、什么类型解释内存。</p>
+<p>指针在使用前必须保存一个有效地址或明确的空值，不能把普通整数随便当地址使用。</p>
+<h3 id="三种-const-指针写法">三种 <code>const</code> 指针写法</h3>
+<pre><code class="language-cpp">const int *p1 = &amp;x;       // 不能通过 p1 修改 x，p1 可改指向
+int * const p2 = &amp;x;      // p2 的地址不能改，可修改 x
+const int * const p3=&amp;x;  // 两者都不能改
+</code></pre>
+<p>判断方法：从变量名向两边读，<code>const</code> 修饰的是“指针本身”还是“所指对象”。</p>
+<p><code>void*</code> 可以保存不同对象地址，但因为没有具体指向类型，不能直接解引用；转回具体类型后才知道应怎样解释数据。</p>
+<h2 id="9-2-空指针与野指针">9.2 空指针与野指针</h2>
+<h3 id="空指针">空指针</h3>
+<pre><code class="language-cpp">int *p = nullptr;
+</code></pre>
+<p>表示目前不指向有效对象。访问 <code>*p</code> 是错误行为。</p>
+<h3 id="野指针">野指针</h3>
+<p>指针变量没有初始化，里面可能是随机地址：</p>
+<pre><code class="language-cpp">int *p;
+</code></pre>
+<p>直接使用非常危险。建议指针定义后立即初始化为合法地址或 <code>nullptr</code>。</p>
+<h3 id="悬空指针">悬空指针</h3>
+<p>如果指向的动态内存已经被释放，但指针仍保留旧地址，它就成为悬空指针。释放后通常应：</p>
+<pre><code class="language-cpp">delete p;
+p = nullptr;
+</code></pre>
+<p>空指针表示“当前不指向有效对象”。现代写法是 <code>nullptr</code>；老代码里也可能见到 <code>NULL</code> 或 0。</p>
+<p><strong>野指针</strong>是从未正确初始化、却含有不确定地址的指针；<strong>悬空指针</strong>则通常曾经指向合法对象，但对象已经被释放或离开生命周期。</p>
+<pre><code class="language-cpp">int *p = new int(5);
+delete p;
+p = nullptr;      // 释放后及时清空，减少误用
+</code></pre>
+<p>对空指针或悬空指针解引用都没有合法意义。</p>
+<h2 id="9-3-指针运算">9.3 指针运算</h2>
+<p>对于数组相关指针，可以做 <code>p+1</code>、<code>p-1</code> 等运算。</p>
+<p>如果 <code>p</code> 是 <code>int*</code>，<code>p+1</code> 不是“地址数值加 1 个字节”，而是移动到下一个 <code>int</code> 元素位置。</p>
+<pre><code class="language-cpp">int a[3] = {10,20,30};
+int *p = a;
+cout &lt;&lt; *p;       // 10
+cout &lt;&lt; *(p + 1); // 20
+</code></pre>
+<p>指针运算必须在同一个数组对象的合法范围附近进行，不能把指针当普通整数地址任意乱算。</p>
+<p>指针加 1 不是“地址数值加 1 字节”，而是移动到<strong>下一个同类型元素</strong>：</p>
+<pre><code class="language-cpp">int a[3];
+int *p = a;
+p + 1;   // 跨过 sizeof(int) 个字节
+</code></pre>
+<p>这种运算最合理的范围是同一个数组（以及尾后一位置）内部。不同无关对象的指针随意相减、比较大小没有一般意义。</p>
+<h2 id="9-4-指针与数组">9.4 指针与数组</h2>
+<p>数组名在很多表达式中会转换为指向首元素的指针：</p>
+<pre><code class="language-cpp">int a[5];
+int *p = a;
+</code></pre>
+<p>于是：</p>
+<pre><code class="language-cpp">a[i]
+</code></pre>
+<p>可以理解为：</p>
+<pre><code class="language-cpp">*(a + i)
+</code></pre>
+<p>这就是数组和指针关系的核心。</p>
+<p>但要注意：<strong>数组和指针不是完全相同的类型。</strong> 数组拥有固定大小的整块存储，而指针变量只是保存一个地址。</p>
+<p>数组名在很多表达式里会转换为指向首元素的指针，因此：</p>
+<pre><code class="language-cpp">a[i] == *(a+i)
+</code></pre>
+<p>数组名本身不是一个可以随意改写的普通指针变量，所以不能 <code>a++</code>。</p>
+<p>二维数组要更小心：若 <code>int a[2][3]</code>，<code>a</code> 表示“指向长度为 3 的一行”的地址概念，而 <code>a[0]</code> 在表达式中可转换为 <code>int*</code> 指向第一个整数。两者的指针类型不同。</p>
+<h2 id="9-5-指针数组与数组指针">9.5 指针数组与数组指针</h2>
+<p>这两个名字很像，但含义完全不同。</p>
+<h3 id="指针数组">指针数组</h3>
+<pre><code class="language-cpp">int *p[5];
+</code></pre>
+<p><code>p</code> 是一个数组，里面 5 个元素都是 <code>int*</code>。</p>
+<h3 id="数组指针">数组指针</h3>
+<pre><code class="language-cpp">int (*p)[5];
+</code></pre>
+<p><code>p</code> 是一个指针，指向“包含 5 个 int 的数组”。括号非常关键，因为 <code>[]</code> 的结合优先级比 <code>*</code> 高。</p>
+<p>括号位置决定含义：</p>
+<pre><code class="language-cpp">int *p[5];      // p 是数组，5 个元素都是 int*
+int (*q)[5];    // q 是指针，指向“含 5 个 int 的数组”
+</code></pre>
+<p>因为 <code>[]</code> 的结合优先于 <code>*</code>，所以数组指针必须用括号把 <code>*q</code> 包起来。这是非常典型的声明阅读题。</p>
+<h2 id="9-6-指针作为函数参数">9.6 指针作为函数参数</h2>
+<p>指针可以让函数访问调用者的数据。</p>
+<pre><code class="language-cpp">void swap2(int *a, int *b) {
+    int t = *a;
+    *a = *b;
+    *b = t;
+}
+</code></pre>
+<p>调用：</p>
+<pre><code class="language-cpp">swap2(&amp;x, &amp;y);
+</code></pre>
+<p>引用参数往往写起来更直观，但理解指针参数对于数组、动态内存和底层接口仍然非常重要。</p>
+<h2 id="9-7-指针型函数">9.7 指针型函数</h2>
+<p>返回类型是指针：</p>
+<pre><code class="language-cpp">int* find(int a[], int n, int key) {
+    for (int i = 0; i &lt; n; i++) {
+        if (a[i] == key) return &amp;a[i];
+    }
+    return nullptr;
+}
+</code></pre>
+<h3 id="不能返回局部变量地址">不能返回局部变量地址</h3>
+<pre><code class="language-cpp">int* bad() {
+    int x = 10;
+    return &amp;x;   // 错误思路
+}
+</code></pre>
+<p>函数结束后局部变量 <code>x</code> 生命周期结束，返回地址会变成无效地址。</p>
+<p>返回指针的函数必须保证返回地址在函数结束后仍然有效：</p>
+<pre><code class="language-cpp">int* bad() {
+    int x = 10;
+    return &amp;x;       // 错：x 已随函数返回而销毁
+}
+</code></pre>
+<p>合法来源可以是调用者传入的对象、静态对象、动态分配对象等，但要清楚对象的生命周期和释放责任。</p>
+<h2 id="9-8-函数指针">9.8 函数指针</h2>
+<p>函数本身也有地址，可以用指针保存：</p>
+<pre><code class="language-cpp">int add(int a, int b) { return a + b; }
+int (*pf)(int,int) = add;
+cout &lt;&lt; pf(2,3);
+</code></pre>
+<p>函数指针常用于回调、策略选择等高级场景。初学阶段先会读声明、会简单调用即可。</p>
+<p>函数也有地址，可以用函数指针保存并间接调用：</p>
+<pre><code class="language-cpp">int add(int a,int b){ return a+b; }
+int (*pf)(int,int) = add;
+cout &lt;&lt; pf(2,3);
+</code></pre>
+<p><code>int (*pf)(int,int)</code> 中的括号不能漏；如果写成 <code>int *pf(int,int)</code>，那会被解释成“返回 <code>int*</code> 的函数声明”。函数指针常用于把“要执行的策略”作为参数传递。</p>
+<h2 id="9-9-动态内存分配">9.9 动态内存分配</h2>
+<p>普通局部数组大小通常在定义时确定，而动态内存可以在运行时根据实际需要申请。</p>
+<h3 id="单个对象">单个对象</h3>
+<pre><code class="language-cpp">int *p = new int(10);
+cout &lt;&lt; *p;
+delete p;
+p = nullptr;
+</code></pre>
+<h3 id="动态数组">动态数组</h3>
+<pre><code class="language-cpp">int n;
+cin &gt;&gt; n;
+int *a = new int[n];
+
+// 使用 a[0] ... a[n-1]
+
+delete[] a;
+a = nullptr;
+</code></pre>
+<h3 id="new-与-delete-必须匹配"><code>new</code> 与 <code>delete</code> 必须匹配</h3>
+<ul>
+<li><code>new</code> ↔ <code>delete</code></li>
+<li><code>new[]</code> ↔ <code>delete[]</code></li>
+</ul>
+<p>混用会造成未定义行为。</p>
+<h3 id="new-与-delete-必须成对考虑"><code>new</code> 与 <code>delete</code> 必须成对考虑</h3>
+<pre><code class="language-cpp">int *p = new int(5);
+delete p;
+
+int *a = new int[n];
+delete [] a;
+</code></pre>
+<p>单对象用 <code>delete</code>，动态数组用 <code>delete[]</code>，不能混用。释放以后不要再次 <code>delete</code> 同一地址，也不要释放并非由对应 <code>new</code> 获得的地址。</p>
+<p>动态二维数组常见思路是“先分配行指针数组，再逐行分配”；释放时顺序相反：<strong>先逐行 <code>delete[]</code>，最后释放最外层指针数组</strong>。</p>
+<p>课件还区分程序运行时常见存储区域：全局/静态对象有较长生存期，普通局部变量通常使用栈式自动存储，而 <code>new</code> 得到的对象位于动态存储区，必须由程序负责管理生命周期。</p>
+<h2 id="9-10-内存泄漏-重复释放与越界">9.10 内存泄漏、重复释放与越界</h2>
+<h3 id="内存泄漏">内存泄漏</h3>
+<p>申请的内存失去所有可访问指针，又没有释放，就会泄漏。</p>
+<h3 id="重复释放">重复释放</h3>
+<p>同一块动态内存 <code>delete</code> 两次非常危险。</p>
+<h3 id="越界">越界</h3>
+<p>动态数组同样不会自动检查边界。</p>
+<p>现代 C++ 实际开发通常优先使用 <code>vector</code>、智能指针等自动管理资源的工具，但本章必须先理解原始指针和手工内存管理原理。</p>
+<ul>
+<li><strong>内存泄漏</strong>：分配的空间再也找不到地址，无法释放；</li>
+<li><strong>重复释放</strong>：同一动态对象被 <code>delete</code> 两次；</li>
+<li><strong>悬空访问</strong>：释放后继续通过旧指针读写；</li>
+<li><strong>越界</strong>：通过指针走出了合法数组范围。</li>
+</ul>
+<pre><code class="language-cpp">int *p = new int[10];
+int *q = p;
+p = new int[20];   // 原先 10 个 int 的地址若无其它保存，就泄漏
+</code></pre>
+<p>动态内存题不要只看“最后有没有 delete”，要追踪每一次地址改变后，旧地址是否仍有指针可以负责释放。</p>
+<h2 id="常见错误整理">常见错误整理</h2>
+<ul>
+<li>指针未初始化；</li>
+<li>对 <code>nullptr</code> 解引用；</li>
+<li>把 <code>*p</code> 和 <code>p</code> 混淆；</li>
+<li>返回局部变量地址；</li>
+<li><code>new[]</code> 却用 <code>delete</code>；</li>
+<li>释放后继续使用旧指针；</li>
+<li>以为数组和指针完全等价；</li>
+<li>指针数组和数组指针看不懂括号。</li>
+</ul>
+<h2 id="本章小结">本章小结</h2>
+<p>理解指针时始终问自己两句话：<strong>“这个变量里存的是值还是地址？”“这个地址现在是否仍然指向一个有效对象？”</strong> 只要这两点清楚，大部分指针问题都能被拆解。</p>
+<h2 id="ppt-笔记知识点对照">PPT / 笔记知识点对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记知识点</th>
+<th>对应课件</th>
+<th style="text-align:right">页/幻灯片</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9.1 指针与指针变量</td>
+<td><code>第09章 指针及动态内存管理.pdf</code></td>
+<td style="text-align:right">3–9</td>
+</tr>
+<tr>
+<td>9.2 指针运算</td>
+<td><code>第09章 指针及动态内存管理.pdf</code></td>
+<td style="text-align:right">11–13</td>
+</tr>
+<tr>
+<td>9.3 用指针处理一维/二维数组</td>
+<td><code>第09章 指针及动态内存管理.pdf</code></td>
+<td style="text-align:right">15–20</td>
+</tr>
+<tr>
+<td>9.4 指针数组与数组指针</td>
+<td><code>第09章 指针及动态内存管理.pdf</code></td>
+<td style="text-align:right">22–24</td>
+</tr>
+<tr>
+<td>9.5 指针作为函数参数</td>
+<td><code>第09章 指针及动态内存管理.pdf</code></td>
+<td style="text-align:right">26–33</td>
+</tr>
+<tr>
+<td>9.6 指针型函数与函数指针</td>
+<td><code>第09章 指针及动态内存管理.pdf</code></td>
+<td style="text-align:right">35–38</td>
+</tr>
+<tr>
+<td>9.7 动态内存分配</td>
+<td><code>第09章 指针及动态内存管理.pdf</code></td>
+<td style="text-align:right">40–48</td>
+</tr>
+<tr>
+<td>9.8 作业与实践</td>
+<td><code>第09章 指针及动态内存管理.pdf</code></td>
+<td style="text-align:right">50</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>页码按课件自身页序计数，封面记为第 1 页/第 1 张。若同一知识点跨多页，表中给出连续范围。</p>
+</blockquote>
+</article><nav class="pn"><a href="BP_unit_8.html">← BP Unit 8</a><a href="BP_unit_10.html">BP Unit 10 →</a></nav></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li class="lv2"><a href="#本章要解决什么问题">本章要解决什么问题</a></li><li class="lv2"><a href="#9-1-地址与指针变量">9.1 地址与指针变量</a></li><li class="lv3"><a href="#指针变量">指针变量</a></li><li class="lv3"><a href="#解引用">解引用 *</a></li><li class="lv3"><a href="#两个-不要混淆">两个 * 不要混淆</a></li><li class="lv3"><a href="#三种-const-指针写法">三种 const 指针写法</a></li><li class="lv2"><a href="#9-2-空指针与野指针">9.2 空指针与野指针</a></li><li class="lv3"><a href="#空指针">空指针</a></li><li class="lv3"><a href="#野指针">野指针</a></li><li class="lv3"><a href="#悬空指针">悬空指针</a></li><li class="lv2"><a href="#9-3-指针运算">9.3 指针运算</a></li><li class="lv2"><a href="#9-4-指针与数组">9.4 指针与数组</a></li><li class="lv2"><a href="#9-5-指针数组与数组指针">9.5 指针数组与数组指针</a></li><li class="lv3"><a href="#指针数组">指针数组</a></li><li class="lv3"><a href="#数组指针">数组指针</a></li><li class="lv2"><a href="#9-6-指针作为函数参数">9.6 指针作为函数参数</a></li><li class="lv2"><a href="#9-7-指针型函数">9.7 指针型函数</a></li><li class="lv3"><a href="#不能返回局部变量地址">不能返回局部变量地址</a></li><li class="lv2"><a href="#9-8-函数指针">9.8 函数指针</a></li><li class="lv2"><a href="#9-9-动态内存分配">9.9 动态内存分配</a></li><li class="lv3"><a href="#单个对象">单个对象</a></li><li class="lv3"><a href="#动态数组">动态数组</a></li><li class="lv3"><a href="#new-与-delete-必须匹配">new 与 delete 必须匹配</a></li><li class="lv3"><a href="#new-与-delete-必须成对考虑">new 与 delete 必须成对考虑</a></li><li class="lv2"><a href="#9-10-内存泄漏-重复释放与越界">9.10 内存泄漏、重复释放与越界</a></li><li class="lv3"><a href="#内存泄漏">内存泄漏</a></li><li class="lv3"><a href="#重复释放">重复释放</a></li><li class="lv3"><a href="#越界">越界</a></li><li class="lv2"><a href="#常见错误整理">常见错误整理</a></li><li class="lv2"><a href="#本章小结">本章小结</a></li><li class="lv2"><a href="#ppt-笔记知识点对照">PPT / 笔记知识点对照</a></li></ul></div></aside></div><script src="site.js"></script></body></html>
