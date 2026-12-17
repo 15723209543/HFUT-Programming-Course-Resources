@@ -17,3 +17,6 @@
   .layout{height:auto;min-height:0;overflow:visible}
   .side,.content,.rail{height:auto;overflow:visible}
 }
+
+/* Download links */
+.src-links a.download-link{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--accent);border-radius:8px;padding:7px 12px;text-decoration:none;background:#fff;color:var(--accent);font-weight:600}.src-links a.download-link:hover{background:var(--accent);color:#fff}.src-links a.download-link:before{content:"↓";font-weight:800}
