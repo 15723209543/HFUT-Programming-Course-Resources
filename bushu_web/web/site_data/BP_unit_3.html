@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>BP Unit 3 · 分支语句 · HFUT智能软件工程专业程序设计类课程资料</title><link href="site.css" rel="stylesheet"/></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li class="cur"><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>课程</dt><dd>程序设计基础</dd><dt>章节</dt><dd>BP Unit 3 · 分支语句</dd><dt>文件前缀</dt><dd><code>BP_</code></dd><dt>课件版本</dt><dd>1 份</dd></dl><div class="src-links"><span class="source-unavailable">（公开部署版未附原始课件或 Markdown 源文件）</span><span class="source-unavailable">（公开部署版未附原始课件或 Markdown 源文件）</span></div><h1>BP Unit 3 · 分支语句</h1>
+<blockquote>
+<p><strong>课程</strong>：程序设计基础<br/>
+<strong>课件来源</strong>：第03章 分支语句.pdf<br/>
+<strong>使用方式</strong>：先读“知识点总结”，需要回看老师原图、推导或完整例题时，再按文末“PPT 对照”定位页码/幻灯片。</p>
+</blockquote>
+<h2 id="本章要解决什么问题">本章要解决什么问题</h2>
+<p>前两章的程序基本是“从上到下一直执行”。这一章引入分支结构，让程序能够根据条件选择不同路径，也就是让程序具备最基本的“判断能力”。</p>
+<h2 id="3-1-bool-关系运算符与布尔表达式">3.1 <code>bool</code>、关系运算符与布尔表达式</h2>
+<h3 id="3-1-1-bool-类型">3.1.1 <code>bool</code> 类型</h3>
+<p><code>bool</code> 只有两个值：<code>true</code> 和 <code>false</code>。</p>
+<pre><code class="language-cpp">bool passed = true;
+bool adult = age &gt;= 18;
+</code></pre>
+<p>第二行右侧 <code>age &gt;= 18</code> 本身就是一个布尔表达式，结果只有真或假。</p>
+<h3 id="3-1-2-六种常见关系运算符">3.1.2 六种常见关系运算符</h3>
+<ul>
+<li><code>&gt;</code> 大于</li>
+<li><code>&lt;</code> 小于</li>
+<li><code>&gt;=</code> 大于等于</li>
+<li><code>&lt;=</code> 小于等于</li>
+<li><code>==</code> 等于</li>
+<li><code>!=</code> 不等于</li>
+</ul>
+<p>最容易错的是把 <code>==</code> 写成 <code>=</code>。前者是比较，后者是赋值。</p>
+<h3 id="bool-只有两个逻辑值"><code>bool</code> 只有两个逻辑值</h3>
+<p><code>bool</code> 变量保存 <code>true</code> 或 <code>false</code>。关系运算符 <code>&lt; &lt;= &gt; &gt;= == !=</code> 的结果也是布尔值。</p>
+<p>C++ 中数值放到条件位置时，<strong>0 视为 false，非 0 视为 true</strong>。这解释了为什么某些错误代码仍能编译：</p>
+<pre><code class="language-cpp">if (x = 5) { ... }   // 先把 5 赋给 x，再把非 0 的 5 当作 true
+</code></pre>
+<p>所以判断相等必须写 <code>x == 5</code>。</p>
+<p>浮点数来自计算结果时不要轻易写 <code>a == b</code>，更稳妥的思路是比较误差：</p>
+<pre><code class="language-cpp">if (abs(a - b) &lt; 1e-14) { ... }
+</code></pre>
+<p>容差大小要结合题目要求，而不是永远固定一个数。</p>
+<h2 id="3-2-if-语句">3.2 <code>if</code> 语句</h2>
+<h3 id="单分支">单分支</h3>
+<p>当条件成立时才执行：</p>
+<pre><code class="language-cpp">if (score &gt;= 60) {
+    cout &lt;&lt; "pass" &lt;&lt; endl;
+}
+</code></pre>
+<h3 id="双分支-if-else">双分支 <code>if-else</code></h3>
+<p>两种情况二选一：</p>
+<pre><code class="language-cpp">if (score &gt;= 60) {
+    cout &lt;&lt; "pass";
+} else {
+    cout &lt;&lt; "fail";
+}
+</code></pre>
+<h3 id="多分支-if-else-if-else">多分支 <code>if-else if-else</code></h3>
+<p>例如按成绩划等级：</p>
+<pre><code class="language-cpp">if (score &gt;= 90) {
+    cout &lt;&lt; "A";
+} else if (score &gt;= 80) {
+    cout &lt;&lt; "B";
+} else if (score &gt;= 60) {
+    cout &lt;&lt; "C";
+} else {
+    cout &lt;&lt; "D";
+}
+</code></pre>
+<p>这里顺序非常重要。因为程序从上往下找第一个成立的分支，所以条件通常从更严格的范围写到更宽的范围。</p>
+<h3 id="三种常见形式">三种常见形式</h3>
+<pre><code class="language-cpp">if (cond) statement;
+
+if (cond) statement1;
+else statement2;
+
+if (c1) ...
+else if (c2) ...
+else ...
+</code></pre>
+<p>条件必须放在圆括号里。若分支里有多条语句，要用 <code>{}</code> 包起来。实际写作业时，即使只有一条语句，也推荐保留花括号，能减少后续修改产生的错误。</p>
+<p>最典型陷阱是多写一个分号：</p>
+<pre><code class="language-cpp">if (x &gt; 0);   // if 到这里已经结束
+{
+    cout &lt;&lt; "positive";
+}
+</code></pre>
+<p>后面的代码块会无条件执行。</p>
+<h2 id="3-3-嵌套-if-与悬空-else">3.3 嵌套 <code>if</code> 与悬空 <code>else</code></h2>
+<p>一个 <code>if</code> 内部可以继续写 <code>if</code>，这叫嵌套。</p>
+<pre><code class="language-cpp">if (age &gt;= 18) {
+    if (has_ticket) {
+        cout &lt;&lt; "allow";
+    }
+}
+</code></pre>
+<p>当省略大括号时，<code>else</code> 默认与最近的、尚未配对的 <code>if</code> 匹配，容易造成误解。因此初学阶段建议尽量保留 <code>{}</code>。</p>
+<h3 id="else-到底和哪个-if-配对"><code>else</code> 到底和哪个 <code>if</code> 配对</h3>
+<p>没有花括号消除歧义时，<code>else</code> 会和<strong>最近的、尚未匹配 else 的 if</strong> 配对。这就是“悬空 else”问题。</p>
+<pre><code class="language-cpp">if (a)
+    if (b) cout &lt;&lt; 1;
+    else cout &lt;&lt; 2;
+</code></pre>
+<p>这里的 <code>else</code> 属于 <code>if (b)</code>。如果你的本意是让它属于外层 <code>if (a)</code>，必须用花括号明确结构。考试读代码时应先画出嵌套层次，不要只看缩进。</p>
+<h2 id="3-4-逻辑运算符">3.4 逻辑运算符</h2>
+<h3 id="并且"><code>&amp;&amp;</code>：并且</h3>
+<p>两个条件都为真，整体才为真。</p>
+<pre><code class="language-cpp">if (age &gt;= 18 &amp;&amp; age &lt;= 60)
+</code></pre>
+<h3 id="或者"><code>||</code>：或者</h3>
+<p>至少一个条件为真，整体就为真。</p>
+<pre><code class="language-cpp">if (day == 6 || day == 7)
+</code></pre>
+<h3 id="非"><code>!</code>：非</h3>
+<p>把真变假、假变真。</p>
+<pre><code class="language-cpp">if (!finished)
+</code></pre>
+<h3 id="短路求值">短路求值</h3>
+<p>C++ 对 <code>&amp;&amp;</code>、<code>||</code> 使用短路规则。</p>
+<pre><code class="language-cpp">if (b != 0 &amp;&amp; a / b &gt; 2)
+</code></pre>
+<p>当 <code>b != 0</code> 为假时，右边 <code>a/b</code> 不再计算，因此可以避免除以 0。这是逻辑运算的重要实际用途。</p>
+<h3 id="短路求值非常重要">短路求值非常重要</h3>
+<ul>
+<li><code>A &amp;&amp; B</code>：如果 <code>A</code> 已经为假，就不再计算 <code>B</code>；</li>
+<li><code>A || B</code>：如果 <code>A</code> 已经为真，就不再计算 <code>B</code>；</li>
+<li><code>!A</code>：逻辑取反。</li>
+</ul>
+<p>短路可以用于保护后面的操作：</p>
+<pre><code class="language-cpp">if (p != nullptr &amp;&amp; *p &gt; 0) { ... }
+</code></pre>
+<p>只有 <code>p</code> 不是空指针时才会执行 <code>*p</code>。</p>
+<p>也要警惕把位运算符 <code>&amp;</code>、<code>|</code> 误写成逻辑运算符 <code>&amp;&amp;</code>、<code>||</code>。它们不是同一种运算。</p>
+<h2 id="3-5-条件范围的写法">3.5 条件范围的写法</h2>
+<p>数学上写 <code>0 &lt;= x &lt;= 10</code> 很自然，但在 C++ 里不能这样直接表达范围。应写成：</p>
+<pre><code class="language-cpp">x &gt;= 0 &amp;&amp; x &lt;= 10
+</code></pre>
+<p>如果多个条件混合，最好使用括号明确结构。</p>
+<h3 id="数学连写不能直接照搬">数学连写不能直接照搬</h3>
+<p>数学上写 <code>0 &lt; x &lt; 10</code>，C++ 中不能这样表达“x 在 0 和 10 之间”。因为它会先计算 <code>0 &lt; x</code> 得到布尔值 0/1，再拿这个结果和 10 比较。</p>
+<p>正确写法：</p>
+<pre><code class="language-cpp">0 &lt; x &amp;&amp; x &lt; 10
+</code></pre>
+<p>闭区间、开区间要看清边界符号：</p>
+<ul>
+<li><code>[a,b]</code>：<code>x &gt;= a &amp;&amp; x &lt;= b</code>；</li>
+<li><code>(a,b)</code>：<code>x &gt; a &amp;&amp; x &lt; b</code>。</li>
+</ul>
+<h2 id="3-6-switch-语句">3.6 <code>switch</code> 语句</h2>
+<p>当判断依据是“一个表达式等于哪个离散值”时，<code>switch</code> 往往比很多个 <code>if-else</code> 更清楚。</p>
+<pre><code class="language-cpp">switch (choice) {
+case 1:
+    cout &lt;&lt; "add";
+    break;
+case 2:
+    cout &lt;&lt; "delete";
+    break;
+default:
+    cout &lt;&lt; "invalid";
+}
+</code></pre>
+<h3 id="break-的作用"><code>break</code> 的作用</h3>
+<p><code>break</code> 用来结束当前 <code>switch</code>。如果省略，程序会继续执行下面的 <code>case</code>，这叫“贯穿”。有时贯穿是故意的，但初学时大多是错误。</p>
+<h3 id="什么时候适合用-switch">什么时候适合用 <code>switch</code></h3>
+<p>适合：菜单编号、星期编号、字符选项等“相等判断”。</p>
+<p>不适合：<code>score &gt;= 90</code> 这种范围判断，此时 <code>if-else</code> 更自然。</p>
+<h3 id="switch-最容易考-break"><code>switch</code> 最容易考 <code>break</code></h3>
+<p><code>switch</code> 适合“一个表达式和若干离散常量值比较”的场景。</p>
+<pre><code class="language-cpp">switch (grade) {
+case 'A': cout &lt;&lt; "excellent"; break;
+case 'B': cout &lt;&lt; "good"; break;
+default:  cout &lt;&lt; "other";
+}
+</code></pre>
+<p><code>case</code> 后必须是可作为分支标签的常量表达式；不同 <code>case</code> 不能重复。<strong>没有 <code>break</code> 会继续向后执行</strong>，这种现象叫 fall-through。有时它是有意写法，但初学题里更多是漏写造成的错误。</p>
+<p><code>default</code> 可以没有，但当输入可能落在所有 <code>case</code> 之外时，写 <code>default</code> 更完整。</p>
+<h2 id="3-7-条件表达式">3.7 条件表达式 <code>?:</code></h2>
+<p>三目运算符可以简化非常简单的二选一：</p>
+<pre><code class="language-cpp">int max_value = (a &gt; b) ? a : b;
+</code></pre>
+<p>它等价于根据条件从两个表达式中选一个结果。复杂逻辑不建议为了“少写几行”强行使用三目运算符。</p>
+<h2 id="3-8-运算符优先级与结合律">3.8 运算符优先级与结合律</h2>
+<p>在分支条件中最常见的优先关系大致是：算术 → 关系 → 相等 → <code>&amp;&amp;</code> → <code>||</code> → 赋值。</p>
+<p>但是比起背完整表，更可靠的方法是主动加括号：</p>
+<pre><code class="language-cpp">if ((age &gt;= 18 &amp;&amp; age &lt;= 60) || special)
+</code></pre>
+<h2 id="3-9-综合例子-判断闰年">3.9 综合例子：判断闰年</h2>
+<p>规则：年份能被 400 整除，或者能被 4 整除但不能被 100 整除。</p>
+<pre><code class="language-cpp">bool leap = (year % 400 == 0) ||
+            (year % 4 == 0 &amp;&amp; year % 100 != 0);
+
+if (leap) {
+    cout &lt;&lt; "leap year";
+} else {
+    cout &lt;&lt; "common year";
+}
+</code></pre>
+<p>这个例子同时包含取模、逻辑运算和条件判断，是本章很典型的综合应用。</p>
+<h3 id="闰年条件要写完整">闰年条件要写完整</h3>
+<p>公历闰年规则可写为：</p>
+<pre><code class="language-cpp">(year % 400 == 0) || (year % 4 == 0 &amp;&amp; year % 100 != 0)
+</code></pre>
+<p>口诀是“<strong>四年一闰，百年不闰，四百年再闰</strong>”。例如 2000 是闰年，1900 不是，2024 是。</p>
+<blockquote>
+<p><strong>易错点</strong>：逻辑运算符优先级虽然能让上式工作，但考试手写时仍建议用括号把两类条件明确分组。</p>
+</blockquote>
+<h2 id="常见错误整理">常见错误整理</h2>
+<ul>
+<li><code>if (a = 5)</code> 把比较写成赋值；</li>
+<li><code>if</code> 后误加分号：<code>if (x &gt; 0);</code>；</li>
+<li>忘记大括号导致实际只控制一条语句；</li>
+<li>多分支条件顺序错误；</li>
+<li><code>switch</code> 忘记 <code>break</code>；</li>
+<li>把范围写成 <code>0 &lt;= x &lt;= 10</code>；</li>
+<li><code>&amp;&amp;</code> 与 <code>||</code> 混用却不加括号。</li>
+</ul>
+<h2 id="本章小结">本章小结</h2>
+<p>分支结构的本质是：<strong>先得到一个真假条件，再决定执行哪一段代码。</strong> 做题时先把“条件”用中文说清楚，再翻译成布尔表达式，最后选择 <code>if</code>、<code>if-else</code> 还是 <code>switch</code>。</p>
+<h2 id="ppt-笔记知识点对照">PPT / 笔记知识点对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记知识点</th>
+<th>对应课件</th>
+<th style="text-align:right">页/幻灯片</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.1 bool、关系运算与布尔表达式</td>
+<td><code>第03章 分支语句.pdf</code></td>
+<td style="text-align:right">3–5</td>
+</tr>
+<tr>
+<td>3.2 if / if-else 与嵌套分支</td>
+<td><code>第03章 分支语句.pdf</code></td>
+<td style="text-align:right">7–14</td>
+</tr>
+<tr>
+<td>3.3 if 常见错误、陷阱与实例</td>
+<td><code>第03章 分支语句.pdf</code></td>
+<td style="text-align:right">16–26</td>
+</tr>
+<tr>
+<td>3.4 逻辑运算符与布尔表达式简化</td>
+<td><code>第03章 分支语句.pdf</code></td>
+<td style="text-align:right">28–32</td>
+</tr>
+<tr>
+<td>3.5 switch</td>
+<td><code>第03章 分支语句.pdf</code></td>
+<td style="text-align:right">34–36</td>
+</tr>
+<tr>
+<td>3.6 条件表达式</td>
+<td><code>第03章 分支语句.pdf</code></td>
+<td style="text-align:right">38</td>
+</tr>
+<tr>
+<td>3.7 运算符优先级与结合律</td>
+<td><code>第03章 分支语句.pdf</code></td>
+<td style="text-align:right">40–41</td>
+</tr>
+<tr>
+<td>3.8 作业与实践</td>
+<td><code>第03章 分支语句.pdf</code></td>
+<td style="text-align:right">43–44</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>页码按课件自身页序计数，封面记为第 1 页/第 1 张。若同一知识点跨多页，表中给出连续范围。</p>
+</blockquote>
+</article><nav class="pn"><a href="BP_unit_2.html">← BP Unit 2</a><a href="BP_unit_4.html">BP Unit 4 →</a></nav></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li class="lv2"><a href="#本章要解决什么问题">本章要解决什么问题</a></li><li class="lv2"><a href="#3-1-bool-关系运算符与布尔表达式">3.1 bool、关系运算符与布尔表达式</a></li><li class="lv3"><a href="#3-1-1-bool-类型">3.1.1 bool 类型</a></li><li class="lv3"><a href="#3-1-2-六种常见关系运算符">3.1.2 六种常见关系运算符</a></li><li class="lv3"><a href="#bool-只有两个逻辑值">bool 只有两个逻辑值</a></li><li class="lv2"><a href="#3-2-if-语句">3.2 if 语句</a></li><li class="lv3"><a href="#单分支">单分支</a></li><li class="lv3"><a href="#双分支-if-else">双分支 if-else</a></li><li class="lv3"><a href="#多分支-if-else-if-else">多分支 if-else if-else</a></li><li class="lv3"><a href="#三种常见形式">三种常见形式</a></li><li class="lv2"><a href="#3-3-嵌套-if-与悬空-else">3.3 嵌套 if 与悬空 else</a></li><li class="lv3"><a href="#else-到底和哪个-if-配对">else 到底和哪个 if 配对</a></li><li class="lv2"><a href="#3-4-逻辑运算符">3.4 逻辑运算符</a></li><li class="lv3"><a href="#并且">&amp;&amp;：并且</a></li><li class="lv3"><a href="#或者">||：或者</a></li><li class="lv3"><a href="#非">!：非</a></li><li class="lv3"><a href="#短路求值">短路求值</a></li><li class="lv3"><a href="#短路求值非常重要">短路求值非常重要</a></li><li class="lv2"><a href="#3-5-条件范围的写法">3.5 条件范围的写法</a></li><li class="lv3"><a href="#数学连写不能直接照搬">数学连写不能直接照搬</a></li><li class="lv2"><a href="#3-6-switch-语句">3.6 switch 语句</a></li><li class="lv3"><a href="#break-的作用">break 的作用</a></li><li class="lv3"><a href="#什么时候适合用-switch">什么时候适合用 switch</a></li><li class="lv3"><a href="#switch-最容易考-break">switch 最容易考 break</a></li><li class="lv2"><a href="#3-7-条件表达式">3.7 条件表达式 ?:</a></li><li class="lv2"><a href="#3-8-运算符优先级与结合律">3.8 运算符优先级与结合律</a></li><li class="lv2"><a href="#3-9-综合例子-判断闰年">3.9 综合例子：判断闰年</a></li><li class="lv3"><a href="#闰年条件要写完整">闰年条件要写完整</a></li><li class="lv2"><a href="#常见错误整理">常见错误整理</a></li><li class="lv2"><a href="#本章小结">本章小结</a></li><li class="lv2"><a href="#ppt-笔记知识点对照">PPT / 笔记知识点对照</a></li></ul></div></aside></div><script src="site.js"></script></body></html>

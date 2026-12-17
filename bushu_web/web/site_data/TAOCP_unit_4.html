@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>TAOCP Unit 4 · 动态规划 · HFUT智能软件工程专业程序设计类课程资料</title><link href="site.css" rel="stylesheet"/></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li class="cur"><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>课程</dt><dd>程序设计艺术与方法学</dd><dt>章节</dt><dd>TAOCP Unit 4 · 动态规划</dd><dt>文件前缀</dt><dd><code>TAOCP_</code></dd><dt>课件版本</dt><dd>1 份</dd></dl><div class="src-links"><span class="source-unavailable">（公开部署版未附原始课件或 Markdown 源文件）</span><span class="source-unavailable">（公开部署版未附原始课件或 Markdown 源文件）</span></div><h1>TAOCP Unit 4 · 动态规划</h1>
+<blockquote>
+<p><strong>课程</strong>：程序设计艺术与方法学<br/>
+<strong>课件来源</strong>：第四讲动态规划.pdf<br/>
+<strong>使用方式</strong>：先读“知识点总结”，需要回看老师原图、推导或完整例题时，再按文末“PPT 对照”定位页码/幻灯片。</p>
+</blockquote>
+<h2 id="本讲要解决什么问题">本讲要解决什么问题</h2>
+<p>动态规划（DP）用来解决一类具有<strong>重复子问题</strong>和<strong>最优子结构</strong>的问题。它的核心不是“开一个 dp 数组”，而是找到：<strong>状态是什么、状态之间如何转移、初始条件是什么、计算顺序是什么。</strong></p>
+<h2 id="4-1-从爬楼梯理解递推">4.1 从爬楼梯理解递推</h2>
+<p>题目：有 n 级台阶，每次走 1 或 2 级，有多少种走法？</p>
+<p>如果最后一步走 1 级，那么之前必须到 <code>n-1</code>；如果最后一步走 2 级，那么之前必须到 <code>n-2</code>。</p>
+<p>因此：</p>
+<p><code>f(n) = f(n-1) + f(n-2)</code></p>
+<p>并设置：</p>
+<p><code>f(0)=1, f(1)=1</code></p>
+<h3 id="递归的问题">递归的问题</h3>
+<p>直接递归会重复计算 <code>f(n-2)</code>、<code>f(n-3)</code> 等大量子问题。</p>
+<h3 id="dp-改法">DP 改法</h3>
+<pre><code class="language-cpp">vector&lt;long long&gt; dp(n + 1);
+dp[0] = 1;
+dp[1] = 1;
+for (int i = 2; i &lt;= n; i++)
+    dp[i] = dp[i-1] + dp[i-2];
+</code></pre>
+<p>每个状态只计算一次。</p>
+<p>20 级楼梯、每次走 1 或 2 级时，最后一步只有两种来源，所以：</p>
+<pre><code class="language-text">f(n) = f(n-1) + f(n-2)
+f(0)=1, f(1)=1
+</code></pre>
+<p>直接递归会重复计算大量相同 <code>f(k)</code>；把已经算过的结果保存起来，就自然引出记忆化和动态规划。</p>
+<h2 id="4-2-什么是状态">4.2 什么是状态</h2>
+<p>状态是对“当前子问题”的信息压缩。一个好的状态应当包含决定后续答案所需的信息，同时尽量少。</p>
+<p>例如爬楼梯：</p>
+<p><code>dp[i] = 到达第 i 级的方法数</code></p>
+<p>这句话必须写清楚。很多 DP 错误不是公式不会，而是连 <code>dp[i]</code> 的含义都没定义准确。</p>
+<p>动态规划把原问题拆成若干<strong>阶段</strong>，在每个阶段用状态描述“到这里为止，对未来仍有影响的必要信息”。一个完整的多阶段决策模型常涉及：阶段、状态、决策、状态转移、策略和指标/价值函数。</p>
+<p>状态不是越多越好。若某个历史信息不会影响后续最优选择，就不应放进状态，这就是“无后效性”要求背后的建模思想。</p>
+<h2 id="4-3-状态转移方程">4.3 状态转移方程</h2>
+<p>状态转移表示当前状态如何由更小/更早状态推导。</p>
+<p>设计时常从“最后一步发生了什么”逆推。例如最短路径、多阶段决策、背包等问题都可以问：<strong>达到当前状态之前，可能来自哪些状态？</strong></p>
+<p>状态转移回答“当前状态采取一个决策后会到哪里，以及最优值如何由子问题组合”。例如 0/1 背包的典型选择是“不选当前物品”和“选当前物品”两种分支取最优。</p>
+<p>写转移前先列出所有合法决策，再把每个决策对应的前一状态写清楚，最后才取 <code>min/max</code>。不要先背公式后套题。</p>
+<h2 id="4-4-初始条件和边界">4.4 初始条件和边界</h2>
+<p>递推必须有起点。例如爬楼梯若不定义 <code>dp[0]</code>、<code>dp[1]</code>，后面的状态没有依据。</p>
+<p>边界设计常常比主转移更容易出错。写代码前应先手算最小规模：<code>n=0、1、2</code>。</p>
+<h2 id="4-5-计算顺序">4.5 计算顺序</h2>
+<p>如果 <code>dp[i]</code> 依赖 <code>dp[i-1]</code>，必须确保后者先算好。</p>
+<p>一维问题常从小到大；二维问题可能按行、按区间长度、按阶段等顺序。</p>
+<p>判断标准只有一个：<strong>计算当前状态时，它依赖的状态必须已经得到结果。</strong></p>
+<h2 id="4-6-动态规划的适用条件">4.6 动态规划的适用条件</h2>
+<h3 id="最优子结构">最优子结构</h3>
+<p>一个问题的最优解可以由子问题的最优解构造出来。</p>
+<h3 id="重复子问题">重复子问题</h3>
+<p>不同决策路径会反复遇到相同子问题。DP 把它们保存下来，避免重复计算。</p>
+<h3 id="无后效性">无后效性</h3>
+<p>当前状态一旦确定，未来决策只需要当前状态信息，不需要完整历史过程。</p>
+<p>这也是“状态设计是否充分”的判断标准。</p>
+<p>常见判断条件：</p>
+<ul>
+<li><strong>最优子结构</strong>：整体最优解可由子问题最优解构成；</li>
+<li><strong>重叠子问题</strong>：不同求解路径会反复遇到相同子问题，保存结果有价值；</li>
+<li><strong>无后效性</strong>：一旦状态确定，未来决策不需要再知道更早的完整历史。</li>
+</ul>
+<p>Bellman 最优性原理可以理解为：一个最优策略的后续部分，对由前面决策形成的状态而言也必须是最优的。</p>
+<h2 id="4-7-记忆化搜索与递推-dp">4.7 记忆化搜索与递推 DP</h2>
+<h3 id="记忆化搜索">记忆化搜索</h3>
+<p>保留递归写法，但每个状态算过后存起来：</p>
+<pre><code class="language-cpp">if (memo[n] != -1) return memo[n];
+return memo[n] = f(n-1) + f(n-2);
+</code></pre>
+<p>优点：接近自然递归思维，只计算真正访问到的状态。</p>
+<h3 id="递推">递推</h3>
+<p>按确定顺序自底向上填表。优点是没有递归栈开销，执行顺序清晰。</p>
+<p>两者本质相同：<strong>保证每个子问题只计算一次并保存结果。</strong></p>
+<p>二者本质上都避免重复求同一状态：</p>
+<ul>
+<li>记忆化搜索是“自顶向下，需要哪个状态就递归求哪个”；</li>
+<li>递推 DP 是“自底向上，按依赖关系主动把状态表填完”。</li>
+</ul>
+<p>选择哪一种要看状态是否容易排序、是否会访问大量无用状态、递归深度是否安全等。</p>
+<h2 id="4-8-dp-与分治的区别">4.8 DP 与分治的区别</h2>
+<p>分治也把大问题拆小，但子问题通常彼此独立，例如归并排序的左右两半。</p>
+<p>DP 的子问题常大量重叠。如果仍用普通分治递归，就会重复计算。</p>
+<p>分治也把大问题拆成小问题，但经典分治子问题往往相互独立；DP 的重要特征之一是<strong>子问题大量重叠</strong>，所以需要保存并复用结果。</p>
+<p>矩阵连乘就是典型区间 DP：不同切分方案会反复需要同一个子区间最优代价。</p>
+<h2 id="4-9-dp-与贪心的区别">4.9 DP 与贪心的区别</h2>
+<p>贪心每一步只做当前看起来最好的选择，并且通常不回头；DP 会保留多个可能状态，比较后得到全局最优。</p>
+<p>只有问题具有合适的贪心性质时才能安全使用贪心。不能因为“想快一点”就把 DP 随便换成贪心。</p>
+<p>贪心每一步直接选择当前看来最好的选项，并且通常不回头；DP 会系统比较多个可行决策，把它们的最优结果保存下来。</p>
+<p>能否用贪心必须有更强的正确性依据，不能因为“状态很多，DP 麻烦”就把 DP 题擅自改成局部最优选择。</p>
+<h2 id="4-10-多阶段决策">4.10 多阶段决策</h2>
+<p>动态规划经常把问题看成多个阶段：</p>
+<ul>
+<li>每个阶段有若干状态；</li>
+<li>做出决策后转移到下一阶段；</li>
+<li>总目标是最小代价或最大收益。</li>
+</ul>
+<p>这种框架适合资源分配、路径、序列、矩阵连乘等问题。</p>
+<p>课件中的生产计划等例子可以按“阶段 → 当前资源/状态 → 本阶段决策 → 下一状态 → 本阶段收益/代价”建模。写 DP 前把这些元素列成表，通常比直接写二维数组下标更容易发现状态含义。</p>
+<p>0/1 背包类“采药”问题则体现每件物品只有选/不选两种决策；若用一维数组优化空间，容量维通常要<strong>从大到小</strong>更新，避免同一件物品在同一轮被重复使用。</p>
+<h2 id="4-11-矩阵连乘">4.11 矩阵连乘</h2>
+<p>多个矩阵相乘时，乘法结合顺序不同，标量乘法次数可能差非常多。</p>
+<p>例如 <code>A1 A2 A3</code>：</p>
+<ul>
+<li><code>(A1A2)A3</code></li>
+<li><code>A1(A2A3)</code></li>
+</ul>
+<p>结果相同，但计算代价不同。</p>
+<h3 id="状态">状态</h3>
+<p><code>dp[i][j]</code>：计算矩阵 <code>Ai...Aj</code> 的最少乘法次数。</p>
+<h3 id="转移">转移</h3>
+<p>枚举最后一次划分位置 <code>k</code>：</p>
+<p><code>dp[i][j] = min(dp[i][k] + dp[k+1][j] + 合并两部分的代价)</code></p>
+<p>这里体现典型的<strong>区间 DP</strong>：大区间由两个小区间组合。</p>
+<p>矩阵乘法满足结合律，但不同括号化方式的标量乘法次数可能差很多。设 <code>m[i][j]</code> 表示从第 <code>i</code> 个矩阵乘到第 <code>j</code> 个矩阵的最少代价，则枚举最后一次分割位置 <code>k</code>：</p>
+<pre><code class="language-text">m[i][j] = min( m[i][k] + m[k+1][j] + p[i-1]*p[k]*p[j] )
+</code></pre>
+<p>还可用 <code>s[i][j]</code> 记录取得最优值的分割点，以便恢复最佳括号结构。</p>
+<p>这是区间 DP 的典型：区间长度从小到大计算，保证大区间依赖的小区间已经求好。</p>
+<h2 id="4-12-怎样设计一个-dp">4.12 怎样设计一个 DP</h2>
+<p>建议固定写 6 行分析：</p>
+<ol>
+<li><code>dp[...]</code> 的定义；</li>
+<li>答案在哪个状态；</li>
+<li>状态有哪些来源；</li>
+<li>转移方程；</li>
+<li>初始值；</li>
+<li>遍历顺序和复杂度。</li>
+</ol>
+<h3 id="例-最简单最大和问题">例：最简单最大和问题</h3>
+<p>如果定义 <code>dp[i]</code> 为“以第 i 个元素结尾的最大连续子段和”，那么：</p>
+<p><code>dp[i] = max(a[i], dp[i-1] + a[i])</code></p>
+<p>这里每一步只有“重新开始”或“接在前面”两种选择。</p>
+<p>推荐固定流程：</p>
+<ol>
+<li>明确阶段；</li>
+<li>定义状态，并用一句话解释 <code>dp[...]</code> 到底表示什么；</li>
+<li>列举决策；</li>
+<li>写转移方程；</li>
+<li>写边界/初值；</li>
+<li>决定正确计算顺序；</li>
+<li>确定最终答案在哪个状态；</li>
+<li>如需输出方案，再记录前驱/决策。</li>
+</ol>
+<p>只要其中任何一步说不清，直接敲代码都容易出现“数组写出来了，但不知道每一维是什么”的问题。</p>
+<h2 id="4-13-空间优化">4.13 空间优化</h2>
+<p>如果 <code>dp[i]</code> 只依赖前一两个状态，就不必保存整个数组。</p>
+<p>爬楼梯只需两个变量：</p>
+<pre><code class="language-cpp">long long a = 1, b = 1;
+for (int i = 2; i &lt;= n; i++) {
+    long long c = a + b;
+    a = b;
+    b = c;
+}
+</code></pre>
+<p>空间从 <code>O(n)</code> 降到 <code>O(1)</code>。</p>
+<p>若当前阶段只依赖上一阶段，可以滚动数组或压缩掉阶段维度。但压缩后更新方向必须保证“本轮新值不会覆盖后面还需要的旧值”。</p>
+<p>0/1 背包一维优化从大容量向小容量更新，完全背包则常从小到大更新，正是因为“同一物品能否在本轮重复使用”的语义不同。</p>
+<p>空间优化应在二维/完整状态转移已经完全理解后做。为了少一维数组而把依赖顺序写错，得不偿失。</p>
+<h2 id="常见错误">常见错误</h2>
+<ul>
+<li>状态含义模糊；</li>
+<li>漏初始状态；</li>
+<li>遍历顺序导致依赖尚未计算；</li>
+<li>把不满足无后效性的历史信息丢掉；</li>
+<li>转移漏情况；</li>
+<li>求最小值时初值设成 0，导致永远更新不了；</li>
+<li>只会套模板，不会从“最后一步/阶段”推导。</li>
+</ul>
+<h2 id="本讲小结">本讲小结</h2>
+<p>动态规划可以浓缩成一句话：<strong>把重复出现的子问题定义成状态，把状态之间的关系写成转移，并按依赖顺序只计算一次。</strong> 真正的难点在建模，而不是代码长度。</p>
+<h2 id="ppt-笔记知识点对照">PPT / 笔记知识点对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记知识点</th>
+<th>对应课件</th>
+<th style="text-align:right">页/幻灯片</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>引例：爬楼梯与递推优化</td>
+<td><code>第四讲动态规划.pdf</code></td>
+<td style="text-align:right">2–12</td>
+</tr>
+<tr>
+<td>4.1 动态规划概念、模型要素与基本方程</td>
+<td><code>第四讲动态规划.pdf</code></td>
+<td style="text-align:right">14–27</td>
+</tr>
+<tr>
+<td>4.2 基本思想、适用条件及与分治/贪心的关系</td>
+<td><code>第四讲动态规划.pdf</code></td>
+<td style="text-align:right">29–36</td>
+</tr>
+<tr>
+<td>4.3 基本步骤与实例：多阶段问题、矩阵连乘等</td>
+<td><code>第四讲动态规划.pdf</code></td>
+<td style="text-align:right">38–58</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>页码按课件自身页序计数，封面记为第 1 页/第 1 张。若同一知识点跨多页，表中给出连续范围。</p>
+</blockquote>
+</article><nav class="pn"><a href="TAOCP_unit_3.html">← TAOCP Unit 3</a><span></span></nav></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li class="lv2"><a href="#本讲要解决什么问题">本讲要解决什么问题</a></li><li class="lv2"><a href="#4-1-从爬楼梯理解递推">4.1 从爬楼梯理解递推</a></li><li class="lv3"><a href="#递归的问题">递归的问题</a></li><li class="lv3"><a href="#dp-改法">DP 改法</a></li><li class="lv2"><a href="#4-2-什么是状态">4.2 什么是状态</a></li><li class="lv2"><a href="#4-3-状态转移方程">4.3 状态转移方程</a></li><li class="lv2"><a href="#4-4-初始条件和边界">4.4 初始条件和边界</a></li><li class="lv2"><a href="#4-5-计算顺序">4.5 计算顺序</a></li><li class="lv2"><a href="#4-6-动态规划的适用条件">4.6 动态规划的适用条件</a></li><li class="lv3"><a href="#最优子结构">最优子结构</a></li><li class="lv3"><a href="#重复子问题">重复子问题</a></li><li class="lv3"><a href="#无后效性">无后效性</a></li><li class="lv2"><a href="#4-7-记忆化搜索与递推-dp">4.7 记忆化搜索与递推 DP</a></li><li class="lv3"><a href="#记忆化搜索">记忆化搜索</a></li><li class="lv3"><a href="#递推">递推</a></li><li class="lv2"><a href="#4-8-dp-与分治的区别">4.8 DP 与分治的区别</a></li><li class="lv2"><a href="#4-9-dp-与贪心的区别">4.9 DP 与贪心的区别</a></li><li class="lv2"><a href="#4-10-多阶段决策">4.10 多阶段决策</a></li><li class="lv2"><a href="#4-11-矩阵连乘">4.11 矩阵连乘</a></li><li class="lv3"><a href="#状态">状态</a></li><li class="lv3"><a href="#转移">转移</a></li><li class="lv2"><a href="#4-12-怎样设计一个-dp">4.12 怎样设计一个 DP</a></li><li class="lv3"><a href="#例-最简单最大和问题">例：最简单最大和问题</a></li><li class="lv2"><a href="#4-13-空间优化">4.13 空间优化</a></li><li class="lv2"><a href="#常见错误">常见错误</a></li><li class="lv2"><a href="#本讲小结">本讲小结</a></li><li class="lv2"><a href="#ppt-笔记知识点对照">PPT / 笔记知识点对照</a></li></ul></div></aside></div><script src="site.js"></script></body></html>

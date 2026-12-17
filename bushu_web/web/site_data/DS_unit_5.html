@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>DS Unit 5 · 线性表 · HFUT智能软件工程专业程序设计类课程资料</title><link href="site.css" rel="stylesheet"/></head><body><header class="top"><a class="brand" href="index.html">HFUT智能软件工程专业程序设计类课程资料</a></header><div class="layout"><nav class="side"><a href="index.html" style="display:block;font-weight:700;padding:5px 8px;text-decoration:none">课程总览</a><details open=""><summary>程序设计基础</summary><ul><li><a href="BP_unit_1.html"><span class="k bp">BP</span>1 · 编程语言概述</a></li><li><a href="BP_unit_2.html"><span class="k bp">BP</span>2 · 数值数据类型和运算</a></li><li><a href="BP_unit_3.html"><span class="k bp">BP</span>3 · 分支语句</a></li><li><a href="BP_unit_4.html"><span class="k bp">BP</span>4 · 数学函数、字符和字符串</a></li><li><a href="BP_unit_5.html"><span class="k bp">BP</span>5 · 循环语句</a></li><li><a href="BP_unit_6.html"><span class="k bp">BP</span>6 · 函数与模块化程序设计</a></li><li><a href="BP_unit_7.html"><span class="k bp">BP</span>7 · 一维数组和C字符串</a></li><li><a href="BP_unit_8.html"><span class="k bp">BP</span>8 · 多维数组和结构体</a></li><li><a href="BP_unit_9.html"><span class="k bp">BP</span>9 · 指针及动态内存管理</a></li><li><a href="BP_unit_10.html"><span class="k bp">BP</span>10 · 对象和类</a></li><li><a href="BP_unit_11.html"><span class="k bp">BP</span>11 · 数据共享与保护</a></li><li><a href="BP_unit_12.html"><span class="k bp">BP</span>12 · 继承与派生</a></li><li><a href="BP_unit_13.html"><span class="k bp">BP</span>13 · 多态、虚函数与运算符重载</a></li></ul></details><details open=""><summary>数据结构</summary><ul><li><a href="DS_unit_0.html"><span class="k ds">DS</span>0 · 课程概述</a></li><li><a href="DS_unit_1.html"><span class="k ds">DS</span>1 · 概述：数据结构与算法分析</a></li><li><a href="DS_unit_2.html"><span class="k ds">DS</span>2 · 栈</a></li><li><a href="DS_unit_3.html"><span class="k ds">DS</span>3 · 队列</a></li><li><a href="DS_unit_4.html"><span class="k ds">DS</span>4 · 链栈与链队列</a></li><li class="cur"><a href="DS_unit_5.html"><span class="k ds">DS</span>5 · 线性表</a></li><li><a href="DS_unit_6.html"><span class="k ds">DS</span>6 · 数组与广义表</a></li><li><a href="DS_unit_7.html"><span class="k ds">DS</span>7 · 递归</a></li><li><a href="DS_unit_8.html"><span class="k ds">DS</span>8 · 树与二叉树</a></li><li><a href="DS_unit_9.html"><span class="k ds">DS</span>9 · 图</a></li><li><a href="DS_unit_10.html"><span class="k ds">DS</span>10 · 查找</a></li><li><a href="DS_unit_11.html"><span class="k ds">DS</span>11 · 排序</a></li></ul></details><details open=""><summary>程序设计艺术与方法学</summary><ul><li><a href="TAOCP_unit_1.html"><span class="k ta">TAOCP</span>1 · STL简介</a></li><li><a href="TAOCP_unit_2.html"><span class="k ta">TAOCP</span>2 · 搜索专题</a></li><li><a href="TAOCP_unit_3.html"><span class="k ta">TAOCP</span>3 · 计算几何</a></li><li><a href="TAOCP_unit_4.html"><span class="k ta">TAOCP</span>4 · 动态规划</a></li></ul></details><details open=""><summary>附录</summary><ul><li><a href="appendix1.html"><span class="k">APP</span>1 · Windows CMD 常用指令</a></li><li><a href="appendix2.html"><span class="k">APP</span>2 · Git Bash 与 GitHub 常用指令</a></li><li><a href="appendix3.html"><span class="k">APP</span>3 · 实验源码</a></li><li><a href="appendix4.html"><span class="k">APP</span>4 · 开发环境与下载</a></li><li><a href="appendix5.html"><span class="k">APP</span>5 · HFUT 常用官网</a></li><li><a href="appendix6.html"><span class="k">APP</span>6 · 计算机专业扫盲</a></li></ul></details></nav><main class="content"><article><dl class="doc-meta"><dt>课程</dt><dd>数据结构</dd><dt>章节</dt><dd>DS Unit 5 · 线性表</dd><dt>文件前缀</dt><dd><code>DS_</code></dd><dt>课件版本</dt><dd>2 份（已合并去重）</dd></dl><div class="src-links"><span class="source-unavailable">（公开部署版未附原始课件或 Markdown 源文件）</span><span class="source-unavailable">（公开部署版未附原始课件或 Markdown 源文件）</span><span class="source-unavailable">（公开部署版未附原始课件或 Markdown 源文件）</span></div><h1>DS Unit 5 · 线性表</h1>
+<blockquote>
+<p><strong>课程</strong>：数据结构<br/>
+<strong>课件来源</strong>：第五章线性表(3).pptx；第五章线性表2022-胡老师修订(3).pptx<br/>
+<strong>合并说明</strong>：本章存在多个课件版本，笔记已将重复内容去重合并；知识点对照表同时保留各版本来源。<br/>
+<strong>使用方式</strong>：先读“知识点总结”，需要回看老师原图、推导或完整例题时，再按文末“PPT 对照”定位页码/幻灯片。</p>
+</blockquote>
+<h2 id="本章要解决什么问题">本章要解决什么问题</h2>
+<p>线性表是最一般的线性结构。栈和队列可以理解为“限制了操作位置的线性表”，而本章开始允许在更一般的位置查找、插入和删除，并比较<strong>顺序表</strong>与各种<strong>链表</strong>。</p>
+<h2 id="5-1-线性表的定义">5.1 线性表的定义</h2>
+<p>线性表是由 <code>n</code> 个同类型元素组成的有限序列：</p>
+<p><code>L = (a1, a2, ..., an)</code></p>
+<p>除第一个元素外，每个元素有唯一直接前驱；除最后一个外，每个元素有唯一直接后继。</p>
+<h3 id="常见基本运算">常见基本运算</h3>
+<ul>
+<li>初始化；</li>
+<li>求长度；</li>
+<li>判断空；</li>
+<li>按位置取元素；</li>
+<li>按值查找；</li>
+<li>指定位置插入；</li>
+<li>指定位置删除；</li>
+<li>遍历。</li>
+</ul>
+<p>线性表是 <code>n</code> 个同类型数据元素组成的有限序列，<code>n=0</code> 时为空表。除第一个和最后一个元素外，每个元素有且仅有一个直接前驱和一个直接后继。</p>
+<p>抽象运算常包括初始化、求长度、按位置取元素、按值查找、插入、删除、遍历等。先定义这些“要做什么”，再选择顺序表或链表去实现“怎么做”。</p>
+<h2 id="5-2-顺序表">5.2 顺序表</h2>
+<h3 id="定义">定义</h3>
+<p>用一段顺序存储空间保存线性表。最常见实现就是数组 + 当前长度。</p>
+<pre><code class="language-cpp">struct SeqList {
+    int data[MAXN];
+    int length;
+};
+</code></pre>
+<h3 id="优点-随机访问">优点：随机访问</h3>
+<p>第 <code>i</code> 个元素的地址可以直接通过基地址和下标算出，所以按位置访问通常为 <code>O(1)</code>。</p>
+<h3 id="插入">插入</h3>
+<p>在中间插入时，需要把插入位置之后的元素整体向后移动。</p>
+<p>例如 <code>[10,20,30,40]</code> 在 20 后插入 25：</p>
+<p><code>[10,20,25,30,40]</code></p>
+<p>30、40 都发生了移动，因此最坏时间为 <code>O(n)</code>。</p>
+<h3 id="删除">删除</h3>
+<p>同理，删除中间元素后，要把后面元素前移填空，最坏 <code>O(n)</code>。</p>
+<h3 id="适用场景">适用场景</h3>
+<p>数据规模相对稳定、访问频繁、插删不多时，顺序表非常实用。</p>
+<p>顺序表用连续空间保存元素，优点是按下标访问可做到 <code>O(1)</code>；缺点是中间插入删除要移动元素。</p>
+<p>假设当前长度为 <code>n</code>，在位置 <code>i</code> 插入时要先判表满和位置是否合法，再从后向前移动，避免覆盖还没搬走的数据。删除则从删除位置后一个元素开始向前填补空位。</p>
+<p>在等概率位置插入/删除时，平均都要移动数量级为 <code>n</code> 的元素，因此时间复杂度是 <code>O(n)</code>。</p>
+<h2 id="5-3-单链表">5.3 单链表</h2>
+<h3 id="定义-2">定义</h3>
+<p>每个结点保存数据和后继指针：</p>
+<pre><code class="language-cpp">struct Node {
+    int data;
+    Node *next;
+};
+</code></pre>
+<h3 id="访问">访问</h3>
+<p>要找第 <code>i</code> 个结点，通常必须从头开始沿 <code>next</code> 逐个走，因此按位置访问为 <code>O(n)</code>。</p>
+<h3 id="插入-2">插入</h3>
+<p>如果已经有前驱结点 <code>p</code>，在其后插入 <code>s</code>：</p>
+<pre><code class="language-cpp">s-&gt;next = p-&gt;next;
+p-&gt;next = s;
+</code></pre>
+<p>顺序不能乱。若先写 <code>p-&gt;next=s</code>，又没有保存原后继地址，就可能丢失后面的链。</p>
+<h3 id="删除-2">删除</h3>
+<p>删除 <code>p</code> 后面的结点：</p>
+<pre><code class="language-cpp">Node *q = p-&gt;next;
+p-&gt;next = q-&gt;next;
+delete q;
+</code></pre>
+<p>单链表结点包含数据域和一个后继指针。它不支持真正的随机访问：要找第 <code>i</code> 个元素，必须从链头逐结点走过去，时间为 <code>O(n)</code>。</p>
+<p>已知前驱结点 <code>p</code>，把新结点 <code>s</code> 插到后面：</p>
+<pre><code class="language-cpp">s-&gt;next = p-&gt;next;
+p-&gt;next = s;
+</code></pre>
+<p>顺序不能随便反。若先 <code>p-&gt;next=s</code> 再写 <code>s-&gt;next=p-&gt;next</code>，<code>s-&gt;next</code> 会指向自己，原后继链丢失。</p>
+<p>删除 <code>p</code> 后一个结点时先保存待删结点：</p>
+<pre><code class="language-cpp">Node *q = p-&gt;next;
+p-&gt;next = q-&gt;next;
+delete q;
+</code></pre>
+<h2 id="5-4-带头结点的单链表">5.4 带头结点的单链表</h2>
+<p>头结点不保存实际业务数据，它的作用是让很多操作更加统一。</p>
+<p>例如空表仍然有头结点，只是 <code>head-&gt;next == nullptr</code>。这样在第一个位置插入或删除时，不必频繁修改头指针本身。</p>
+<p>带头结点后，空表通常表现为 <code>head-&gt;next == nullptr</code>，而不是 <code>head==nullptr</code>。许多插入删除算法因此可以统一处理第一个数据结点。</p>
+<p>建立链表常见两种方法：</p>
+<ul>
+<li><strong>头插法</strong>：新结点不断插在头结点之后，最终顺序与输入顺序相反；</li>
+<li><strong>尾插法</strong>：维护尾指针，每次接到末尾，最终顺序与输入顺序一致。</li>
+</ul>
+<h2 id="5-5-循环链表">5.5 循环链表</h2>
+<p>循环链表最后一个结点不指向 <code>nullptr</code>，而是重新指向头部。</p>
+<h3 id="有什么用">有什么用</h3>
+<p>适合循环处理，例如约瑟夫问题、轮转调度。如果维护尾指针，还可以较方便地从尾部找到头部。</p>
+<h3 id="注意">注意</h3>
+<p>遍历结束条件不再是 <code>p == nullptr</code>，而通常是“再次回到起点”。</p>
+<p>循环链表最后一个结点不指向 <code>nullptr</code>，而是重新连接到表头（或第一个数据结点）。因此遍历的结束条件不能再写“指针为空”，而要判断是否回到起点。</p>
+<p>带尾指针的单循环链表很实用：尾结点 <code>rear</code> 已知时，首结点可由 <code>rear-&gt;next</code>（具体取决于是否有头结点）快速得到，头尾操作都更方便。约瑟夫环、循环轮转问题是典型应用。</p>
+<h2 id="5-6-双链表">5.6 双链表</h2>
+<p>每个结点同时有前驱和后继：</p>
+<pre><code class="language-cpp">struct DNode {
+    int data;
+    DNode *prior;
+    DNode *next;
+};
+</code></pre>
+<p>优点是可以双向移动；代价是每个结点多一个指针，插删时需要维护更多链接。</p>
+<h3 id="插入为什么更容易写错">插入为什么更容易写错</h3>
+<p>插入一个结点可能同时修改四条指针关系。建议先画：</p>
+<p><code>A &lt;-&gt; B</code></p>
+<p>插入 <code>X</code> 后：</p>
+<p><code>A &lt;-&gt; X &lt;-&gt; B</code></p>
+<p>然后逐条检查 <code>A.next</code>、<code>X.prior</code>、<code>X.next</code>、<code>B.prior</code> 是否都正确。</p>
+<p>双链表结点同时保存 <code>prior</code> 和 <code>next</code>。已知当前结点时可以向前或向后移动，但插入/删除时需要维护更多链接。</p>
+<p>删除结点 <code>p</code>（非边界特殊情况）时核心关系：</p>
+<pre><code class="language-cpp">p-&gt;prior-&gt;next = p-&gt;next;
+p-&gt;next-&gt;prior = p-&gt;prior;
+delete p;
+</code></pre>
+<p>若是循环双链表，空表和边界判断又要按头结点/环结构约定推导，不能照搬普通双链表的 <code>nullptr</code> 判断。</p>
+<h2 id="5-7-串">5.7 串</h2>
+<p>串可以理解为元素类型为字符的特殊线性表。常见概念：</p>
+<ul>
+<li>空串；</li>
+<li>子串；</li>
+<li>主串；</li>
+<li>串长度；</li>
+<li>串匹配。</li>
+</ul>
+<p>课件在本章把串作为线性结构的一个应用方向。后续算法中，字符串匹配会发展出更复杂方法。</p>
+<h3 id="串不仅是-字符数组-还有自己的抽象运算">串不仅是“字符数组”，还有自己的抽象运算</h3>
+<p>串是字符组成的有限序列。<strong>空串</strong>长度为 0，而<strong>空格串</strong>含有一个或多个空格字符，两者不同。</p>
+<p>常见抽象运算包括：赋值、求长度、连接、求子串、比较、插入、删除、替换和模式匹配 <code>Index(S,T)</code>。</p>
+<p>串可采用顺序存储、堆分配顺序存储、链式存储。顺序存储适合随机定位字符，链式存储在频繁修改时可避免整体搬移，但结点管理更复杂。</p>
+<h3 id="模式匹配-bf-与-kmp">模式匹配：BF 与 KMP</h3>
+<p>朴素 BF（Brute-Force）匹配失败后会让主串位置回退并换下一个起点重新比较。KMP 的关键改进是根据模式串自身前后缀信息计算失败后的移动位置，<strong>避免主串指针回退</strong>，从而提高效率。</p>
+<p>初学 KMP 不要只背 next 数组结果，要理解：已经匹配成功的那部分模式串中，有哪些“前缀 = 后缀”，这些信息决定失败后模式串能保留多少已知匹配成果。</p>
+<h2 id="5-8-顺序表和链表的本质比较">5.8 顺序表和链表的本质比较</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>顺序表</th>
+<th>单链表</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按位置访问</td>
+<td><code>O(1)</code></td>
+<td><code>O(n)</code></td>
+</tr>
+<tr>
+<td>找到位置后的插删</td>
+<td>可能移动大量元素</td>
+<td>修改指针即可</td>
+</tr>
+<tr>
+<td>存储空间</td>
+<td>连续</td>
+<td>可分散</td>
+</tr>
+<tr>
+<td>额外指针开销</td>
+<td>无/少</td>
+<td>有</td>
+</tr>
+<tr>
+<td>缓存局部性</td>
+<td>好</td>
+<td>相对差</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="一个重要结论">一个重要结论</h3>
+<p>“链表插入是 <code>O(1)</code>”的前提通常是<strong>已经拿到插入位置附近的指针</strong>。如果必须先从头找到该位置，整体仍可能是 <code>O(n)</code>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>需求</th>
+<th>顺序表</th>
+<th>链表</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按下标访问</td>
+<td><code>O(1)</code></td>
+<td><code>O(n)</code></td>
+</tr>
+<tr>
+<td>已知位置后插入/删除</td>
+<td>需移动元素，通常 <code>O(n)</code></td>
+<td>已知结点/前驱后改指针可 <code>O(1)</code></td>
+</tr>
+<tr>
+<td>存储空间</td>
+<td>连续，容量受预分配影响</td>
+<td>分散，可动态增长，但每结点有指针开销</td>
+</tr>
+<tr>
+<td>缓存局部性</td>
+<td>通常较好</td>
+<td>通常较差</td>
+</tr>
+</tbody>
+</table></div>
+<p>所以不能笼统说“链表插入一定 O(1)”：如果首先要花 <code>O(n)</code> 找到插入位置，整个操作仍可能是 <code>O(n)</code>。</p>
+<h2 id="ppt-笔记知识点对照">PPT / 笔记知识点对照</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>笔记知识点</th>
+<th>课件版本</th>
+<th style="text-align:right">对应页/幻灯片</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5.1 线性表定义与运算</td>
+<td><code>第五章线性表(3).pptx</code></td>
+<td style="text-align:right">4–6</td>
+</tr>
+<tr>
+<td>5.1 线性表定义与运算</td>
+<td><code>第五章线性表2022-胡老师修订(3).pptx</code></td>
+<td style="text-align:right">4–6</td>
+</tr>
+<tr>
+<td>5.2 顺序表</td>
+<td><code>第五章线性表(3).pptx</code></td>
+<td style="text-align:right">7–14</td>
+</tr>
+<tr>
+<td>5.2 顺序表</td>
+<td><code>第五章线性表2022-胡老师修订(3).pptx</code></td>
+<td style="text-align:right">7–14</td>
+</tr>
+<tr>
+<td>5.3 单链表及其基本运算</td>
+<td><code>第五章线性表(3).pptx</code></td>
+<td style="text-align:right">15–28</td>
+</tr>
+<tr>
+<td>5.3 单链表及其基本运算</td>
+<td><code>第五章线性表2022-胡老师修订(3).pptx</code></td>
+<td style="text-align:right">15–28</td>
+</tr>
+<tr>
+<td>5.4 循环链表、尾指针循环链表、双链表</td>
+<td><code>第五章线性表(3).pptx</code></td>
+<td style="text-align:right">29–35</td>
+</tr>
+<tr>
+<td>5.4 循环链表、尾指针循环链表、双链表</td>
+<td><code>第五章线性表2022-胡老师修订(3).pptx</code></td>
+<td style="text-align:right">29–35</td>
+</tr>
+<tr>
+<td>5.5 串</td>
+<td><code>第五章线性表(3).pptx</code></td>
+<td style="text-align:right">37–42</td>
+</tr>
+<tr>
+<td>5.5 串</td>
+<td><code>第五章线性表2022-胡老师修订(3).pptx</code></td>
+<td style="text-align:right">37–42</td>
+</tr>
+<tr>
+<td>5.6 小结与练习</td>
+<td><code>第五章线性表(3).pptx</code></td>
+<td style="text-align:right">36, 43–45</td>
+</tr>
+<tr>
+<td>5.6 小结与练习</td>
+<td><code>第五章线性表2022-胡老师修订(3).pptx</code></td>
+<td style="text-align:right">36, 43–45</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>页码按课件自身页序计数，封面记为第 1 页/第 1 张。若同一知识点跨多页，表中给出连续范围。</p>
+</blockquote>
+</article><nav class="pn"><a href="DS_unit_4.html">← DS Unit 4</a><a href="DS_unit_6.html">DS Unit 6 →</a></nav></main><aside class="rail"><div class="rail-box"><div class="rail-title">本页目录</div><ul class="rail-toc"><li class="lv2"><a href="#本章要解决什么问题">本章要解决什么问题</a></li><li class="lv2"><a href="#5-1-线性表的定义">5.1 线性表的定义</a></li><li class="lv3"><a href="#常见基本运算">常见基本运算</a></li><li class="lv2"><a href="#5-2-顺序表">5.2 顺序表</a></li><li class="lv3"><a href="#定义">定义</a></li><li class="lv3"><a href="#优点-随机访问">优点：随机访问</a></li><li class="lv3"><a href="#插入">插入</a></li><li class="lv3"><a href="#删除">删除</a></li><li class="lv3"><a href="#适用场景">适用场景</a></li><li class="lv2"><a href="#5-3-单链表">5.3 单链表</a></li><li class="lv3"><a href="#定义-2">定义</a></li><li class="lv3"><a href="#访问">访问</a></li><li class="lv3"><a href="#插入-2">插入</a></li><li class="lv3"><a href="#删除-2">删除</a></li><li class="lv2"><a href="#5-4-带头结点的单链表">5.4 带头结点的单链表</a></li><li class="lv2"><a href="#5-5-循环链表">5.5 循环链表</a></li><li class="lv3"><a href="#有什么用">有什么用</a></li><li class="lv3"><a href="#注意">注意</a></li><li class="lv2"><a href="#5-6-双链表">5.6 双链表</a></li><li class="lv3"><a href="#插入为什么更容易写错">插入为什么更容易写错</a></li><li class="lv2"><a href="#5-7-串">5.7 串</a></li><li class="lv3"><a href="#串不仅是-字符数组-还有自己的抽象运算">串不仅是“字符数组”，还有自己的抽象运算</a></li><li class="lv3"><a href="#模式匹配-bf-与-kmp">模式匹配：BF 与 KMP</a></li><li class="lv2"><a href="#5-8-顺序表和链表的本质比较">5.8 顺序表和链表的本质比较</a></li><li class="lv3"><a href="#一个重要结论">一个重要结论</a></li><li class="lv2"><a href="#ppt-笔记知识点对照">PPT / 笔记知识点对照</a></li></ul></div></aside></div><script src="site.js"></script></body></html>
