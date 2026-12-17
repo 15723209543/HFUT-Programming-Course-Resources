@@ -1,1 +1,0 @@
-document.querySelectorAll('pre').forEach(function(pre){var b=document.createElement('button');b.className='copybtn';b.textContent='复制';b.addEventListener('click',function(){var c=pre.querySelector('code');navigator.clipboard.writeText((c||pre).innerText).then(function(){b.textContent='已复制';setTimeout(function(){b.textContent='复制'},1200)})});pre.appendChild(b)});
